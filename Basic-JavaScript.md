@@ -416,6 +416,42 @@ Aquí está el texto con las secuencias de escape escritas.
 
 " FirstLine``newline`` ``tab`` ``backslash``SecondLine``newline``ThirdLine"
 
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/escape-sequences-in-strings.js)
+
+### Concatenating Strings with Plus Operator
+
+En JavaScript, cuando el operador ``+`` se usa con un valor de cadena, se llama operador de concatenación. Puede construir una nueva cadena a partir de otras cadenas concatenándolas juntas.
+
+Ejemplo:
+
+```
+'My name is Alan,' + ' I concatenate.'
+```
+
+Nota: Cuidado con los espacios. La concatenación no agrega espacios entre cadenas concatenadas, por lo que deberá agregarlas usted mismo.
+
+Construya ``myStr`` a partir de las cadenas ``"This is the start. "`` y ``"This is the end."`` usando el operador ``+``.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/concatenating-strings-with-plus-operator.js)
+
+### Concatenating Strings with the Plus Equals Operator
+
+También podemos usar el operador ``+=`` para concatenar una cadena al final de una variable de cadena existente. Esto puede ser muy útil para romper una cadena larga en varias líneas.
+
+Nota:
+Cuidado con los espacios. La concatenación no agregara espacios entre cadenas concatenadas, por lo que deberá agregarlas usted mismo.
+
+Construya ``myStr`` sobre varias líneas concatenadas estas dos cadenas: ``"This is the first sentence. " y "This is the second sentence." usando el operador ``+=``. Use el operador ``+=`` de forma similar a como se muestra en el editor. Comience asignando la primera cadena a myStr, luego agregue la segunda cadena.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/concatenating-strings-with-the-plus-equals-operator.js)
+
+### Constructing Strings with Variables
+
+A veces necesitarás construir un string, estilo Mad Libs. Al usar el operador de concatenación (+), puede insertar una o más variables en una cadena que está construyendo.
+
+Establezca ``myName`` en una cadena igual a su nombre y cree ``myStr`` con ``myName`` entre las cadenas ``My name is`` y `` and I am well!".
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/constructing-strings-with-variables.js)
 
 
 
