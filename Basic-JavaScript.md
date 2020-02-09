@@ -95,6 +95,215 @@ El código con la solución se encuentra aquí:[Download](https://github.com/Jos
 En JavaScript, todas las variables y nombres de funciones distinguen entre mayúsculas y minúsculas. Esto significa que la capitalización importa.
 
 
+MYVAR no es lo mismo que MyVar ni myvar. Es posible tener múltiples variables distintas con el mismo nombre pero con una carcasa diferente. Se recomienda encarecidamente que, en aras de la claridad, no utilice esta forma de lenguaje.
+
+__Best Practice__
+
+Escribe nombres de variables en JavaScript en _camelCase_. En _camelCase_, los nombres de variables de varias palabras tienen la primera palabra en minúscula y la primera letra de cada palabra subsiguiente está en mayúscula.
+
+Ejemplos:
+
+```
+var someVariable;
+var anotherVariableName;
+var thisVariableNameIsSoLong;
+```
+Modifique las declaraciones y asignaciones existentes para que sus nombres usen camelCase. No cree ninguna variable nueva.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/understanding-case-sensitivity-in-variables.js)
+
+### Add Two Numbers with JavaScriptPassed
+
+``Number`` es un tipo de datos en JavaScript que representa datos numéricos.
+
+Ahora intentemos agregar dos números usando JavaScript.
+
+JavaScript usa el símbolo ``+`` como operador de suma cuando se coloca entre dos números.
+
+Ejemplo:
+
+```
+myVar = 5 + 10; // assigned 15
+```
+Cambie el 0 para que la suma sea igual a 20.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/add-two-numbers-with-javascript.js)
+
+### Subtract One Number from Another with JavaScript
+
+También podemos restar un número de otro. JavaScript usa el símbolo ``-`` para la resta.
+
+Ejemplo:
+
+```
+myVar = 12 - 6; // assigned 6
+```
+Cambie el 0 para que la diferencia sea 12.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/subtract-one-number-from-another-with-javascript.js)
+
+### Multiply Two Numbers with JavaScript
+
+También podemos multiplicar un número por otro. JavaScript usa el símbolo ``*`` para la multiplicación de dos números.
+
+Ejemplo:
+
+```
+myVar = 13 * 13; // assigned 169
+```
+Cambie el 0 para que el producto sea 80.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/multiply-two-numbers-with-javascript.js)
+
+### Divide One Number by Another with JavaScriptPassed
+
+También podemos dividir un número por otro. JavaScript usa el símbolo ``/`` para la división.
+
+Ejemplo:
+
+```
+myVar = 16 / 2; // assigned 8
+```
+Cambie el 0 para que ``quotient`` sea igual a 2.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/divide-one-number-by-another-with-javascript.js)
+
+### Increment a Number with JavaScript
+
+Puedes incrementar o agregar fácilmente uno a una variable con el operador ``++``.
+
+``i++``
+
+es  igual que
+
+`` i = i + 1: ``
+
+Nota: Toda la línea se convierte en i++, eliminando la necesidad del signo igual.
+
+Cambie el código para usar el operador ++ en myVar.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/increment-a-number-with-javascript.js)
+
+### Decrement a Number with JavaScript
+
+Puede decrementar o disminuir fácilmente una variable en uno con el operador ``--``.
+
+``i--;``
+
+es equivalente a 
+
+``i = i -1;``
+
+Nota: Toda la línea se convierte en i--; eliminando la necesidad del signo igual.
+
+Cambie el código para usar el operador -- en myVar.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/decrement-a-number-with-javascript.js)
+
+### Create Decimal Numbers with JavaScriptPassed
+
+También podemos almacenar números decimales en variables. Los números decimales a veces se denominan números reales se pueden representar con precisión en como flotante. Esto puede conducir a errores de redondeo.
+
+Nota: No todos los números reales se pueden representar con precisión en como flotante. Esto puede conducir a errores de redondeo.
+
+Cree una variable ``myDecimal`` y asígnele un valor decimal con una parte fraccionaria (por ejemplo 5.7).
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/create-decimal-numbers-with-javascript.js)
+
+### Multiply Two Decimals with JavaScript
+
+En JavaScript, también puede realizar cálculos con números decimales, al igual que los números enteros.
+
+Multipliquemos dos decimales para obtener su producto.
+
+Cambie 0.0 para que el producto sea igual a 5.0.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/multiply-two-decimals-with-javascript.js)
+
+### Divide One Decimal by Another with JavaScriptPassed
+
+Ahora dividamos un decimal por otro.
+
+Cambia 0.0 para que el cociente sea igual a 2.2.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/divide-one-decimal-by-another-with-javascript.js)
+
+### Finding a Remainder in JavaScript
+
+El operador ``%`` da el resto de la división entre dos números.
+
+Ejemplo:
+
+```
+5 % 2 = 1 because
+Math.floor(5 / 2) = 2 (Quotient)
+2 * 2 = 4
+5 - 4 = 1 (Remainder)
+```
+
+Uso.
+
+En matemáticas, se puede verificar que un número sea par o impar marcando el resto de la división del número entre 2.
+
+```
+17 % 2 = 1 (17 is Odd)
+48 % 2 = 0 (48 is Even)
+```
+
+__Nota__
+El operador _remainder_ a veces se denomina incorrectamente operador de _modulo_. Es muy similar al módulo, pero no funciona correctamente con números negativos.
+
+Establezca el ``remainder`` igual al resto de 11 dividido por 3 utilizando el operador resto.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/finding-a-remainder-in-javascript.js)
+
+### Compound Assignment With Augmented Addition
+
+En programación, es común usar asignaciones para modificar el contenido de una variable. Recuerde que todo a la derecha del signo igual se evalúa primero, por lo que podemos decir:
+
+```
+myVar = myVar + 5;
+```
+Para agregar 5 a myVar. Dado que este es un patrón tan común, hay operadores que realizan tanto una operación matemática como una asignación en un solo paso.
+
+Uno de esos operadores es ``+=``.
+
+```
+var myVar = 1;
+myVar += 5;
+console.log(myVar); // Returns 6
+```
+
+Convierta las asignaciones para a, b y c para usar el operador +=.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/compound-assignment-with-augmented-addition.js)
+
+### Compound Assignment With Augmented Subtraction
+
+Al igual que el operador ``+=``, ``-=`` resta un número de una variable.
+
+```
+myVar = myVar - 5;
+```
+restará 5 de myVar. Esto puede reescribirse como:
+
+```
+myVar -= 5;
+```
+Convierte las asignaciones para a, b y c para usar el operador -=.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/compound-assignment-with-augmented-subtraction.js)
+
+### Compound Assignment With Augmented Multiplication
+
+
+
+
+
+
+
+
+
 
 
 
