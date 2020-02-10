@@ -841,6 +841,30 @@ El código con la solución se encuentra aquí:[Download](https://github.com/Jos
 
 ### Assignment with a Returned Value
 
+Si recuerda de nuestra discusión sobre Storing Values with the Assignment Operator, todo a la derecha del signo igual se resuelve antes de asignar el valor. Esto significa que podemos tomar el valor de retorno de un función y asignarlo a una variable. 
+
+Supongamos que hemos predefinido una función suma, que suma dos números, luego:
+
+`` ourSum = sum(5, 12);``
+
+llamará a la función sum, que devuelve un valor de 17 y lo asigna a nuestra variable ourSum.
+
+Llama a la función processArg con un argumento de 7 y asigne su valor de retorno a la variable, proccesed.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/assignment-with-a-returned-value.js)
+
+### Stand in Line
+
+En informática, una cola es una estructura de datos donde los elementos se mantienen en orden. Se pueden agregar nuevos elementos en la parte posterior de la col y los elementos antiguos se eliminan del frente de la cola. 
+
+Escriba una función llamada ``nextLine`` que tome una matriz, llamada arr y un número como argumento.
+Agregue el número al final de la matriz, luego elimine el primer elemento de la matriz.
+
+La función nextInLine debería devolver el elemento que se eliminó.
+
+El código con la solución se encuentra aquí:[Download]()
+
+
 
 
 
