@@ -862,11 +862,19 @@ Agregue el número al final de la matriz, luego elimine el primer elemento de la
 
 La función nextInLine debería devolver el elemento que se eliminó.
 
-El código con la solución se encuentra aquí:[Download]()
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/stand-in-line.js)
 
+### Understanding Boolean Values 
 
+Otro tipo de datos es el booleano. Los booleanos solo pueden ser uno de dos valores, ``true`` o ``false``. Básicamente son pequeños interruptores de encendido y apagado, donde verdadero está encendido y falso es apagado. Estos dos estados son mutuamente excluyentes.
 
+Nota. Los valores ``boolean`` nunca se escriben entre comillas. Las cadenas de ``"true"`` y ``"false"`` no son boolean y no tienen un significado especial en JavaScript.
 
+Modifique la función welcomeToBooleans para que devuelva verdadero en lugar de falso cuando se hace click en el botón ejecutar.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/understanding-boolean-values.js)
+
+### 
 
 
 
