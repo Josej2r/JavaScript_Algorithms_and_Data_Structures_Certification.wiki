@@ -706,6 +706,142 @@ El código con la solución se encuentra aquí:[Download](https://github.com/Jos
 
 ### Shopping List
 
+Cree una lista de compras en la variable, myList. La lista debe ser una matriz multidimensional que contenga varias sub-matrices.
+
+El primer elemento en cada subconjunto debe contener una cadena con el nombre del elemento. El segundo elemento debe ser un número que represente la cantidad, es decir:
+
+`` ["Chocolate Bar", 15]``
+
+Debe haber al menos 5 sub-matrices en la lista.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/shopping-list.js)
+
+### Write Reusable JavaScript with Functions
+
+En JavaScript, podemos dividir nuestro código en partes reutilizables llamas funciones. Aquí hay un ejemplo de una función:
+
+```
+function functionName() {
+  console.log("Hello World");
+}
+```
+Puede llamar o invocar esta función utilizando su nombre seguido de paréntesis, como este ``functionName()``. Cada bex que se llama a la función, imprimirá el mensaje "Hello World" en la consola de desarrollo. Todo el código entre llaves se ejecutará cada vez que se llame a la función.
+
+1. Cree una función llamada reusableFunction que imprima "Hi World" en la consola de desarrollo.
+2. Llame a la función.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/write-reusable-javascript-with-functions.js)
+
+### Passing Values to Functions with Arguments
+
+Los parámetros son variables que actúan como marcadores de posición para los valores que se deben ingresar a una función cuando se llama. Cuando se define una función, generalmente se define junto con uno o más parámetros. Los valores reales que se ingresan o pasan en un función se conocen como __argumentos__.
+
+Aquí hay una función con dos parámetros, ``param1`` y ``param2``:
+
+```
+function testFun(param1, param2) {
+  console.log(param1, param2);
+}
+```
+Entonces podemos llamar a testFun, testFun("Hello", "World"). Hemos pasado dos argumentos. Dentro de la función param1 será igual a "Hello" y param2 será igual a "World". Tenga en cuenta que podría llamar a testFun nuevamente con diferentes argumentos y los parámetros tomarían el valor de los nuevos argumentos.
+
+1. Cree una función llamada functionWithArgs que acepte dos argumentos y envíe su suma a la consola de desarrollo.
+2. Llame a la función con dos números como argumentos.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/passing-values-to-functions-with-arguments.js)
+
+### Global Scope and Functions
+
+En JavaScript, el alcance se refiere a la visibilidad de las variables. Las variables que se definen fuera de un bloque de funciones tienen alcance global. Esto significa que se pueden ver en todas partes en su código JavaScript.
+
+Las variables que se usan sin la palabra clave ``var`` se crean automáticamente en el ámbito global. Esto puede crear consecuencias no deseadas en otra parte de su código o al ejecutar una función nuevamente. __Siempre debe declarar sus variables con var.__
+
+Usando var, declare una variable global llamada myGlobal fuera de cualquier función. 
+Inicialízalo con un valor de 10. Dentro de la función fun1, asigne 5 a oopsGlobal sin usar la palabra clave var.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/global-scope-and-functions.js)
+
+### Local Scope and Functions
+
+Las variables que se declaran dentro de una función, así como los parámetros de la función tienen alcance local. Eso significa que solo son visibles dentro de esa función.
+
+Aquí hay una función myTest con una variable local llamada loc.
+
+```
+function myTest() {
+  var loc = "foo";
+  console.log(loc);
+}
+myTest(); // logs "foo"
+console.log(loc); // loc is not defined
+
+```
+loc no esta definida fuera de la función.
+
+Declare una variable local myVar dentro de myLocalScope. Ejecute las pruebas y luego siga las instrucciones comentadas en el editor.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/local-scope-and-functions.js)
+
+### Global vs. Local Scope in Functions
+
+Es posible tener variables locales y globales con el mismo nombre. Cuando hace esto, la variable local tiene prioridad sobre la variable global.
+
+En este ejemplo:
+
+```
+var someVar = "Hat";
+function myFun() {
+  var someVar = "Head";
+  return someVar;
+}
+```
+La función myFun devolverá "Head" porque la versión local de la variable está presente.
+
+
+Agregue una variable local a la función myOutfit para anular el valor de outsideWear con "sweater".
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/global-vs.-local-scope-in-functions.js)
+
+### Return a Value from a Function with Return
+
+Podemos pasar valores a una función con argumentos. Puede usar una declaración de devolución para devolver un valor de una función.
+
+Ejemplo:
+
+```
+function plusThree(num) {
+  return num + 3;
+}
+var answer = plusThree(5); // 8
+```
+plusThree toma un argumento para num y devuelve un valor igual a num+3.
+
+Cree una función timesFive que acepte un argumento, lo multiplique por 5 y devuelva el nuevo valor. Vea la última línea en el editor para ver un ejemplo de cómo puede probar su función timesFive.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/return-a-value-from-a-function-with-return.js)
+
+### Understanding Undefined Value returned from a Function
+
+Una función puede incluir la declaración de devolución, pero no es necesario. En el caso de que la función no tenga una declaración de devolución, cuando la llama, la función procesa el código interno pero el valor devuelto no está definido.
+
+Ejemplo:
+
+```
+var sum = 0;
+function addSum(num) {
+  sum = sum + num;
+}
+addSum(3); // sum will be modified but returned value is undefined
+```
+addSum es una función sin una declaración de devolución. La función cambiará la variable de suma global pero el valor devuelto de la función no esta definido.
+
+Cree una función addFive sin ningún argumento. Esta función agrega 5 a la variable suma, pero su valor devuelto no está definido.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/understanding-undefined-value-returned-from-a-function.js)
+
+### Assignment with a Returned Value
+
+
 
 
 
