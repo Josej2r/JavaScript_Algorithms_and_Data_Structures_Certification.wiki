@@ -1,9 +1,18 @@
 # Basic JavaScript
 
+## Indice de contenidos
+
+* [Introduction to JavaScript](#Introduction)
+
+* [Comment Your JavaScript Code](#Comment)
+
+
+<a name="Introduction"></a> 
 ## Introduction to JavaScript
 
 JavaScript es un lenguaje de programación de alto nivel que admiten todos los navegadores web modernos. También es una de las tecnologías principales de la web, junto con HTML y CSS que pueden haber aprendido anteriormente. Esta sección cubrirá conceptos básicos de JavaScript, que van desde variables y aritmética hasta objetos y bucles.
 
+<a name="Comment"></a>
 ### Comment Your JavaScript Code
 
 Los comentarios son líneas de código que JavaScript ignorará intencionalmente. Los comentarios son una excelente manera de dejar notas para usted y para otras personas que luego necesitarán averiguar qué hace ese código.
