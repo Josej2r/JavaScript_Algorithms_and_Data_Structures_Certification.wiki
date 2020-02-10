@@ -631,6 +631,83 @@ El código con la solución se encuentra aquí:[Download](https://github.com/Jos
 
 ### Access Multi-Dimensional Arrays With Indexes
 
+Una forma de pensar en una matriz multidimensional es como una matriz de matrices Cuando usa paréntesis para acceder a su matriz, el primer conjunto de paréntesis se refiere a las entradas de la matriz más externa (el primer nivel), y cada par adicional de paréntesis se refiere al siguiente nivel de entradas dentro.
+
+Ejemplo.
+
+```
+var arr = [
+  [1,2,3],
+  [4,5,6],
+  [7,8,9],
+  [[10,11,12], 13, 14]
+];
+arr[3]; // equals [[10,11,12], 13, 14]
+arr[3][0]; // equals [10,11,12]
+arr[3][0][1]; // equals 11
+```
+
+Nota. No debería haber espacios entre el nombre de la matriz y los corchetes, como la array [0][0] e incluso esta array [0][0] no esta permitida. Aunque JavaScript puede procesar esto correctamente, esto puede confundir a otos programadores que leen su código.
+
+Usando la notación de paréntesis, seleccione un elemento de myArray de modo que myData sea igual a 8.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/access-multi-dimensional-arrays-with-indexes.js)
+
+### Manipulate Arrays With push()
+
+Una manera fácil de agregar datos al final de una matriz es a través de la función ``push()``. ``.push() toma uno o más parámetros y los "empuja" al final de la matriz.
+
+```
+var arr = [1,2,3];
+arr.push(4);
+// arr is now [1,2,3,4]
+```
+
+Empuje ["dog", 3] al final de la variable myArray.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/manipulate-arrays-with-push.js)
+
+### Manipulate Arrays With pop()Passed
+
+Otra forma de cambiar los datos en una matriz es con la función ``.pop()``.
+
+``.pop()`` se puede usar para "extraer" un valor del final de una matriz. Podemos almacenar este valor "emergente" asignándolo a una variable. En otras palabras ``.pop()`` elimina el último elemento de una matriz y devuelve ese elemento.
+
+Cualquier tipo de entrada se puede extraer de una matriz, number, strings incluso arrays.
+
+```
+var threeArr = [1, 4, 6];
+var oneDown = threeArr.pop();
+console.log(oneDown); // Returns 6
+console.log(threeArr); // Returns [1, 4]
+```
+
+Use la función .pop() para eliminar el último elemento de myArray, asignando el valor "emergente" a removeFromMyArray.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/manipulate-arrays-with-pop.js)
+
+### Manipulate Arrays With shift()
+
+``pop()`` siempre elimina el último elemento de una matriz. ¿Qué pasa si quieres eliminar el primero?. Ahí es donde entra en juego ``.shift()``. Funciona igual que .pop(), excepto que elimina el primer elemento en lugar del último.
+
+Use la función ``.shift()`` para eliminar el primer elemento de myArray, asignando el valor "desplazado" a removeFromMyArray.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/manipulate-arrays-with-shift.js)
+
+### Manipulate Arrays With unshift()
+
+No solo puede desplazar elementos fuera del comienzo de una matriz, sino que también puede desplazar elemento al comienzo de una matriz, es decir agregar elementos delante de la matriz.
+
+``.unshift`` funciona exactamente como .push(), pero en lugar de agregar el elemento al final de la matriz, ``.unshift()`` agrega el elemento al comienzo de la matriz.
+
+Agregue ["Paul",35] al comienzo de la variable myArray usando unshift().
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/manipulate-arrays-with-unshift.js)
+
+### Shopping List
+
+
+
 
 
 
