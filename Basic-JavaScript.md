@@ -4,15 +4,12 @@
 
 * [Introduction to JavaScript](#Introduction)
 
-* [Comment Your JavaScript Code](#Comment)
-
 
 <a name="Introduction"></a> 
 ## Introduction to JavaScript
 
 JavaScript es un lenguaje de programación de alto nivel que admiten todos los navegadores web modernos. También es una de las tecnologías principales de la web, junto con HTML y CSS que pueden haber aprendido anteriormente. Esta sección cubrirá conceptos básicos de JavaScript, que van desde variables y aritmética hasta objetos y bucles.
 
-<a name="Comment"></a>
 ### Comment Your JavaScript Code
 
 Los comentarios son líneas de código que JavaScript ignorará intencionalmente. Los comentarios son una excelente manera de dejar notas para usted y para otras personas que luego necesitarán averiguar qué hace ese código.
@@ -461,6 +458,189 @@ A veces necesitarás construir un string, estilo Mad Libs. Al usar el operador d
 Establezca ``myName`` en una cadena igual a su nombre y cree ``myStr`` con ``myName`` entre las cadenas ``My name is`` y `` and I am well!".
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/constructing-strings-with-variables.js)
+
+### Appending Variables to Strings
+
+Así como podemos construir una cadena sobre múltiples líneas a partir de literales de cadena, también podemos agregar variables a una cadena usando el operador más igual a (+=).
+
+Ejemplo:
+
+```
+var anAdjective = "awesome!";
+var ourStr = "freeCodeCamp is ";
+ourStr += anAdjective;
+```
+
+Establezca ``someAdjective`` y añádalo a ``myStr`` usando el operador ``+=``.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/appending-variables-to-strings.js).
+
+### Find the Length of a String
+
+Puede encontrar la longitud de un valor de string escribiendo ``.length`` después de la variable de cadena o literal de cadena.
+
+`` "Alan Peter".length; // 10``
+
+Por ejemplo, si creamos una varibale ``var firstName = "Charles"``, podríamos averiguar cual es la longitud de la cadena ``Charles`` utilizando la propiedad tal que : ``firstName.length``.
+
+Use la propiedad .length para contar la cantidad de caracteres en la variable lastName y asignarla a lastNameLength.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/find-the-length-of-a-string.js)
+
+### Use Bracket Notation to Find the First Character in a String
+
+La notación de corchetes es una forma e obtener un carácter en un índice específico dentro de una cadena.
+
+La mayoría de los lenguajes de programación modernos, como JavaScript, no comienzan a contar en 1 como lo hacen los humanos. Comienzan en 0. Esto se conoce como indexación basada en cero.
+
+Por ejemplo, el carácter en el índice 0 en la palabra "Charles" es "C". Entonces, si ``var firstName="Charles"``, puede obtener el valor de la primera letra de la cadena utilizando ``firstName[0]``.
+
+Use la notación de corchetes para encontrar el primer carácter en la variable lastName y asígnelo a firstLetterOfLastName.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/use-bracket-notation-to-find-the-first-character-in-a-string.js)
+
+### Understand String Immutability
+
+En JavaScript, los valores de string son inmutables, lo que significa que no pueden modificarse una vez creados.
+
+Por ejemplo, el siguiente código:
+
+```
+var myStr = "Bob";
+myStr[0] = "J";
+
+```
+No puede cambiar el valor de myStr a "Job", porque el contenido de myStr no puede modificarse. Tenga en cuenta que esto no significa que myStr no se puede cambiar, solo que los caracteres individuales de un literal de cadena no se pueden cambiar. La única forma de cambiar myStr sería asignarlo con una nueva cadena, como esta:
+
+```
+var myStr = "Bob";
+myStr = "Job";
+```
+Corrija la asignación anterior a myStr para que contenga el valor de cadena de Hello World utilizando el enfoque que se muestra en el ejemplo anterior.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/understand-string-immutability.js)
+
+### Use Bracket Notation to Find the Nth Character in a String
+
+También puede usar la notación de corchetes para obtener el carácter en otras posiciones dentro de una cadena. 
+
+Recuerde que las computadoras comienzan a contar en 0, por lo que el primer carácter es en realidad el carácter cero.
+
+Intentemos establecer ``thirdLetterOfLastName`` para que sea igual a la tercera letra de la variable lastName usando la notación de corchetes.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/use-bracket-notation-to-find-the-nth-character-in-a-string.js)
+
+### Use Bracket Notation to Find the Last Character in a String
+
+Para obtener la última letra de una cadena, puede restar uno de la longitud de la cadena.
+
+Por ejemplo, si `` var firstName ="Charles";`` puede obtenerr el valor de la última letra de la cadena utilizando ``firstName [firstName.length - 1]``.
+
+Use la notación de corchetes para encontrar el último carácter en la variable lastName.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/use-bracket-notation-to-find-the-last-character-in-a-string.js)
+
+### Use Bracket Notation to Find the Nth-to-Last Character in a String
+
+Puede usar el mismo principio que acabamos de utilizar para recuperar el último carácter de una cadena para recuperar el enésimo carácter. 
+
+Por ejemplo, puede obtener el valor de la penúltima letra de la cadena ``var firstName = "Charles"`` cadena utilizando ``firstName[firstName.length - 3]``
+
+Use la notación de corchetes para encontrar el penúltimo carácter en la cadena de lastName.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/use-bracket-notation-to-find-the-nth-to-last-character-in-a-string.js)
+
+### Word Blanks
+
+Ahora usaremos nuestro conocimiento de cadenas para construir un juego de palabras de estilo "Mad Libs" que llamamos "Word Blanks". Creará una oración de estilo "Fiil in the Blanks".
+
+En un juego de "Mad Libs", se le proporcionan oraciones con algunas palabras que faltan, como sustantivos, verbos, adjetivos y adverbios. Luego, completa las piezas que faltan con palabras que elijas de manera que la oración completa tenga sentido.
+
+Considere esta oración -" It was really ____, and we ____ ourselves ____" Esta oración tiene tres piezas faltantes: un adjetivo, un verbo y un adverbio, y podemos agregar palabras de nuestra elección para completarlo. Luego podemos asignar la oración completa a una variable de la siguiente manera:
+
+```
+var sentence = "It was really " + "hot" + ", and we " + "laughed" + " ourselves " + "silly" + ".";
+```
+En este desafío, le proporcionamos un sustantivo, un verbo, un adjetivo y un adverbio. Debe formar una oración completa con las palabras que elija, junto con las palabras que proporcionamos.
+
+Necesitará usar el operador de concatenación de cadenas ``+`` para construir una cadena, usando las variables proporcionadas: myNoun, myAdjetive, myVerb y myAdverb. Luego asignará la cadena formada a la variable wordBlanks. No debe cambiar las palabras asignadas a las variables.
+
+También tendrá que tener en cuenta los espacios en su cadena, de modo que la oración final tenga espacios entre todas las palabras. El resultado debe ser una oración completa.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/word-blanks.js)
+
+### Store Multiple Values in one Variable using JavaScript Arrays
+
+Con las variables de matriz de JavaScript, podemos almacenar varios datos en un solo lugar.
+
+Comienza una declaración de matriz con un corchete de apertura, termina con un corchete  de cierre y coloca una coma entre cada entrada, de esta manera:
+
+```
+var sandwich = ["peanut butter", "jelly", "bread"]
+```
+
+Modifique la nueva matriz myArray para que contenga tanto una cadena como un número (en ese orden).
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/store-multiple-values-in-one-variable-using-javascript-arrays.js)
+
+### Nest one Array within Another Array
+
+También puede anidar matrices dentro de otras matrices, como esta: `` [["Bulls", 23], ["White Sox", 45]]`` . Esto también se llama una matriz multidimensional.
+
+Cree una matriz anidada llamada myArray.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/nest-one-array-within-another-array.js)
+
+### Access Array Data with Indexes 
+
+Podemos acceder a los datos dentro de las matrices usando índices.
+
+Los índices de matriz se escriben en la misma notación de corchetes que usan las cadenas, excepto que en lugar de especificar un carácter, están especificando una entrada en la matriz. Al igual que las cadenas, las matrices usan indexación basada en cero, por lo que el primer elemento de una matriz tiene como índice 0.
+
+Ejemplo:
+
+```
+var array = [50,60,70];
+array[0]; // equals 50
+var data = array[1];  // equals 60
+```
+Nota: No debería haber espacio entre el nombre de la matriz y los corchetes, como array [0]. Aunque JavaScript puede procesar esto correctamente, esto puede confundir a otros programadores que leen su código.
+
+Cree una variable llamada myData y configúrela para que sea igual al primer valor de myArray usando la notación de corchetes.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/access-array-data-with-indexes.js)
+
+### Modify Array Data With Indexes
+
+A diferencia de las cadenas, las entradas de las matrices son mutables y se pueden cambiar libremente. 
+
+Ejemplo:
+
+```
+var ourArray = [50,40,30];
+ourArray[0] = 15; // equals [15,40,30]
+```
+
+__Nota__
+
+No debería haber espacios entre el nombre de la matriz y los corchetes, como array [0]. Aunque JavaScript puede procesar esto correctamente, esto puede confundir a otros programadores que leen su código
+
+Modifique los datos almacenados en el índice 0 de myArray a un valor de 45.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/modify-array-data-with-indexes.js).
+
+### Access Multi-Dimensional Arrays With Indexes
+
+
+
+
+
+
+
+
+
+
+
 
 
 
