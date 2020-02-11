@@ -874,7 +874,131 @@ Modifique la función welcomeToBooleans para que devuelva verdadero en lugar de 
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/understanding-boolean-values.js)
 
-### 
+### Use Conditional Logic with If Statements
+
+Las declaraciones ``if`` se utilizan para tomar decisiones en el código. La palabra clave ``if`` le dice a JavaScript que ejecute el código entre llaves bajo ciertas condiciones, definidas entre paréntesis. Estas condiciones se conocen como condicionales booleanas y solo pueden ser verdaderas o falsas.
+
+Cuando la condición se evalúa como verdadera, el programa ejecuta la declaración dentro de las llaves. Cuando la condición booleana se evalúa como falsa, la instrucción dentro de las llaves no se ejecutará.
+
+Pseudocódigo.
+
+```
+if (condition is true) {
+  statement is executed
+}
+```
+Ejemplo.
+
+```
+function test (myCondition) {
+  if (myCondition) {
+     return "It was true";
+  }
+  return "It was false";
+}
+test(true);  // returns "It was true"
+test(false); // returns "It was false"
+```
+
+Cuando se llama al función test, con el valor de true, la instrucción if evalúa myCondition para ver si es verdadero o no. Como es verdadero, la función devuelve It was true. Cuando llamamos a la función test con valor de false, myCondition no es verdadero y la instrucción entre llaves no se ejecuta y la función devuelve It was false.
+
+Cree una instrucción if dentro de la función para devolver ``"Yes, that was true"`` si el parámetro ``wasThatTrue`` es verdadero y devuelve ``"No, that was false"`` de lo contrario.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/use-conditional-logic-with-if-statements.js)
+
+### Comparison with the Equality Operator
+
+ Hay muchos operadores de comparación en JavaScript. Todos estos operadores devuelven un valor booleano true o false.
+
+El operador más básico es el operador de igualdad ``==``. El operador de igualdad compara dos valores y devuelve verdadero si son equivalentes o falso si no lo son. Tenga en cuenta que la igualdad es diferente de la asignación ``=``, que asigna el valor a la derecha del operador a una variable a la izquierda.
+
+```
+function equalityTest(myVal) {
+  if (myVal == 10) {
+     return "Equal";
+  }
+  return "Not Equal";
+}
+```
+
+Si myVal es igual a 10, el operado de igualdad devuelve verdadero, por lo que se ejecutará el código entre llaves, y la función devolverá "Equal". De lo contrario, la función devolverá "Not Equal". Para que JavaScript compare dos tipos de datos diferentes (por ejemplo, números y cadenas), debe convertir un tipo a otro. Esto se conoce como "Type Coercion". Sin embargo, una vez que lo hace, puede comparar los términos de la siguiente manera.
+
+```
+1   ==  1   // true
+1   ==  2   // false
+1   == '1'  // true
+"3" ==  3   // true
+```
+
+Agregue el operador de igualdad a la línea indicada para que la función devuelve "Equal" cuando val sea equivalente a 12.
+
+El código con la función se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/comparison-with-the-equality-operator.js)
+
+### Comparison with the Strict Equality Operator
+
+La igualdad estricta (``===``) es la contraparte del operador de igualdad ==. Sin embargo, a diferencia del operador de igualdad, que intenta convertir ambos valores en comparación con un tipo común, el operador de igualdad estricta no realiza una conversión de tipo.
+
+Si los valores que se comparan tienen diferentes tipos, se consideran desiguales y el operador de igualdad estricta devolverá falso.
+
+Ejemplo:
+
+```
+3 ===  3   // true
+3 === '3'  // false
+```
+En el segundo  ejemplo, · 3 es un tipo de número y '3' es un tipo de cadena.
+
+Use el operador de igualdad estricta en  la instrucción if para que la función devuelva "Equal" cuando val es estrictamente igual a 7.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/comparison-with-the-strict-equality-operator.js)
+
+### Practice comparing different values
+
+En los últimos dos desafíos aprendimos sobre el operador de igualdad (==) y el operador de igualdad estricta (===). Hagamos una revisión rápida y practiquemos el uso de estos operadores un poco más.
+
+Si los valores que se comparan no son del mismo tipo, el operador de igualdad realizará una conversión de tipo y luego evaluará los valores. Sin embargo, el operador de igualdad estricta comparará tanto el tipo de datos como el valor tal cual, sin convertir un tipo a otro.
+
+Ejemplo.
+
+```
+3 == '3'  // returns true because JavaScript performs type conversion from string to number
+3 === '3' // returns false because the types are different and type conversion is not performed
+```
+Nota. En JavaScript, puede determinar el tipo de una variable o un valor con el operador ``typeof``, de la siguiente manera.
+
+```
+typeof 3   // returns 'number'
+typeof '3' // returns 'string'
+```
+
+La función compareEquality en el editor compara dos valores usando el operador de igualdad. Modifique la función para que devuelva "Equal" solo cuando los valores sean estrictamente iguales. 
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/practice-comparing-different-values.js)
+
+### Comparison with the Inequality Operator
+
+El operador de desigualdad (``!=``) es lo opuesto al operador de igualdad. Significa, no es igual y devuelve falso donde la igual devolvería verdadero y viceversa. Al igual que el operador de igualdad, el operador de desigualdad convertirá tipos de datos de valores al comparar.
+
+Ejemplos:
+
+```
+1 !=  2     // true
+1 != "1"    // false
+1 != '1'    // false
+1 != true   // false
+0 != false  // false
+```
+Agregue el operador de desigualdad != en la instrucción if para que la función devuelva "Not Equal" cuando val no es equivalente a 99.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/comparison-with-the-inequality-operator.js)
+
+### Comparison with the Strict Inequality Operator
+
+
+
+
+
+
 
 
 
