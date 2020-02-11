@@ -1467,6 +1467,117 @@ El código con la solución se encuentra aquí:[Download](https://github.com/Jos
 
 ### Build JavaScript Objects
 
+Es posible que haya escuchado el término ``object`` antes. 
+
+Los objetos son similares a las matrices, excepto que en lugar de usar índices para acceder y modificar sus, usted accede a los datos en los objetos a través de lo que se llaman ``propierties``.
+
+Los objetos son útiles para almacenar datos de forma estructurada y pueden representar objetos del mundo real, como un gato.
+
+Aquí hay un ejemplo:
+
+```
+var cat = {
+  "name": "Whiskers",
+  "legs": 4,
+  "tails": 1,
+  "enemies": ["Water", "Dogs"]
+};
+```
+
+En este ejemplo, todas las propiedades se almacenan como cadenas, ``name``, ``legs``, ``tails``. Sin embargo, también se puede usar números como propiedades. Incluso puede omitir las comillas para las propiedades de cadena de una sola palabra, de la siguiente manera:
+
+```
+var anotherObject = {
+  make: "Ford",
+  5: "five",
+  "model": "focus"
+};
+
+Sin embargo, si su objeto tiene propiedades que no son cadenas, JavaScript las escribirá automáticamente como cadenas.
+
+Haga un objeto que represente un perro llamado myDog que contenga las propiedades, "name" (a string), "legs", "tails" and "friends"
+
+Puede establecer estad propiedades de objeto a los valores que desee, siempre que name sea una cadena, patas , colas sean números y amigos sea un array.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/build-javascript-objects.js)
+
+### Accessing Object Properties with Dot Notation
+
+Hay dos maneras de acceder a las propiedades de un objeto: notación de punto (``.``) y notación de corchetes ``[]``, similar a una matriz.
+
+La notación de puntos es la que se usa cuando conoce el nombre de la propiedad a la que intenta acceder con anticipación.
+
+Aquí hay una muestra del uso de la notación de punto. Para leer la propiedad de un objeto:
+
+```
+var myObj = {
+  prop1: "val1",
+  prop2: "val2"
+};
+var prop1val = myObj.prop1; // val1
+var prop2val = myObj.prop2; // val2
+```
+Lea los valores de propiedad de testObj usando la notación de punto. Establezca la variable hatValue igual a la propiedad hat y establezca la variable shirtValue igual a la propiedad del objeto shirt.
+
+El código con la solución se encuentra aquí: [Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/accessing-object-properties-with-dot-notation.js)
+
+### Accessing Object Properties with Bracket Notation
+
+La segunda forma de acceder a las propiedades de un objeto es la notación de corchetes []. Si la propiedad del objeto al que intenta acceder tiene un espacio en su nombre, deberá usar la notación de corchetes.
+
+Sin embargo, aún puede usar la notación de corchetes en las propiedades de los objetos sin espacios.
+
+Aquí hay una muestra del uso de la notación de corchetes para leer la propiedad de un objeto:
+
+```
+var myObj = {
+  "Space Name": "Kirk",
+  "More Space": "Spock",
+  "NoSpace": "USS Enterprise"
+};
+myObj["Space Name"]; // Kirk
+myObj['More Space']; // Spock
+myObj["NoSpace"];    // USS Enterprise
+```
+ Tenga en cuenta que los nombres de propiedad con espacios deben estar entre comillas, simples o dobles.
+
+Lea los valores de las propiedades "an entree" y "the drink" de testObj usando la notación de corchetes y asígnelos a entreValue y drinkValue respectivamente.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/accessing-object-properties-with-bracket-notation.js)
+
+### Accessing Object Properties with Variables
+
+Otro uso de la notación de corchetes en los objetos es acceder a una propiedad que se almacena como el valor de una variable. Esto puede ser muy útil para recorrer las propiedades de un objeto o al acceder a una table de búsqueda.
+
+Aquí hay un ejemplo del uso de una variable para acceder a una propiedad:
+
+```
+var dogs = {
+  Fido: "Mutt",  Hunter: "Doberman",  Snoopie: "Beagle"
+};
+var myDog = "Hunter";
+var myBreed = dogs[myDog];
+console.log(myBreed); // "Doberman"
+```
+Otra forma en que puede usar este concepto es cuando el nombre de la propiedad se recopila dinámicamente durante la ejecución del programa, de la siguiente manera:
+
+```
+var someObj = {
+  propName: "John"
+};
+function propPrefix(str) {
+  var s = "prop";
+  return s + str;
+}
+var someProp = propPrefix("Name"); // someProp now holds the value 'propName'
+console.log(someObj[someProp]); // "John"
+```
+
+Tenga en cuenta que no usamos comillas alrededor del nombre de la variable cuando lo usamos para acceder a la propiedad porque estamos usando el valor de la variable, no el nombre.
+
+Use la variable playerNumber para buscar el player 16 en testObj usando la notación de corchetes. Luego asigne ese nombre a la variable del player.
+
+El código con la solución se encuentra aquí:[Download]()
 
 
 
