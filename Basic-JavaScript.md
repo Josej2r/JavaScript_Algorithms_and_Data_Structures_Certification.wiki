@@ -1415,6 +1415,61 @@ El código con la solución se encuentra aquí:[Download](https://github.com/Jos
 
 ### Return Early Pattern for Functions
 
+Cuando se alcanza una declaración de return, la ejecución de la función actual se detiene y el control vuelve a la ubicación de la llamada.
+
+Ejemplo:
+
+```
+function myFun() {
+  console.log("Hello");
+  return "World";
+  console.log("byebye")
+}
+myFun();
+```
+
+Lo anterior emite "Hello" a la consola, devuelve "World" , pero "byebye" nunca se emite, porque la función sale en la declaración de return.
+
+Modifique la función abTest para que si a o b sea menor que 0, la función saldrá inmediantamente con un valor undefined.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/return-early-pattern-for-functions.js)
+
+
+### Counting Cards
+
+En el juego de casino BlackJack, un jugador puede obtener una ventaja sobre la casa haciendo un seguimiento del número relativo de cartas altas y bajas que quedan en el mazo. Esto se llama conteo de cartas. 
+
+Tener más cartas altas restantes en el mazo favorece al jugador. A cada tarjeta se le asigna un valor de acuerdo con la tabla a continuación. Cuando el conteo es positivo, el jugador debe apostar alto. Cuando el conteo es cero o negativo, el jugador debe apostar bajo.
+
+__Count Change__ | __Cards__
+--|--
++1 | 2, 3, 4, 5, 6
+0 | 7, 8, 9
+-1 | 	10, 'J', 'Q', 'K', 'A'
+
+
+Escribirás una función de conteo de cartas. Recibirá un parámetro de tarjeta, que puede ser un número o una cadena, e incrementará o disminuirá la variable de conteo global de acuerdo con el valor de la tarjeta. La función devolverá una cadena con el conteo actual y la cadena Bet si el conteo es positivo, Hold si el conteo es cero o negativo. El conteo actual y la decisión del jugador (Bet or Hold) deben estar separados por un solo espacio.
+
+Ejemplo de salida.
+
+-3 Hold
+
+5 Bet
+
+Ayuda:
+No reinicie el count a 0 cuando el valor es 7,8 o 9.
+
+No devuelva un array.
+
+No incluya comillas simples o dobles en la salida.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/counting-cards.js)
+
+### Build JavaScript Objects
+
+
+
+
 
 
 
