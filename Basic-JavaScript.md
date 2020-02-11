@@ -1384,7 +1384,37 @@ switch(val) {
 ```
 Cambie las declaraciones if/else if encadenadas en una declaración switch.
 
-El código con la solución se encuentra aquí:[Download]()
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/replacing-if-else-chains-with-switch.js)
+
+### Returning Boolean Values from Functions
+
+Puede recordar la comparación con el operador de igualdad que todos los operadores de comparación devuelven un valor booleano verdadero o falso.
+
+Algunas veces las personas usan una declaración if/else para hacer una comparación como esta:
+
+```
+function isEqual(a,b) {
+  if (a === b) {
+    return true;
+  } else {
+    return false;
+  }
+}
+```
+Pero hay una mejor manera de hacer esto. Como === devuelve verdadero o falso, podemos devolver el resultado de la comparación:
+
+```
+function isEqual(a,b) {
+  return a === b;
+}
+```
+
+Arregle la función isLess para eliminar las declaraciones if/else.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/returning-boolean-values-from-functions.js)
+
+### Return Early Pattern for Functions
+
 
 
 
