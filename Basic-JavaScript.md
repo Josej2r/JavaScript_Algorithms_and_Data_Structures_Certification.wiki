@@ -1103,6 +1103,148 @@ El código con la solución se encuentra aquí:[Download](https://github.com/Jos
 
 ### Comparisons with the Logical Or Operator
 
+El operador lógico or ``||`` devuelve verdadero si cualquiera de los operandos es verdadero. De lo contrario, devuelve falso.
+
+El operador lógico está compuesto por dos símbolos ``||``.
+
+El siguiente patrón debería parecer familiar desde puntos de referencia anteriores:
+
+```
+if (num > 10) {
+  return "No";
+}
+if (num < 5) {
+  return "No";
+}
+return "Yes";
+```
+
+devolverá "Yes" solo si num está entre 5 y 10 (5 y 10 incluidos). La misma lógica se puede escribir como:
+
+```
+if (num > 10 || num < 5) {
+  return "No";
+}
+return "Yes";
+```
+
+Combine las dos declaraciones if en una declaración que devuelve "Outside" si val no está entre 10 y 20 inclusive. De lo contrario, devolverá "Inside".
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/comparisons-with-the-logical-or-operator.js)
+
+### Introducing Else Statements
+
+Cuando una condición para una instrucción if es verdadera, se ejecuta el bloque de código que le sigue. ¿Qué pasa cuando esa condición es falsa? Normalmente else, se puede ejecutar un bloque de código alternativo.
+
+```
+if (num > 10) {
+  return "Bigger than 10";
+} else {
+  return "10 or Less";
+}
+```
+Combine las declaraciones if en una sola declaración if/else.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/introducing-else-statements.js)
+
+### Introducing Else If Statements
+
+Si tienes varias condiciones que deben abordarse, puede encadenar declaraciones if junto con declaraciones else if.
+
+```
+if (num > 15) {
+  return "Bigger than 15";
+} else if (num < 5) {
+  return "Smaller than 5";
+} else {
+  return "Between 5 and 15";
+}
+```
+Convierta la lógica para usar declaraciones else if.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/introducing-else-if-statements.js) 
+
+### Logical Order in If Else Statements
+
+El orden es importante en las declaraciones if, else if.
+
+La función se ejecuta de arriba a abajo, por lo que tendrá que tener cuidado con la declaración que viene primero.
+
+Tome estas dos funciones como ejemplo.
+
+Aquí está el primero:
+
+```
+function foo(x) {
+  if (x < 1) {
+    return "Less than one";
+  } else if (x < 2) {
+    return "Less than two";
+  } else {
+    return "Greater than or equal to two";
+  }
+}
+```
+Y el segundo simplemente cambia el orden de las declaraciones:
+
+```
+function bar(x) {
+  if (x < 2) {
+    return "Less than two";
+  } else if (x < 1) {
+    return "Less than one";
+  } else {
+    return "Greater than or equal to two";
+  }
+}
+```
+
+Si bien estas dos funciones se ven casi idénticas si pasamos un número a ambas, obtendremos salidas diferentes.
+
+```
+foo(0) // "Less than one"
+bar(0) // "Less than two"
+```
+
+Cambie el orden de la lógica en la función para que devuelva las declaraciones correctas en todos los casos.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/logical-order-in-if-else-statements.js)
+
+### Chaining If Else Statements
+
+Las declaraciones if/else se pueden encadenar juntas para una lógica compleja. Aquí hay un pseudocódigo de múltiples if /else if encadenadas:
+
+```
+if (condition1) {
+  statement1
+} else if (condition2) {
+  statement2
+} else if (condition3) {
+  statement3
+. . .
+} else {
+  statementN
+}
+```
+Escriba declaraciones if / else if encadenadas para cumplir las siguientes condiciones:
+
+``num < 5`` - return "Tiny"
+
+``num < 10`` - return "Small"
+
+``num < 15`` - return "Medium"
+
+``num < 20`` - return "Large"
+
+``num >= 20`` - return "Huge"
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/chaining-if-else-statements.js)
+
+### Golf Code
+
+
+
+
 
 
 
