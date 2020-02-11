@@ -1242,6 +1242,152 @@ El código con la solución se encuentra aquí:[Download](https://github.com/Jos
 
 ### Golf Code
 
+En el juego golf, cada hoyo tiene un par, lo que significa el número promedio de golpes que se espera que haga un golfista para hundir la pelota en un hoyo para completar el juego. Dependiendo de qué tan arriba o abajo estén los strokes hay un apodo diferente.
+
+Su función se pasará el par y strokes como argumentos. Devuelve la cadena correcta de acurdo con esta tabla que enumeran los trozos en orden de prioridad. De arriba (más alto) a abajo (más bajo):
+
+
+Strokes| Return
+-- | --
+1 |"Hole-in-one!"
+<= par - 2 | "Eagle"
+par - 1 | "Birdie"
+ par | "Par" 
+ par + 1 | "Bogey"
+ par + 2 | "Double Bogey" 
+ ``>= par + 3`` | "Go Home!"
+
+
+par y strokes siempre serán números positivos. Hemos agregado una variedad de todos los nombres para su conveniencia.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/golf-code.js)
+
+### Selecting from Many Options with Switch Statements
+
+Si tiene muchas opciones para elegir, use una declaración de cambio. Una instrucción switch prueba un valor y puede tener muchas instrucciones de caso que definen varios valores posibles. Las declaraciones se ejecutan desde el primer ``case`` coincidente hasta que se encuentra el ``break``.
+
+Aquí hay un ejemplo: 
+
+```
+switch(lowercaseLetter) {
+  case "a":
+    console.log("A");
+    break;
+  case "b":
+    console.log("B");
+    break;
+}
+```
+Los valores de los casos se pruebas con igualdad estricta (===). El break le dice a JavaScript que deje de ejecutar declaraciones. Si se omite el salto, se ejecutará la siguiente instrucción.
+
+Escriba una declaración de cambio que pruebe val y establezca la respuesta para las siguientes condiciones:
+
+1 - "alpha"
+
+2 - "beta"
+
+3 - "gamma"
+
+4 - "delta"
+
+El código con la solución se encuentra aquí: [Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/selecting-from-many-options-with-switch-statements.js)
+
+### Adding a Default Option in Switch Statements
+
+En una declaración ``switch`` es posible que no pueda especificar todos los valores posibles como declaraciones. En su lugar, puede agregar la declaración predeterminada que se ejecutará si no se encuentran declaraciones de casos coincidentes. Piense en ello como la última declaración else en un cadena if / else.
+
+Una declaración ``default`` debería ser el último caso.
+
+```
+switch (num) {
+  case value1:
+    statement1;
+    break;
+  case value2:
+    statement2;
+    break;
+...
+  default:
+    defaultStatement;
+    break;
+}
+```
+
+Escriba una declaración de cambio para establecer la respuesta para las siguientes condiciones:
+
+"a" - "apple"
+
+"b" - "bird"
+
+"c" - "cat"
+
+default - "stuff"
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/adding-a-default-option-in-switch-statements.js)
+
+### Multiple Identical Options in Switch Statements
+
+Si la declaración break se omite del caso de una declaración de case, las siguientes declaraciones de case se ejecutan hasta que se encuentra un break. Si tiene varias entradas con la misma salida, puede representarlas en una declaración de case como esta:
+
+```
+switch(val) {
+  case 1:
+  case 2:
+  case 3:
+    result = "1, 2, or 3";
+    break;
+  case 4:
+    result = "4 alone";
+}
+```
+Los casos 1, 2 y 3 producen la misma salida.
+
+Escriba una declaración de case para establecer la respuesta para los siguientes rangos:
+
+1-3 - "Low"
+
+4-6 - "Mid"
+
+7-9 - "High"
+
+Nota: Deberá tener una declaración de caso para cada número en el rango.
+
+El código  con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/multiple-identical-options-in-switch-statements.js)
+
+### Replacing If Else Chains with Switch 
+
+Si tiene muchas opciones para elegir, una declaración switch puede ser más fácil de escribir que muchas declaraciones if /else if encadenadas. El siguiente :
+
+```
+if (val === 1) {
+  answer = "a";
+} else if (val === 2) {
+  answer = "b";
+} else {
+  answer = "c";
+}
+```
+
+Puede sustituirse por:
+
+```
+switch(val) {
+  case 1:
+    answer = "a";
+    break;
+  case 2:
+    answer = "b";
+    break;
+  default:
+    answer = "c";
+}
+```
+Cambie las declaraciones if/else if encadenadas en una declaración switch.
+
+El código con la solución se encuentra aquí:[Download]()
+
+
+
 
 
 
