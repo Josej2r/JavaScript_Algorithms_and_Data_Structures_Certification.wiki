@@ -994,6 +994,117 @@ El código con la solución se encuentra aquí:[Download](https://github.com/Jos
 
 ### Comparison with the Strict Inequality Operator
 
+El operador de desigualdad estricta ``!==`` es el opuesto lógico del operador de igualdad estricta. Significa , estrictamente no igual, y devuelve falso donde la igualdad estricta devolvería verdadero y viceversa. La desigualdad estricta no convertirá los tipos de datos.
+
+```
+3 !==  3   // false
+3 !== '3'  // true
+4 !==  3   // true
+```
+Agregue el operador de desigualdad estricta a la instrucción if para que la función devuelva "Not Equal" cuando val no sea estrictamente igual a 17.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/comparison-with-the-inequality-operator.js)
+
+### Comparison with the Greater Than Operator
+
+El operador mayor que ``>`` compara los valores de dos números. Si el número a la izquierda es mayor que el número a la derecha, devuelve verdadero. De lo contrario, devuelve falso.
+
+Al igual que el operador de igualdad, mayor que convertirá tipos de datos de valores al comparar.
+
+Ejemplos.
+
+```
+5   >  3   // true
+7   > '3'  // true
+2   >  3   // false
+'1' >  9   // false
+```
+Agregue el operador mayor que a las líneas indicadas para que las declaraciones de retorno tengan sentido.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/comparison-with-the-greater-than-operator.js)
+
+### Comparison with the Greater Than Or Equal To Operator
+
+El operador mayor o igual que ``>=`` compara los valores de dos números. Si el número a la izquierda es mayor o igual que el número a la derecha, devuelve verdadero. De lo contrario, devuelve falso.
+
+Al igual que el operador igualdad, mayor o igual que el operador convertirá los tipos de datos al comparar.
+
+Ejemplos:
+
+```
+6   >=  6   // true
+7   >= '3'  // true
+2   >=  3   // false
+'7' >=  9   // false
+```
+Agregue el operador mayor o igual que a las líneas indicadas para que las declaraciones de retorno tengan sentido.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/comparison-with-the-greater-than-or-equal-to-operator.js)
+
+### Comparison with the Less Than Operator
+
+El operador menor que ``<`` compara los valores de dos números. Si el número a la izquierda es menor que el número a la derecha, devuelve verdadero. De lo contrario, devuelve falso. Al igual que el operador de igualdad, menos que el operador convierte los tipos de datos al comparar.
+
+Ejemplos:
+
+```
+2   < 5  // true
+'3' < 7  // true
+5   < 5  // false
+3   < 2  // false
+'8' < 4  // false
+```
+Agregue el operador menor que a las líneas indicadas para que las declaraciones de retorno tengan sentido.
+
+El código con la solución se encuentra aquí: [Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/comparison-with-the-less-than-operator.js)
+
+### Comparison with the Less Than Or Equal To Operator
+
+El operador menor o igual que ``<=`` compara valores de dos números. Si el número a la izquierda es menor o igual que el número a la derecha, devuelve verdadero. Si el número de la izquierda es mayor que el número de la derecha, devuelve falso. Al igual que el operador de igualdad, menor o igual que convierte los tipos de datos. 
+
+Ejemplo:
+
+```
+4   <= 5  // true
+'7' <= 7  // true
+5   <= 5  // true
+3   <= 2  // false
+'8' <= 4  // false
+```
+Agregue el operador menor o igual a las líneas indicadas para que las declaraciones de retorno tengan sentido.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/comparison-with-the-less-than-or-equal-to-operator.js)
+
+### Comparisons with the Logical And Operator
+
+A veces necesitará probar más de una cosa a la vez. El operador lógico ``&&`` devuelve verdadero si y solo si los operandos a la izquierda y derecha son verdaderos.
+
+Se podría logar el mismo efecto anidando una declaración if dentro de otro if:
+
+```
+if (num > 5) {
+  if (num < 10) {
+    return "Yes";
+  }
+}
+return "No";
+```
+solo devolverá "Yes" si num es mayor que 5 y menor que 10. La misma lógica se puede escribir como:
+
+```
+if (num > 5 && num < 10) {
+  return "Yes";
+}
+return "No";
+```
+Reemplace las dos declaraciones if con una declaración, utilizando el operador &&, que devolverá "True" si el valor es menor o igual a 50 y mayor o igual a 25. De lo contrario, devolverá "No".
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/comparisons-with-the-logical-and-operator.js)
+
+### Comparisons with the Logical Or Operator
+
+
+
 
 
 
