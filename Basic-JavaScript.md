@@ -1787,6 +1787,70 @@ Acceda al objeto myStorage y asigne el contenido de la propiedad glove box a la 
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/accessing-nested-objects.js)
 
+### Accessing Nested Arrays
+
+Como hemos visto en ejemplos anteriores, los objetos pueden contener tanto objetos anidados como matrices anidadas. De manera similar al acceso a objetos anidados, la notación de parche de matriz se puede encadenar para acceder a matrices anidadas.
+
+Aquí un ejemplo de cómo acceder a una matriz anidada:
+
+```
+var ourPets = [
+  {
+    animalType: "cat",
+    names: [
+      "Meowzer",
+      "Fluffy",
+      "Kit-Cat"
+    ]
+  },
+  {
+    animalType: "dog",
+    names: [
+      "Spot",
+      "Bowser",
+      "Frankie"
+    ]
+  }
+];
+ourPets[0].names[1]; // "Fluffy"
+ourPets[1].names[0]; // "Spot"
+```
+
+Recupere el segundo árbol de la variable myPlants utilizando la notación de punto de objeto y matriz.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/accessing-nested-arrays.js)
+
+### Record Collection
+
+Te dan un objeto JSON que representa una parte de tu colección de álbumes musicales y número de identificación único como clave. No todos los álbumes tienen información completa.
+
+Escriba una función que toma  la ``id`` de un álbum como ``2548``, un ``prop`` como ``artist`` o ``track`` y un ``value`` como ``Addicted to Love`` para modificar los datos en la colección.
+
+Si el ´´prop´´ no es ´´tracks´´ y el ``value`` no esta vacío, actualice o establezca el ``value`` para la propiedad del álbum de grabación.
+
+Su función siempre debe devolver el objeto de colección completo.
+
+Existen varias reglas para manejar datos incompletos:
+
+Si prop es ``track`` pero el álbum no tiene una propiedad ``tracks``, cree una matriz vacía antes de agregar el nuevo valor a la propiedad correspondiente del álbum.
+
+Si el accesorio es ``tracks`` y el value no está vacío, inserte el valor al final de la matriz de tracks existente del álbum.
+
+Si el valor está vacio, elimine la propiedad de ``prop``.
+
+Consejo:
+
+Use la notación de corchetes para acceder a las propiedades del objeto con variables.
+
+Emplee el método push.
+
+El código con la solución se encuentra aquí:[Download]()
+
+
+
+
+
+
 
 
 
