@@ -1846,6 +1846,167 @@ Emplee el método push.
 
 El código con la solución se encuentra aquí:[Download]()
 
+### Iterate with JavaScript While Loops
+
+Puede ejecutar el mismo código varias veces utilizando un bucle.
+
+El primer tipo de ciclo que aprendemos se llama ciclo ``while`` porque se ejecuta mientras una condición específica es verdadera y se detiene una vez que esa condición ya no es verdadera. 
+
+```
+var ourArray = [];
+var i = 0;
+while(i < 5) {
+  ourArray.push(i);
+  i++;
+}
+```
+
+En el código anterior, el ciclo while se ejecutará cinco veces y agregará los números del 0 al 4 a nuestra matriz.
+
+Intentemos que funcione un ciclo while empujando los valores a una matriz.
+
+Agreguemos los números del 5 al 0 inclusive en orden descendente a myArray usando un ciclo while.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/iterate-with-javascript-while-loops.js)
+
+### Iterate with JavaScript For Loops
+
+Puede ejecutar el mismo código varias veces utilizando un bucle. 
+
+El tipo más común de los bucles de JavaScript se denomina bucle ``for`` porque se ejecuta por un número específico de veces.
+
+Los bucles se declaran con tres expresiones opcionales separadas por un punto y coma.
+
+`` for ([initialization]; [condition]; [final-expression])``
+
+La instrucción de inicialización se ejecuta una sola vez antes de que comience el ciclo. Normalmente se usa para definir y configurar su variable de bucle.
+
+La declaración de condición se evalúa al comienzo de cada iteración del bucle y continuará mientras se evalúe como verdadera. Cuando la condición es falsa al comienzo de la iteración, el ciclo dejará de ejecutarse. Esto significa que si la condición comienza como falsa, su ciclo nunca se ejecutará.
+
+La expresión final se ejecuta al final de cada iteración del ciclo, antes de la siguiente verificación de condición y generalmente se usa para aumentar o disminuir su contador de ciclo.
+
+En el siguiente ejemplo, inicializamos con i=0 e iteramos mientras nuestra condición i<5 es verdadera. Incrementaremos i en 1 en cada iteración de bucle con i++ como nuestra expresión final. 
+
+```
+var ourArray = [];
+for (var i = 0; i < 5; i++) {
+  ourArray.push(i);
+}
+```
+ourArray ahora contiene [0,1,2,3,4].
+
+Use un bucle for para trabajar para insertar los valores del 1 al 5 en myArray.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/iterate-with-javascript-for-loops.js)
+
+### Iterate Odd Numbers With a For Loop
+
+Para los bucles no tiene que iterar uno a la vez. Al cambiar nuestra expresión final, podemos contar por números pares.
+
+Comenzaremos en i=0 y realizaremos un ciclo mientras i<10. Incrementando i en 2 cada ciclo con i+=2.
+
+```
+var ourArray = [];
+for (var i = 0; i < 10; i += 2) {
+  ourArray.push(i);
+}
+```
+ahora ourArray contiene [0,2,4,6,8]. Cambiemos nuestra inicialización para que podamos contar por número impares.
+
+Empuje los números impares del 1 al 9 a myArray usando un bucle for.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/iterate-odd-numbers-with-a-for-loop.js)
+
+### Count Backwards With a For Loop
+
+Un bucle for también puede contar hacia atrás, siempre que podamos definir las condiciones correctas.
+
+Para contar hacia atrás por dos, necesitaremos cambiar nuestras inicialización, condición y expresión final.
+
+Comenzaremos en i=10, y realizaremos un ciclo mientras i>0. Disminuiremos i en 2 cada ciclo con i+=2:
+
+```
+var ourArray = [];
+for (var i=10; i > 0; i-=2) {
+  ourArray.push(i);
+}
+
+Ahora ourArray contiene [10,8,6,4,2]. Cambiemos nuestra inicialización y expresión final para que podamos contar hacia atrás de dos en dos para los números impares.
+
+Empuje los números impares del 9 al 1 en myArray usando un bucle for.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/count-backwards-with-a-for-loop.js)
+
+### Iterate Through an Array with a For Loop
+
+Una tarea común en JavaScript es iterar a través del contenido de una matriz. Una forma de hacerlo es con un bucle for. Este código generará cada elemento de la matríz arr a la consola:
+
+```
+var arr = [10, 9, 8, 7, 6];
+for (var i = 0; i < arr.length; i++) {
+   console.log(arr[i]);
+}
+```
+Recuerde que las matrices tienen una indexación basada en cero, lo que significa que el último índice de la matriz es length-1. Nuestra condición para este bucle es `` i < arr.length`` , que se detiene el bucle cuando i es igual a ``length``. En este caso la última es ``i===4``, es decir , cuando es igual a la longitud de arr y sale 6 en la consola.
+
+Declare e inicialice una variable ``total`` a cero. Use un bucle for para agregar el valor de cada elemento de la matriz myArr al total.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/iterate-through-an-array-with-a-for-loop.js)
+
+### Nesting For Loops
+
+Si tiene una matriz multidimensional, puede usar la misma lógica que el punto de ruta anterior para recorrer tanto la matriz como cualquier matriz secundaria. Aquí hay un ejemplo:
+
+```
+var arr = [
+  [1,2], [3,4], [5,6]
+];
+for (var i=0; i < arr.length; i++) {
+  for (var j=0; j < arr[i].length; j++) {
+    console.log(arr[i][j]);
+  }
+}
+```
+Esto genera cada subelemento en arr uno a la vez. Tenga en cuenta que para el bucle interno, estamos verificando la length de arr[i] ya que arr[i] es en sí mismo una matriz.
+
+Modifique la función multiplyAll para que multiplique la variable del producto por cada número en las submatrices de arr.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/nesting-for-loops.js).
+
+### Iterate with JavaScript Do...While Loops
+
+El siguiente tipo de bucle que aprenderá se llama bucle ``do ...while``. Se llama un bucle do..while porque primero hará una pasada del código dentro del bucle sin importar qué, y luego continuará ejecutando el bucle mientras la condición especificada se evalúa como verdadera.
+
+```
+var ourArray = [];
+var i = 0;
+do {
+  ourArray.push(i);
+  i++;
+} while (i < 5);
+```
+El ejemplo anterior se comportara de manera similar a otros tipos de bucles, y la matriz resultante se verá como [0, 1, 2, 3, 4]. Sin embargo, lo que hace el do...while diferente a otros bucles es cómo se comporta cuando la condición falla en la primera verificación. Veamos esto en acción: aquí hay un ciclo while regular que ejecutará el código en el siempre que i<5:
+
+```
+var ourArray = []; 
+var i = 5;
+while (i < 5) {
+  ourArray.push(i);
+  i++;
+}
+```
+En este ejemplo, inicializamos el valor de ourArray en una matriz vacía y el valor de i a 5. Cuando ejecutamos el ciclo while, la condición se evalúa como falsa porque no es menor que 5, por lo que no ejecutamos el código dentro del ciclo. El resultado es que ourArray terminará sin valores agregados, y aún se verá como [] cuando todo el código en el ejemplo anterior haya terminado de ejecutarse.Ahora, eche un vistazo a un bucle do...while:
+
+```
+var ourArray = []; 
+var i = 5;
+do {
+  ourArray.push(i);
+  i++;
+} while (i < 5);
+```
+
+
 
 
 
