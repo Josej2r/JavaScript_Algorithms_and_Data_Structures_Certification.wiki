@@ -1715,7 +1715,8 @@ myObj.hasOwnProperty("middle"); // false
 
 Modifique la función checkObj para probar myObj para checkProp. Si se encuentra la propiedad, devuelva el valor de esa propiedad. Si no, devuelve "Not Found".
 
-El código con la solución se encuentra aquí:[Download]()
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/testing-objects-for-properties.js)
+
 
 
 
