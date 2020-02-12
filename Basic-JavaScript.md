@@ -1758,6 +1758,33 @@ Nota: Deberá colocar una coma después de cada objeto en la matriz, a menos que
 
 Agregue un nuevo álbum a la matriz myMusic. Agregue cadenas de artist y title, numero de release_year y formats de cadenas.
 
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/manipulating-complex-objects.js)
+
+### Accessing Nested Objects
+
+Se puede acceder a las subpropiedades de los objetos encadenando la notación de punto o paréntesis. 
+
+Aquí hay un objeto anidado:
+
+```
+var ourStorage = {
+  "desk": {
+    "drawer": "stapler"
+  },
+  "cabinet": {
+    "top drawer": { 
+      "folder1": "a file",
+      "folder2": "secrets"
+    },
+    "bottom drawer": "soda"
+  }
+};
+ourStorage.cabinet["top drawer"].folder2;  // "secrets"
+ourStorage.desk.drawer; // "stapler"
+```
+
+Acceda al objeto myStorage y asigne el contenido de la propiedad glove box a la variable gloveBoxContents. Utilice la notación de puntos para todas las propiedades donde sea posible, de lo contrario utilice la notación de corchetes.
+
 El código con la solución se encuentra aquí:[Download]()
 
 
