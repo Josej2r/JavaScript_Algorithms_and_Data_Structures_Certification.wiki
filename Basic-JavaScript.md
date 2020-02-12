@@ -1695,11 +1695,28 @@ result = lookup[val];
 
 // Change this value to test
 phoneticLookup("charlie");
-```
-
+``` 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/using-objects-for-lookups.js).
 
 ### Testing Objects for Properties
+
+A veces es útil verificar si la propiedad de un objeto dado existe o no. Podemos usar el método ``.hasOwnProperty(propname)`` de los objetos para determinar si ese objeto tiene el nombre de propiedad dado ``.hasOwnProperrty()`` devuelve verdadero o falso si se encuentra la propiedad o no.
+
+Ejemmplo:
+
+```
+var myObj = {
+  top: "hat",
+  bottom: "pants"
+};
+myObj.hasOwnProperty("top");    // true
+myObj.hasOwnProperty("middle"); // false
+```
+
+Modifique la función checkObj para probar myObj para checkProp. Si se encuentra la propiedad, devuelva el valor de esa propiedad. Si no, devuelve "Not Found".
+
+El código con la solución se encuentra aquí:[Download]()
+
 
 
 
