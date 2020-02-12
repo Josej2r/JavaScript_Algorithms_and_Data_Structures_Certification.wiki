@@ -1492,6 +1492,8 @@ var anotherObject = {
   5: "five",
   "model": "focus"
 };
+```
+
 
 Sin embargo, si su objeto tiene propiedades que no son cadenas, JavaScript las escribirá automáticamente como cadenas.
 
@@ -1547,7 +1549,7 @@ El código con la solución se encuentra aquí:[Download](https://github.com/Jos
 
 ### Accessing Object Properties with Variables
 
-Otro uso de la notación de corchetes en los objetos es acceder a una propiedad que se almacena como el valor de una variable. Esto puede ser muy útil para recorrer las propiedades de un objeto o al acceder a una table de búsqueda.
+Otro uso de la notación de corchetes en los objetos es acceder a una propiedad que se almacena como el valor de una variable. Esto puede ser muy útil para recorrer las propiedades de un objeto o al acceder a una tabla de búsqueda.
 
 Aquí hay un ejemplo del uso de una variable para acceder a una propiedad:
 
@@ -1577,7 +1579,129 @@ Tenga en cuenta que no usamos comillas alrededor del nombre de la variable cuand
 
 Use la variable playerNumber para buscar el player 16 en testObj usando la notación de corchetes. Luego asigne ese nombre a la variable del player.
 
-El código con la solución se encuentra aquí:[Download]()
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/accessing-object-properties-with-variables.js)
+```
+// Setup
+var testObj = {
+  12: "Namath",
+  16: "Montana",
+  19: "Unitas"
+};
+
+// Only change code below this line;
+
+var playerNumber = 16;       // Change this Line
+var player = testObj[playerNumber];   // Change this Line
+```
+
+### Updating Object Properties
+
+Después de haber creado un objeto JavaScript, puede actualizar sus propiedades en cualquier momento al igual que actualizaría cualquier otra variable. Puede usar la notación de punto o corchete para actualizar.
+
+Por ejemplo, echemos un vistazo a ourDog:
+
+```
+var ourDog = {
+  "name": "Camper",
+  "legs": 4,
+  "tails": 1,
+  "friends": ["everything!"]
+};
+```
+Como es un perro paticularmente feliz, cambiemos su nombre a "Happy Camper".
+
+Así es como actualizamos la propiedad del nombre de su objeto: 
+
+`` ourDog.name="Happy Camper";`` o `` ourDog ["name] = "Happy Camper"; ``
+
+Ahora, cuando evaluamos ourDog.name, en lugar de obtener "Camper", obtendremos su nuevo nombre, "Happy Camper".
+
+Actualice la propiedad del nombre de myDog. Cambiemos su nombre de "Coder" a "Happy Coder". Puede usar la notación de punto o corchete.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/updating-object-properties.js)
+
+### Add New Properties to a JavaScript Object
+
+Puede agregar nuevas propiedades a los objetos JavaScript existentes de la misma manera que los modificaría. 
+
+Así es como agregaríamos una propiedad "barK" a ourDog:
+
+``ourDog.bark = "bow-wow";`` o `` ourDog["bark]= "bow-wow";``
+
+Ahora cuando evaluamos ourDog.bark, obtendremos su ladrido, "bow-wow".
+
+Agregue una propiedad "bark" a myDog y configúrelo como un sonido de perro, como "woof". Puede usar la notación de punto o corchete.
+
+El código con la solución se encuentra aquí: [Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/add-new-properties-to-a-javascript-object.js)
+
+### Delete Properties from a JavaScript Object
+
+También podemos eliminar propiedades de objetos como este:
+
+`` delete ourDog.bark;``
+
+Elimina la propiedad "tails" de myDog. Puede usar la notación de punto o corchete.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/delete-properties-from-a-javascript-object.js)
+
+### Using Objects for Lookups
+
+Los objetos pueden considerarse como un almacenamiento de key/value , como un diccionario. Si tiene datos tabulares, puede usar un objeto para "buscar" valores en lugar de una declaración switch o una cadena if/else. Esto es más útil cuando sabe que sus datos de entrada están limitados a un cierto rango.
+
+Aquí hay un ejemplo de una simple búsqueda inversa del alfabeto:
+
+```
+var alpha = {
+  1:"Z",
+  2:"Y",
+  3:"X",
+  4:"W",
+  ...
+  24:"C",
+  25:"B",
+  26:"A"
+};
+alpha[2]; // "Y"
+alpha[24]; // "C"
+
+var value = 2;
+alpha[value]; // "Y"
+```
+Convierta la declaración de cambio en un objeto llamado lookup. Úselo para buscar val y asignar la cadena asociada a la variable de result.
+
+```
+// Setup
+function phoneticLookup(val) {
+  var result = "";
+
+  // Only change code below this line
+    var lookup = {
+    "alpha": "Adams",
+
+     "bravo":"Boston",
+
+     "charlie": "Chicago",
+
+     "delta": "Denver",
+
+     "echo": "Easy",
+
+     "foxtrot": "Frank",
+  };
+result = lookup[val];
+  // Only change code above this line
+  return result;
+}
+
+// Change this value to test
+phoneticLookup("charlie");
+```
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/using-objects-for-lookups.js).
+
+### Testing Objects for Properties
+
+
 
 
 
