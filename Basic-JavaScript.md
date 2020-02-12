@@ -1785,7 +1785,7 @@ ourStorage.desk.drawer; // "stapler"
 
 Acceda al objeto myStorage y asigne el contenido de la propiedad glove box a la variable gloveBoxContents. Utilice la notación de puntos para todas las propiedades donde sea posible, de lo contrario utilice la notación de corchetes.
 
-El código con la solución se encuentra aquí:[Download]()
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/accessing-nested-objects.js)
 
 
 
