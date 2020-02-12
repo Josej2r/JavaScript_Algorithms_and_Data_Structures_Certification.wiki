@@ -1718,6 +1718,47 @@ Modifique la función checkObj para probar myObj para checkProp. Si se encuentra
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/testing-objects-for-properties.js)
 
 
+### Manipulating Complex Objects
+
+A veces es posible que desee almacenar datos en una estructura de datos flexible. Un objeto JavaScript es una forma de manejar datos flexibles. Permiten combinaciones arbitrarias de string, numbers, booleans, arrays, functions y objects.
+
+Aquí hay un ejemplo de una estructura de datos compleja:
+
+```
+var ourMusic = [
+  {
+    "artist": "Daft Punk",
+    "title": "Homework",
+    "release_year": 1997,
+    "formats": [ 
+      "CD", 
+      "Cassette", 
+      "LP"
+    ],
+    "gold": true
+  }
+];
+```
+Esta es una matriz que contiene un objeto dentro. El objeto tiene varias piezas de metadatos sobre un álbum. También tiene una matriz "formats" anidada. Si desea agregar más registros de álbumes, puede hacerlo agregando registros a la matriz de nivel superior. Los objetos contienen datos en una propiedad, que tiene un formato clave-valor. En el ejemplo anterior, "artist": "Daft Punk" es una propiedad que tiene una clave de "artist" y un valor de "Daft Punk". [JavaScript Object Notation](https://www.json.org/json-en.html) o __JSON__ es un formato de intercambio de datos relacionado que se utiliza para almacenar datos.
+
+```
+{
+  "artist": "Daft Punk",
+  "title": "Homework",
+  "release_year": 1997,
+  "formats": [ 
+    "CD",
+    "Cassette",
+    "LP"
+  ],
+  "gold": true
+}
+```
+Nota: Deberá colocar una coma después de cada objeto en la matriz, a menos que sea el último objeto en la matriz.
+
+Agregue un nuevo álbum a la matriz myMusic. Agregue cadenas de artist y title, numero de release_year y formats de cadenas.
+
+El código con la solución se encuentra aquí:[Download]()
 
 
 
