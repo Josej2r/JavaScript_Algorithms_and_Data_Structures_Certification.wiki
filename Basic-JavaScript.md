@@ -2241,7 +2241,8 @@ Continuando con el desafío anterior, le brindamos otra oportunidad para crear u
 
 Hemos definido una función llamada rangeOfNumbers con dos parámetros. La función debe devolver una matriz de enteros que comienza con un número representado por el parámetro startNum y termina con un número representado por el parámetro endNum. El número inicial siempre será menor o igual que el número final. Su función debe usar la recusión llamándose a sí misma y no usar bucles de ningún tipo. También debería funcionar para los casos en que startNum y endNum son iguales.
 
-El código con la solución se encuentra aquí:[Download](). 
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/use-recursion-to-create-a-range-of-numbers.js). 
+
 
 
 
