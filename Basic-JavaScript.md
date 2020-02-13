@@ -2059,7 +2059,7 @@ Si ``name`` no corresponde a ningún contacto, devuelva ``No such contact``.
 
 Si ``prop`` no corresponde a ninguna propiedad valida de un contacto que coincida con el ``name``, devuelva ``No such property``.
 
-El código con la solución se encuentra aquÍ:[Download]()
+El código con la solución se encuentra aquÍ:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/profile-lookup.js)
 
 ### Generate Random Fractions with JavaScript
 
