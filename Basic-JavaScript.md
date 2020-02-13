@@ -2006,6 +2006,44 @@ do {
 } while (i < 5);
 ```
 
+En este caso, inicializamos el valor de i a 5, tal como hicimos con el ciclo while. Cuando llegamos a la siguiente línea, no hay condición para evaluar, así que vamos código dentro de las llaves y lo ejecutamos. Agregamos un solo elemento a la matriz y luego incrementaremos i antes de llegar a la verificación de condición. Cuando finalmente evaluamos la condición de i<5 en la última línea, vemos que ahora es 6, que falla la verificación condicional, por lo que salimos del ciclo y terminamos. Al final del ejemplo anterior, el valor de ourArray es [5]. Esencialmente, un bucle do...while asegura que el código dentro del bucle se ejecutará al menos una vez. Intentemos hacer un do...while para trabajar empujando valores a una matriz.
+
+Cambie el ciclo while en el código a un ciclo do...while para que el ciclo empuje  solo el número 10 a myArray, e i sea igual a 11 cuando su código haya terminado de ejecutarse.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/iterate-with-javascript-do...while-loops.js)
+
+### Replace Loops using Recursion
+
+La recursión es el concepto de que una función puede expresarse en términos de sí misma. Para ayudar a comprender esto, comience por pensar en la siguiente tarea, multiplique los elementos de 0 a n inclusive en una matriz para crear el producto de esos elementos. Usando un bucle for, puedes hacer esto:
+
+```
+  function multiply(arr, n) {
+    var product = arr[0];
+    for (var i = 1; i <= n; i++) {
+        product *= arr[i];
+    }
+    return product;
+  }
+```
+Sin embargo, observe que ``multiply(arr, n) == multply(arr, n-1) * arr[n]`` Eso significa que puede reescribir multiply en términos de sí mismo y nunca necesitará usar un bucle.
+
+```
+  function multiply(arr, n) {
+    if (n <= 0) {
+      return arr[0];
+    } else {
+      return multiply(arr, n - 1) * arr[n];
+    }
+  }
+```
+La versión recursiva de multiply se descompone así. En el caso base, donde n<=0, devuelve el resultado, arr[0]. Para valores mayores de n, se llama a sí mismo, pero con n-1. Esa llamada a la función se evalúa de la misma manera, llamando a multiply hasta n=0. En este punto, todas las funciones pueden regresar y multiply original devuelve la respuesta.
+
+Nota. Las funciones recursivas deben tener un caso base cuando regresan sin volver a llamar a la función ( en este ejemplo, cuando n<=0), de lo contrario, nunca podrán finalizar la ejecución.
+
+Escribe una función recursiva, sum(arr, n), que devuelva la sima de los elementos de 0 a n inclusive en una matriz arr.
+
+El código con la solución se encuentra aquí:[Download]()
+
 
 
 
