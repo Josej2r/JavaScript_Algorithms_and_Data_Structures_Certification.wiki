@@ -1930,6 +1930,7 @@ var ourArray = [];
 for (var i=10; i > 0; i-=2) {
   ourArray.push(i);
 }
+```
 
 Ahora ourArray contiene [10,8,6,4,2]. Cambiemos nuestra inicialización y expresión final para que podamos contar hacia atrás de dos en dos para los números impares.
 
