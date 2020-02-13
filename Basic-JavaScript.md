@@ -2043,7 +2043,203 @@ Nota. Las funciones recursivas deben tener un caso base cuando regresan sin volv
 
 Escribe una función recursiva, sum(arr, n), que devuelva la sima de los elementos de 0 a n inclusive en una matriz arr.
 
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/replace-loops-using-recursion.js)
+
+### Profile Lookup
+
+Tenemos una variedad de objetos que representan a diferentes personas en nuestras lista de contactos.
+
+Se ha escrito un función ``lookUpProfile`` que toma el ``name`` y una propiedad (prop)como argumentos.
+
+La función debe verificar si el ``name`` es el ``fistName`` de un contacto y la propiedad dada es una propiedad de ese contacto.
+
+Si ambas son verdaderas, devuelva el ``value`` de esa propiedad.
+
+Si ``name`` no corresponde a ningún contacto, devuelva ``No such contact``.
+
+Si ``prop`` no corresponde a ninguna propiedad valida de un contacto que coincida con el ``name``, devuelva ``No such property``.
+
+El código con la solución se encuentra aquÍ:[Download]()
+
+### Generate Random Fractions with JavaScript
+
+Los números aleatorios son útiles para crear comportamientos aleatorios. 
+
+JavaScript tiene una función ``Math.random()`` que genera un número decimal aleatorio entre 0 (inclusive) y no hasta 1(excluido). Por lo tanto, Math.random puede devolver un 0 pero nunca devolver un 1.
+
+Nota. Al igual que el almacenamiento de valores con el operador =, todas las llamadas a funciones se resolverá antes de que se ejecute el retorno, por lo que podemos devolver el valor de la función Math.random().
+
+Cambie randomFraction para devolver un número aleatorio en lugar de devolver 0.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/generate-random-fractions-with-javascript.js)
+
+### Generate Random Whole Numbers with JavaScript
+
+Es genial que podamos generar números decimales aleatorios, pero es aún más útil si lo usamos par generar números enteros aleatorios.
+
+1. Use ``Math.random()`` para generar un decimal aleatorio.
+2. Multiplique ese número decimal aleatorio por 20.
+3. Use otra funcion, ``Math.floor ()`` para redondear el número a su número entero mas cercano (creo que al más bajo).
+
+Recuerde que Math.random() nunca puede devolver un 1 y debido a que estamos redondeando hacia abajo, es imposible obtener 20. Esta técnica nos dará un número entro 0 y 19.
+
+Poniendo todo junto, así es como se ve nuestro código: 
+
+``Math.floor(Math.random() * 20);``
+
+Estamos llamando a Math.random(), multiplicando el resultado por 20, luego pasando el valor a la función Math.floor() para redondear el valor al número entero más cercano.
+
+Use esta técnica para generar y devolver un número entero aleatorio entre 0 y 9.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/generate-random-whole-numbers-with-javascript.js)
+
+### Generate Random Whole Numbers within a Range
+
+En lugar de generar un número aleatorio entre cero y un número dado como lo hicimos antes, podemos generar un número aleatorio que se encuentre dentro de un rango de dos números específicos. 
+
+Para hacer esto, definiremos un número mínimo ``min`` y un número máximo ``max``.
+
+Aquí está la fórmula que usaremos. Tómese un momentos para leerlo e intente comprender qué está haciendo este código:
+
+`` Math.floor(Math.random() * (max - min + 1)) + min`` 
+
+Cree una función llamada randomRange que tome un rango myMin y myMax y devuelva un número aleatorio que sea mayor o igual que myMin, y que sea menor o igual que myMax, inclusive.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/generate-random-whole-numbers-within-a-range.js)
+
+### Use the parseInt Function
+
+La función ``parseInt()`` analiza un string y devuelve un entero. Aquí hay un ejemplo:
+
+``var a = parseInt("007");``
+
+La función anterior convierte la cadena "007" en un entero 7. Si el primer carácter de la cadena no se puede convertir en un número, devuelve ``NaN``.
+
+Use parseInt() en la función convertToInteger para que  convierta la cadena de entrada str en un entero y lo devuelva.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/use-the-parseint-function.js)
+
+### Use the parseInt Function with a Radix
+
+La función ``parseInt()`` analiza una cadena y devuelve un entero. Se necesita un segundo argumento para la raíz, que especifica la base del número en la cadena. La raíz puede ser un número entero entre 2 y 36.
+
+La llamada a la función se ve así:
+
+``parseInt(string, radix);``
+
+Y aquí hay un ejemplo:
+
+``var a = parseInt("11", 2);``
+
+La variable radix dice que "11" está en el sistema binario, o base 2. Este ejemplo convierte la cadena "11" en un número entero 3.
+
+Use parseInt() en la función convertToInteger para que convierta un número binario en un entero y lo devuelva.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/use-the-parseint-function-with-a-radix.js)
+
+### Use the Conditional (Ternary) Operator
+
+El operador condicional, también llamado operador ternario, se puede usar como una expresión if-else de una línea.
+
+La sintaxis es:
+
+``condition ? statement-if-true : statement-if-false;``
+
+La siguiente función utiliza una instrucción if-else para verificar una condición:
+
+```
+function findGreater(a, b) {
+  if(a > b) {
+    return "a is greater";
+  }
+  else {
+    return "b is greater";
+  }
+}
+```
+Esto puede reescribirse usando el operador condicional:
+
+```
+function findGreater(a, b) {
+  return a > b ? "a is greater" : "b is greater";
+}
+```
+Use el operador condicional en la función checkEqual para verificar si dos números son iguales o no. La función debe devolver "Equal" o "Not Equal".
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/use-the-conditional-ternary-operator.js)
+
+### Use Multiple Conditional (Ternary) Operators
+
+En el desafío anterior, usaste un único operador condicional. También puede encadenarlos para verificar múltiples condiciones. 
+
+La siguiente función usa sentencias if, else if y else para verificar múltiples condiciones.
+
+```
+function findGreaterOrEqual(a, b) {
+  if (a === b) {
+    return "a and b are equal";
+  }
+  else if (a > b) {
+    return "a is greater";
+  }
+  else {
+    return "b is greater";
+  }
+}
+```
+
+La función anterior puede reescribirse usando múltiples operadores condicionales:
+
+```
+function findGreaterOrEqual(a, b) {
+  return (a === b) ? "a and b are equal" 
+    : (a > b) ? "a is greater" 
+    : "b is greater";
+}
+```
+Sin embargo, esto debe usarse con cuidado ya que el uso de múltiples operadores condicionales sin sangría adecuada puede hacer que su código sea difícil de leer. Por ejemplo:
+
+```
+function findGreaterOrEqual(a, b) {
+  return (a === b) ? "a and b are equal" : (a > b) ? "a is greater" : "b is greater";
+}
+```
+Use múltiples operadores condicionales en la función checkSign para verificar si un número es positivo, negativo o cero. La función debe devolver "positive", "negative" o "zero".
+
+El código con la función se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/use-multiple-conditional-ternary-operators.js)
+
+### Use Recursion to Create a Countdown
+
+En un desafío anterior, aprendió a usar la recursividad para reemplazar un bucle for. Ahora, veamos una función más compleja que devuelve una matriz de enteros consecutivos que comienzan con 1 hasta el número pasado a la función.
+
+Como se mencionó en el desafío anterior, habrá un caso base. El caso base le dice a la función recursiva cuando ya no necesita llamarse a sí misma. Es un caso simple donde el valor de retorno ya se conoce. También habrá una llamada recursiva que ejecuta la función original con diferentes argumentos. Si la función se escribe correctamente, finalmente se alcanzará el caso base.
+
+Por ejemplo, supongamos que desea escribir una función recursiva que devuelva una matriz que contenga los números del 1 al n. Esta función deberá aceptar un argumento n, que represente el número final. Entonces tendrá que llamarse a sí mismo con valores progresivamente más pequeños de n hasta que llegue a 1. Puede escribir la función  de la siguiente manera:
+
+```
+function countup(n) {
+  if (n < 1) {
+    return [];
+  } else {
+    const countArray = countup(n - 1);
+    countArray.push(n);
+    return countArray;
+  }
+}
+console.log(countup(5)); // [ 1, 2, 3, 4, 5 ]
+
+```
+Al principio, esto parece contradictorio ya que el valor de n disminuye, pero los valores en la matriz final está aumentando. Esto sucede porque la insercción ocurre en último lugar, después de que la llamada recursiva ha regresado. El punto donde n es empujado a la matriz, la cuenta (n-1) ya ha sido evaluada y devuelta [1, 2, ..., n - 1].
+
+Hemos definido una función llamada countdown con un parámetro n. La función debe usar la recursión para devolver una matriz que contiene los enteros n a 1 en función del parámetro n. Si se llama a la función con un número menor que 1, la función debe devolver una matriz vacía. Por ejemplo, llamar a esta función con n=5 debería devolver la matriz [5, 4, 3, 2, 1]. Su función debe usar la recursión llamándose a sí misma y no dene usar bucles de ningún tipo.
+
 El código con la solución se encuentra aquí:[Download]()
+
+
+
+
+
+
 
 
 
