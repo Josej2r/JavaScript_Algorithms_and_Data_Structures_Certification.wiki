@@ -2233,7 +2233,17 @@ Al principio, esto parece contradictorio ya que el valor de n disminuye, pero lo
 
 Hemos definido una función llamada countdown con un parámetro n. La función debe usar la recursión para devolver una matriz que contiene los enteros n a 1 en función del parámetro n. Si se llama a la función con un número menor que 1, la función debe devolver una matriz vacía. Por ejemplo, llamar a esta función con n=5 debería devolver la matriz [5, 4, 3, 2, 1]. Su función debe usar la recursión llamándose a sí misma y no dene usar bucles de ningún tipo.
 
-El código con la solución se encuentra aquí:[Download]()
+El código con la solución se encuentra aquí:[Download]().
+
+### Use Recursion to Create a Range of Numbers
+
+Continuando con el desafío anterior, le brindamos otra oportunidad para crear una función recursiva para resolver un problema.
+
+Hemos definido una función llamada rangeOfNumbers con dos parámetros. La función debe devolver una matriz de enteros que comienza con un número representado por el parámetro startNum y termina con un número representado por el parámetro endNum. El número inicial siempre será menor o igual que el número final. Su función debe usar la recusión llamándose a sí misma y no usar bucles de ningún tipo. También debería funcionar para los casos en que startNum y endNum son iguales.
+
+El código con la solución se encuentra aquí:[Download](). 
+
+
 
 
 
