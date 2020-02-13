@@ -1844,7 +1844,7 @@ Use la notación de corchetes para acceder a las propiedades del objeto con vari
 
 Emplee el método push.
 
-El código con la solución se encuentra aquí:[Download]()
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/record-collection.js)
 
 ### Iterate with JavaScript While Loops
 
