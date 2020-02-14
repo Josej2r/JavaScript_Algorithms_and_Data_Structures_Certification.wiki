@@ -2,4 +2,151 @@
 
 ## Introduction to the ES6 Challenges
 
+EMCAScript es un versión estandarizada de JavaScript con el objeto de unificar las especificaciones y características del lenguaje. Como todos los principales navegadores y tiempos de ejecución de JavaScript siguen esta especificación, el término ECMAScript es intercambiable con el término JavaScript.
+
+La mayoría de los desafíos en freeCodeCamp utilizan la especificación ES5 del lenguaje, finalizada en 2009. Pero JavaScript es un lenguaje de programación en evolución. A medida que se agregan características y se realizan revisiones, se lanzan nuevas versiones del lenguaje para uso de los desarrolladores. 
+
+La versión estandarizada más reciente se llama ES6, lanzada en 2015. Esta nueva versión del lenguaje agrega algunas características poderosas que se cubrirán en esta sección de desafíos, que incluyen:
+
+* Arrow functions
+* Classes
+* Modules
+* Promises
+* Generators
+* ``let`` y ``const``
+
+Nota: No todos los navegadores son compatibles con las funciones de ES6. Si usa ES6 en sus proyectos, es posible que necesite usar un programa (transpiler) para convertir su código ES6 en ES5 hasta que los navegadores admitan ES6.
+
+
 ### Explore Differences Between the var and let Keywords
+
+Uno de los mayores problemas al declarar variables con la palabra clave ``var`` es que puede sobrescribir las declaraciones de variables sin un erro.
+
+```
+var camper = 'James';
+var camper = 'David';
+console.log(camper);
+// logs 'David'
+```
+
+Como puede ver en el código anterior, la variable ``camper`` se declara originalmente como ``James`` y luego se invalida cono ``David``. En una aplicación pequeña, es posible que no se encuentra con este tipo de problema, pero cuando su código se hace más grande, puede sobrescribir accidentalmente una variable que no pretendía sobre escribir. Debido a que este comportamiento no arroja un erro, buscar y corregir errores se vuelve más difícil.
+
+Se introdujo una nueva palabra clave ``let`` en ES6 para resolver este problema potencial con la palabra clave ``var``. Si reemplazara ``var`` con ``let`` en la declaraciones de variables del código anterior, el resultado sería un error.
+
+```
+let camper = 'James';
+let camper = 'David'; // throws an error
+```
+
+Este error se puede ver en la consola de su navegador. Entonces, a diferencia de var, cuando se usa let, una variable con el mismo nombre solo se puede declarar una vez. Tenga en cuenta el ``use strict``. Esto habilita el __Modo Estricto__, que detecta errores de codificación comunes y acciones "inseguras". Por ejemplo:
+
+```
+"use strict";
+x = 3.14; // throws an error because x is not declared
+```
+Actualice el código para que solo use la palabra clave let.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_ES6/explore-differences-between-the-var-and-let-keywords.js)
+
+### Compare Scopes of the var and let Keywords
+
+Cuando declara una variable con la palabra clave var, se declara globalmente o localmente si se declara dentro de una función. 
+
+La palabra ``let`` se comporta de manera similar, pero con algunas características adicionales. Cuando declara una variable con la palabra let dentro de un bloque, declaración o expresión, su alcance se limita a ese bloque, declaración o expresión.
+
+Por ejemplo:
+
+```
+var numArray = [];
+for (var i = 0; i < 3; i++) {
+  numArray.push(i);
+}
+console.log(numArray);
+// returns [0, 1, 2]
+console.log(i);
+// returns 3
+```
+
+Con la palabra clave var, se declara globalmente. Entonces, cuando se ejecuta i++, actualiza la variable global. Este código es similar al siguiente:
+
+```
+var numArray = [];
+var i;
+for (i = 0; i < 3; i++) {
+  numArray.push(i);
+}
+console.log(numArray);
+// returns [0, 1, 2]
+console.log(i);
+// returns 3
+```
+
+Este comportamiento causará problemas si crea una función y la almacena para su uso posterior dentro de un bucle for que usa la variable i. Esto se debe a que la función almacenada siempre se referirá al valor de la variable global i actualizada.
+
+```
+var printNumTwo;
+for (var i = 0; i < 3; i++) {
+  if (i === 2) {
+    printNumTwo = function() {
+      return i;
+    };
+  }
+}
+console.log(printNumTwo());
+// returns 3
+```
+
+Como puede ver, printNumTwo() imprime 3 y no 2. Esto se debe a que el valor asignado a i se actualizó y printNumTwo () devuelve el i global y no el valor que tenía cuando se creó la función en el bucle for. La palabra clave ``let`` no sigue este comportamiento:
+
+```
+'use strict';
+let printNumTwo;
+for (let i = 0; i < 3; i++) {
+  if (i === 2) {
+    printNumTwo = function() {
+      return i;
+    };
+  }
+}
+console.log(printNumTwo());
+// returns 2
+console.log(i);
+// returns "i is not defined"
+
+```
+
+i no está definido porque no se declaró en el ámbito global. Solo se declara dentro de la instrucción for loop, printNumTwo() devolvió el valor correcto porque tres palabras clave son diferentes con valores únicos (0,1 y 2) fueron creadas por la palabra clave let dentro de la instrucción de bucle. 
+
+Arregle el código para que declare en la instrucción if es una variable separada de lo que declare en la primera línea de la función. Asegúrese de no usa la palabra clave var en ningún lugar de su código.
+
+Este ejercicio está diseñado para ilustrar la diferencia entre cómo var y let y el alcance de su declaración. Al programar una función similar a la utilizada en este ejercicio, a menudo es mejor usar diferentes nombres de variables para evitar confusiones.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_ES6/compare-scopes-of-the-var-and-let-keywords.js)
+
+### Declare a Read-Only Variable with the const Keyword
+
+La palabra clave ``let`` no es la única forma nueva de declarar variables. En ES6, también puede declarar variables utilizando la palabra clave ``const``
+
+``const`` tiene todas las características increíbles que tiene, con la ventaja adicional de que las variables declaradas usando ``const`` son solo de lectura. Son un valor constante, lo que significa que una vez que una variable se asigna con const, no puede reasignar.
+
+```
+"use strict";
+const FAV_PET = "Cats";
+FAV_PET = "Dogs"; // returns error
+```
+
+Como puede ver, intentar reasignar una variable declarada con const arrojará un error. Siempre debe nombrar las variables que no desea reasignar utilizando la palabra clave ``const``. Esto ayuda cuando accidentalmente intenta reasignar una variable que debe mantenerse constante. Una práctica común al nombrar constantes es usar todas las letras mayúsculas, con palabras separadas por un guión bajo.
+
+Nota: Es común que los desarrolladores usen identificadores de variables en mayúsculas para valores inmutables y minúculas o camelCase para valores mutables (objetos y matrices). En un desafío posterior, verá un ejemplo de un identificador de variable en minúsculas que se utiliza para una matriz.
+
+Cambie el código para que todas las variables se declaren usando let o const. Use let cuando quiera que cambie la variable, y const cuando quiera que la variable permanezca constante. Además, cambie el nombre de las variables declaradas con const para cumplir con las prácticas comunes, lo que significa que las constantes deben estar en mayúsculas.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_ES6/declare-a-read-only-variable-with-the-const-keyword.js)
+
+### Mutate an Array Declared with const
+
+
+
+
+
+
