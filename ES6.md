@@ -277,6 +277,76 @@ El parámetro rest elimina la necesidad de verificar la matriz de args y nos per
 
 Modifique la función ``sum`` usando el parámetro rest de tal manera que la suma de la función pueda tomar cualquier número de argumentos y devolver su suma.
 
-El código con la solución se encuentra aquí:[Download]()
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_ES6/use-the-rest-parameter-with-function-parameters.js)
+
+### Use the Spread Operator to Evaluate Arrays In-Place
+
+ES6 presenta el operador _spread_ , que nos permite expandir matrices y otras expresiones en lugares donde se esperan múltiples parámetros o elementos. 
+
+El siguiente código de ES5 utiliza ``apply()`` para calcular el valor máximo en una matriz:
+
+```
+var arr = [6, 89, 3, 45];
+var maximus = Math.max.apply(null, arr); // returns 89
+```
+Tuvimos que usar ``Math.max.apply (null, arr)`` porque ``Math.max (arr)`` devuelve ``NaN. Math.max ()`` espera argumentos separados por comas, pero no una matriz. El operador spread hace que esta sintaxis sea mucho mejor para leer y mantener.
+
+```
+const arr = [6, 89, 3, 45];
+const maximus = Math.max(...arr); // returns 89
+```
+
+``...arr`` devuelve una matriz desempaquetada. En otras palabras, extiende la matriz. Sin embargo, el operador de propagación solo funciona en el lugar, como en un argumento a una función o en una matriz literal. El siguiente código no funcionará:
+
+```
+const spreaded = ...arr; // will throw a syntax error
+```
+
+Copie todo el contenido de arr1 en otra matriz arr2 utilizando el operador spread (propagación).
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_ES6/use-the-spread-operator-to-evaluate-arrays-in-place.js)
+
+### Use Destructuring Assignment to Extract Values from Objects
+
+La _Destructuring Assignment_ es una sintaxis especial introducida en ES6, para asignar cuidadosamente los valores tomados directamente de un objeto.
+
+Considere el siguiente código ES5:
+
+```
+const user = { name: 'John Doe', age: 34 };
+
+const name = user.name; // name = 'John Doe'
+const age = user.age; // age = 34
+```
+Aquí hay una declaración de asignación equivalente utilizando la sintaxis de desectructuración ES6:
+
+```
+const { name, age } = user;
+// name = 'John Doe', age = 34
+```
+Aquí hay variables de ``name`` y ``age`` se crearán y se asignarán los valores de sus valores respectivos del objeto de usuario. Puedes ver cuánto más limpio es esto.
+
+Puede extraer tantos o pocos valores del objeto como desee.
+
+Reemplace las dos asignaciones con una asignación de desestructuraciones equivalente. Todavía debe asignar las variables today y tomorrow los valroes de today y tomorrow del objeto HIGH_TEMPERATURES.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_ES6/use-destructuring-assignment-to-extract-values-from-objects.js)
+
+### Use Destructuring Assignment to Assign Variables from Objects 
+
+La desestructurción le permite asignar un nuevo nombre de variable al extraer valores. Puede hacer esto colocando el nuevo nombre después de dos puntos al asignar el valor. 
+
+Usando el mismo objeto del último ejemplo:
+
+```
+const user = { name: 'John Doe', age: 34 };
+```
+Aquí le mostramos cómo puede asignar nuevos nombres de variables en la asignación:
+
+```
+const { name: userName, age: userAge } = user;
+// userName = 'John Doe', userAge = 34
+```
+Puede leerlo como "obtener el valor de ``user.name`` y asignarlo a una nueva variable llamada userName" y 
 
 
