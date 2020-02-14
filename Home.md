@@ -1,1 +1,5 @@
-Welcome to the JavaScript_Algorithms_and_Data_Structures_Certification wiki!
+En esta Wiki a forma de apuntes personales para el estudio, se van a ir traduciendo y documentando la información y problemas para la consecución de la certificación de JavaScript Algorithms and Data Structures que ofrece freeCodeCamp.org. 
+
+## Indice de Contenidos.
+
+* [Basic JavaScript](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/wiki/Basic-JavaScript)
