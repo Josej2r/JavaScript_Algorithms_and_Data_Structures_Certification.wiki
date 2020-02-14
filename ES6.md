@@ -162,5 +162,121 @@ Como puede ver, puede mutar el objeto [5, 6, 7] y la variable todavía apuntará
 
 Una matriz se declara como ``const s = [5, 7, 2]``. Cambie la matriz a [2, 5, 7] usando varias asignaciones de elementos.
 
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_ES6/mutate-an-array-declared-with-const.js)
+
+### Prevent Object Mutation
+
+Como se vio en el desafío anterior, la declaración ``const`` por sí sola realmente no protege sus datos de la mutación. Para garantizar que sus datos no cambien, JavaScript proporciona una función ``Object.freeze`` para evitar la mutación de datos.
+
+Una vez que el objeto está congelado, ya no puede agregar, actualizar o eliminar propiedades del mismo. Cualquier intento de cambiar el objeto será rechazado sin un error.
+
+```
+let obj = {
+  name:"FreeCodeCamp",
+  review:"Awesome"
+};
+Object.freeze(obj);
+obj.review = "bad"; // will be ignored. Mutation not allowed
+obj.newProp = "Test"; // will be ignored. Mutation not allowed
+console.log(obj); 
+// { name: "FreeCodeCamp", review:"Awesome"}
+```
+En este desafío, usará ``Object.freeze`` para evitar que las constantes matemáticas cambien. Debe congelar el objeto ´´MATH_CONSTANTS`` para que nadie pueda alterar el valor de PI, agregar o eliminar propiedades.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_ES6/prevent-object-mutation.js)
+
+### Use Arrow Functions to Write Concise Anonymous Functions
+
+En JavaScript, a menudo no necesitamos nombrar nuestras funciones, especialmente al pasar una función como argumento a otra función. En cambio, creamos funciones en línea. No necesitamos nombrar estas funciones porque no las reutilizaremos en ningún otro lugar.
+
+Para lograr esto, a menudo usamos la siguiente sintaxis:
+
+```
+const myFunc = function() {
+  const myVar = "value";
+  return myVar;
+}
+```
+ES6 nos proporciona el azúcar sintáctico para no tener que escribir funciones anónimas de esta manera. En su lugar, puede usar la sintaxis de la función de flecha.
+
+```
+const myFunc = () => {
+  const myVar = "value";
+  return myVar;
+}
+```
+Cuando no hay un cuerpo de función, y solo un valor de retorno, la sintaxis de la función de flecha le permite omitir el return, así como los corchetes que rodean el código. Esto ayuda a simplificar funciones más pequeñas en declaraciones de una línea:
+
+```
+const myFunc = () => "value";
+```
+Este código aún devolverá value por defecto.
+
+Vuelva a escribir la función asignada a la variable magic que devuelve una nueva Date() para usar la sintaxis de flecha. También asegúrese de que no se defina nada con var.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_ES6/use-arrow-functions-to-write-concise-anonymous-functions.js)
+
+### Write Arrow Functions with Parameters
+
+Al igual que una función normal, puede pasar argumentos a una función de flecha.
+
+```
+// doubles input value and returns it
+const doubler = (item) => item * 2;
+```
+Si una función de flecha tiene un argumento único, los paréntesis que encierran el argumento pueden omitirse.
+
+```
+// the same function, without the argument parentheses
+const doubler = item => item * 2;
+```
+Es posible pasar más de un argumento a una función de flecha.
+
+```
+// multiplies the first input value by the second and returns it
+const multiplier = (item, multi) => item * multi;
+```
+
+Vuelva a escribir la función myContact que agrega el contenido de arr2 a arr1 para que la función usa la sintaxis de la función de flecha.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_ES6/write-arrow-functions-with-parameters.js)
+
+### Set Default Parameters for Your Functions
+
+Para ayudarnos a crear funciones más flexibles, ES6 presenta parámetros predeterminados para las funciones.
+
+Mira este código:
+
+```
+const greeting = (name = "Anonymous") => "Hello " + name;
+
+console.log(greeting("John")); // Hello John
+console.log(greeting()); // Hello Anonymous
+```
+
+El parámetro predeterminado se activa cuando el argumento no está especificado ( no está definido). Como puede ver en el ejemplo anterior, el name del parámetro recibirá su valor predeterminado "Anonymous" cuando no proporcione un valor para el parámetro. Puede agregar valores predeterminados para tantos parámetros como desee.
+
+Modifique el increment de la función agregando parámetros predeterminados para que agregue 1 al number si value no se especifica.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_ES6/set-default-parameters-for-your-functions.js)
+
+### Use the Rest Parameter with Function Parameters
+
+Para ayudarnos a crear funciones más flexibles, ES6 introduce el parámetro ``rest`` para parámetros de función. Con el parámetro rest (son los ... ), puede crear funciones que toman un número variable de argumentos. Estos argumentos se almacenan en una matriz a la que se puede acceder más tarde desde el interior de la función.
+
+Mira este código:
+
+```
+function howMany(...args) {
+  return "You have passed " + args.length + " arguments.";
+}
+console.log(howMany(0, 1, 2)); // You have passed 3 arguments.
+console.log(howMany("string", null, [1, 2, 3], { })); // You have passed 4 arguments.
+```
+El parámetro rest elimina la necesidad de verificar la matriz de args y nos permite aplicar ``map()``, ``filter ()`` y ``reduce()`` en la matriz de parámetros.
+
+Modifique la función ``sum`` usando el parámetro rest de tal manera que la suma de la función pueda tomar cualquier número de argumentos y devolver su suma.
+
 El código con la solución se encuentra aquí:[Download]()
+
 
