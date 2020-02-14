@@ -386,6 +386,27 @@ El código con la solución se encuentra aquí:[Download](https://github.com/Jos
 
 ### Use Destructuring Assignment to Assign Variables from Arrays
 
+ES6 hace que las matrices de desestructuración sean tan fáciles como los objetos de desestructuración.
+
+Una diferencia clave entre los operadores extendido (spread) y la desestructuración de la matriz es que el operador extendido desempaquetada todo el contenido de una matriz en una lista separada por comas. En consecuencia, no puede elegir qué elementos deseas asignar a las variables.
+
+Desestructurar una matriz nos permite hacer exactamente eso:
+
+```
+const [a, b] = [1, 2, 3, 4, 5, 6];
+console.log(a, b); // 1, 2
+```
+
+A la variable ``a`` se le asigna el primer valor de la matriz, y a ``b`` se le asigna el  segundo valor de la matriz. También podemos acceder al valor en cualquier índice en una matriz con desestructuración mediante el uso de comas para alcanzar el índice deseado:
+
+```
+const [a, b,,, c] = [1, 2, 3, 4, 5, 6];
+console.log(a, b, c); // 1, 2, 5
+```
+Utilice la asignación de desestructuración para intercambiar los valores de a y b para que a reciba el valor almacenado en b y b reciba el valor almacenado en a .
+
+El código con la solución se encuentra aquí:[Download]()
+
 
 
 
