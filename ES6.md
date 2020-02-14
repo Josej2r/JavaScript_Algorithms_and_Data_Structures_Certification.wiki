@@ -347,6 +347,49 @@ Aquí le mostramos cómo puede asignar nuevos nombres de variables en la asignac
 const { name: userName, age: userAge } = user;
 // userName = 'John Doe', userAge = 34
 ```
-Puede leerlo como "obtener el valor de ``user.name`` y asignarlo a una nueva variable llamada userName" y 
+Puede leerlo como "obtener el valor de ``user.name`` y asignarlo a una nueva variable llamada userName" y así sucesivamente. 
+
+Reemplace las dos asignaciones con una asignación de desestructuración equivalente. Todavía debe asignar a las variables highToday  y  highTomorrow  los valores de hoy y mañana del objeto HIGH_TEMPERATURES. 
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_ES6/use-destructuring-assignment-to-assign-variables-from-objects.js)
+
+### Use Destructuring Assignment to Assign Variables from Nested Objects
+
+Puede usar los mismo principios de las dos lecciones anteriores para desestructurar los valores de los objetos anidados.
+
+Usando un objeto similar a los ejemplos anteriores:
+
+```
+const user = {
+  johnDoe: { 
+    age: 34,
+    email: 'johnDoe@freeCodeCamp.com'
+  }
+};
+```
+
+Aquí le mostramos cómo extraer los valores de las propiedades de los objetos y asignarlos a variables con el mismo nombre:
+
+```
+const { johnDoe: { age, email }} = user;
+```
+
+Y así es como puede asignar los valores de las propiedades de un objeto a variables con diferentes nombres:
+
+```
+const { johnDoe: { age: userAge, email: userEmail }} = user;
+```
+
+Reemplace las dos asignaciones con una asignación de desestructuración equivalente. Todavía debe asignar a las variables lowToday  y highToday  los valores de today.low y today.high del objeto LOCAL_FORECAST.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_ES6/use-destructuring-assignment-to-assign-variables-from-nested-objects.js)
+
+### Use Destructuring Assignment to Assign Variables from Arrays
+
+
+
+
+
+
 
 
