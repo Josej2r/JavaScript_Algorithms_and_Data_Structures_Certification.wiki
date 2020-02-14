@@ -3,3 +3,5 @@ En esta Wiki a forma de apuntes personales para el estudio, se van a ir traducie
 ## Indice de Contenidos.
 
 * [Basic JavaScript](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/wiki/Basic-JavaScript)
+
+* [ECMAScript 6](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/wiki/ES6)
