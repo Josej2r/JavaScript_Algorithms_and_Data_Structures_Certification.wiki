@@ -689,6 +689,127 @@ El código con la solución se encuentra aquçi:[Download](https://github.com/Jo
 
 ### Use * to Import Everything from a File
 
+Suponga que tiene un archivo y desea importar todo su contenido al archivo actual. Esto se puede hacer con ``import * as``. Aquí hay un ejemplo donde el contenido de un archivo llamado math_functions.js se importa a un archivo en el mismo directorio:
+
+```
+import * as myMathModule from "./math_functions.js";
+```
+La declaración de ``import`` anterior creará un objeto llamado ``myMathModule`` Este es solo un nombre de variable, puede nombrarlo como quiera. El objeto contendrá todas las exportaciones de ``math_function.js``, para que pueda acceder a las funciones como lo haría con cualquier otra propiedad de objeto. Aquí se explica cómo puede usar las funciones de add y substract que se importaron:
+
+```
+myMathModule.add(2,3);
+myMathModule.subtract(5,3);
+```
+El código en este archivo requiere el contenido del archivo: string_functions.js que está en el mismo directorio que el archivo actual. Use ``import * as`` para importar todo desde el archivo a un objeto llamado ``stringFunctions``.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_ES6/use--to-import-everything-from-a-file.js)
+
+### Create an Export Fallback with export default
+
+En la lección de ``export``, aprendió sobre la sintaxis denominada exportación con nombre. Esto le permitió hacer múltiples funciones y variables disponibles para su uso en otros archivos. 
+
+Hay otra sintaxis de ``export`` que necesita conocer, conocida como exportación predeterminada. Por lo general, utilizará esta sintaxis si solo se exporta un valor desde un archivo. También se usa para crear un valor de reserva para un archivo o módulo.
+
+A continuación se muestran ejemplos que utilizan ``export default``:
+
+```
+// named function
+export default function add(x, y) {
+  return x + y;
+}
+
+// anonymous function
+export default function(x, y) {
+  return x + y;
+}
+```
+
+Dado que el valor predeterminado de exportación se utiliza para declarar un valor de reserva para un módulo o archivo. Además, no puede utilizar el valor predeterminado de exportación con var, ler o const.
+
+La siguiente función debe ser el valor de reserva para el módulo. Agregue el código necesario para hacerlo.
+
+El código con la solución se encuentra aquí: [Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_ES6/create-an-export-fallback-with-export-default.js)
+
+### Import a Default Export
+
+En el último desafío, aprendió sobre el valor predeterminado de exportación y sus usos. Para importar una exportación predeterminada, debe usar una sintaxis de importación diferente. En el siguiente ejemplo. add es la exportación predeterminada del archivo math_functions.js. Aquí está como importarlo: 
+
+```
+import add from "./math_functions.js";
+```
+La sintaxis difiere en un lugar clave. El valor importado, add, no está rodeado de llaves, ({}) add aquí es simplemente un nombre de variable para cualquiera que sea la exportación predeterminada del archivo math_functions.js. Puede usar cualquier nombre aquí al importar un valor predeterminado. 
+
+En el siguiente código, importe la exportación predeterminada desde el archivo math_functions.js que se encuentra en el mismo directorio que este archivo. Dele a la importación el nombre substract.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_ES6/import-a-default-export.js)
+
+### Create a JavaScript Promise
+
+Una promesa en JavaScript es exactamente lo que parece, la usa para hacer una promesa de hacer algo, generalmente de forma asincrónica. Cuando finaliza la tarea, cumple su promesa o no lo hace. ``promise`` es una función constructora, por lo que debe usar la palabra ``new`` para crear una. Toma una función, como argumento, con dos parámetros: ``resolve`` y ``reject``. Estos son métodos utilizados para determinar el resultado de la promesa. La sintaxis se ve así:
+
+```
+const myPromise = new Promise((resolve, reject) => {
+
+});
+```
+Cree una nueva promesa llamada makeServerRequest. Pase una función con parámetros ``resolve`` y ``reject`` al constructor.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_ES6/create-a-javascript-promise.js)
+
+### Complete a Promise with resolve and reject
+
+Una promesa tiene tres estado: ``pending``, `` fulfilled`` y ``rejected´´. La promesa que creó en el último desafío está atascada para siempre en el estado pendiente porque no agregó una forma de completar la promesa. Los parámetros de resolve y reject dados al argumento de promise se utilizan para hacer esto, resolve se usa cuando quiere que su promesa tenga exito, y reject se usa cuando quiere que falle. Estos son métodos que toman un argumento, como se ve a continuación.
+
+```
+const myPromise = new Promise((resolve, reject) => {
+  if(condition here) {
+    resolve("Promise was fulfilled");
+  } else {
+    reject("Promise was rejected");
+  }
+});
+```
+El ejemplo anterior usa cadenas para el argumento de estas funciones, pero realmente puede ser cualquier cosa. A menudo, podría ser un objeto del que usaría datos para colocar en su sitio web o en otro lugar.
+
+Haga que promise maneje el éxito y el fracaso, si responseFromServer  es verdadero, llama al método resolve para completar con éxito la promesa. Para resolve una cadena los datos de valor ``We got the data``. Si responseFromServer  es falso, utilice el método de reject y pase la cadena ``Data not received``.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_ES6/complete-a-promise-with-resolve-and-reject.js)
+
+### Handle a Fulfilled Promise with then
+
+Las promesas son más útiles cuando tiene un proceso que requiere una cantidad de tiempo desconocida en su código ( es decir, algo asíncrono), a menudo una solicitud del servidor. Cuando realiza una solicitud de servidor, lleva cierto tiempo y , una vez que se completa, generalmente desea hacer algo con la respuesta del servido. Esto se pude lograr utilizando el método ``then``. El método ``then`` se ejecuta inmediatamente después de que su promesa se cumpla con resolve. Aquí un ejemplo:
+
+```
+myPromise.then(result => {
+  // do something with the result.
+});
+```
+result proviene del argumento dado al método resolve.
+
+Agregue el método then a su promise. Utlice el result como el parámetro de su función de resolución de llamada y registre el result en la consola.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_ES6/handle-a-fulfilled-promise-with-then.js)
+
+### Handle a Rejected Promise with catch
+
+``catch`` es el método utilizado cuando su promesa ha sido rechazada. Se ejecuta inmediatamente después de que se llama al método de reject de una promesa. Aquí está la sintaxis:
+
+```
+myPromise.catch(error => {
+  // do something with the error.
+});
+```
+``error`` es el argumento pasado al método de ``reject``.
+
+Nota: los métodos ``then`` y ``catch`` se pueden encadenar a la declaración de promesa si lo desea.
+
+Agregue el método de ``catch`` a su promesa. Use el error como parámetro de función de devolución de llamada y registre el error en la consola.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_ES6/handle-a-rejected-promise-with-catch.js)
+
+
+
+
 
 
 
