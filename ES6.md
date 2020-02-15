@@ -627,8 +627,67 @@ En otras palabras, está abstrayendo los detalles de implementación del usuario
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_ES6/use-getters-and-setters-to-control-access-to-an-object.js)
 
+### Create a Module Script
 
+JavaScript comenzó con un pequeño papel que desempeñar en una web que en su mayoría es HTML. Hoy en día es enorme y algunos sitios web se crean casi por completo con JavaSript. Para que JavaScript sea más modular, limpio y fácil de mantener; ES6 introdujo una forma de compartir fácilmente el código entre archivos JavaScript. Esto implica exportar partes de un archivo para su uso en uno o más archivos e importar las partes que necesita, donde las necesita. Para aprovechar esta funcionalidad, debe crear un script en su documento HTML con un tipo de ``module``. Aquí hay un ejemplo:
 
+```
+<script type="module" src="filename.js"></script>
+```
+Un script que usa este tipo de ``module`` ahora puede usar las características de ``import`` y ``export`` que aprenderá en los próximos desafíos. 
+
+Agregue un script al documento HTML del módulo de tipo y dele el archivo fuente de index.js.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_ES6/create-a-module-script.js)
+
+### Use export to Share a Code Block
+
+Imagine un  archivo llamado ``math_functions.js`` que contiene varias funciones relacionadas con operaciones matemáticas. Uno de ellos se almacena en una variable, ``add``, que toma dos números y devuelve su suma. Desea utilizar esta función en varios archivos JavaScripts diferentes. Para compartirlo con estos otros archivos, primero debe ``export`` exportarlo. 
+
+```
+export const add = (x, y) => {
+  return x + y;
+}
+```
+Lo anterior es una forma común de exportar una sola función, pero puede lograr lo mismo de esta manera:
+
+```
+const add = (x, y) => {
+  return x + y;
+}
+
+export { add };
+```
+
+Cuando exporta una variable o función, puede importarla en otro archivo y usarla sin tener que volver a escribir el código. Puede exportar varias cosas repitiendo el primer ejemplo para cada cosa que desea exportar, o colocándolas todas en la declaración de exportación del segundo ejemplo, así:
+
+```
+export { add, subtract };
+```
+
+Hay dos funciones relacionadas con cadenas en el editor. Exporte ambos utilizando el método que elija.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_ES6/use-export-to-share-a-code-block.js)
+
+### Reuse JavaScript Code Using import
+
+``import`` le permite elegir qué partes de un archivo o módulo cargar. En la lección anterior, los ejemplos exportados se agregan desde el archivo ``math_functions.js_. Así es como puede importarlo para usarlo en otro archivo.
+
+```
+import { add } from './math_functions.js';
+```
+Aquí ``import`` encontrará ``add`` en ``math_functions.js``, importe solo esa función para que la use e ignore el resto. El ``./`` le dice a la importación que busque el archivo math_functions.js en la misma carpeta que el archivo actual. La ruta relativa del archivo (./) y la extensión (.js) son necesarias cuando se utiliza la importación de esta manera.
+
+Puede importar más de un elemento del archivo agregándolos en la declaración de importación de esta manera:
+
+```
+import { add, subtract } from './math_functions.js';
+```
+Agregue la instrucción import adecuada que permitirá que el archivo actual use las funciones uppercaseStrings y lowercaseString que exportó en la lección anterior. Estas funciones están en un archivo llamado string_functions.js, que se encuentra en el mismo directorio que el archivo actual.
+
+El código con la solución se encuentra aquçi:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_ES6/reuse-javascript-code-using-import.js)
+
+### Use * to Import Everything from a File
 
 
 
