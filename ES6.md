@@ -625,7 +625,9 @@ Este es el poder de un getter y un setter. Está creando una API para otro usuar
 
 En otras palabras, está abstrayendo los detalles de implementación del usuario.
 
-El código con la solución se encuentra aquí:[Download]()
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_ES6/use-getters-and-setters-to-control-access-to-an-object.js)
+
+
 
 
 
