@@ -464,8 +464,168 @@ Utilice la asignación de desestrucutaración dentro del argumento a la función
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_ES6/use-destructuring-assignment-to-pass-an-object-as-a-functions-parameters.js)
 
-###
+### Create Strings using Template Literals
 
+Una nueva característica de ES6 es la _template literal_ plantilla literal. Este es un tipo especial de cadena que facilita la creación de cadenas complejas.
+
+Los literales de plantilla le permiten crear cadenas de varias líneas y utilizar funciones de interpolación de cadenas para crear cadenas.
+
+Considere el siguiente código:
+
+```
+const person = {
+  name: "Zodiac Hasbro",
+  age: 56
+};
+
+// Template literal with multi-line and string interpolation
+const greeting = `Hello, my name is ${person.name}!
+I am ${person.age} years old.`;
+
+console.log(greeting); // prints
+// Hello, my name is Zodiac Hasbro!
+// I am 56 years old.
+```
+
+Muchas cosas sucedieron allí. En primer lugar, el ejemplo usa comillas invertidas (`), no comillas (' o "), para ajustar la cadena. En segundo lugar, observe que la cadena es de varias líneas, tanto en el código como en la salida. Esto ahora la inserción de ``/n`` dentro de las cadenas. La sintaxis `` ${variable} utilizada anteriormente es un marcador de posición. Básicamente, ya no tendrá que usar la concatenación con el operador ``+``. Para agregar variables a las cadenas, simplemente suelte la variable en una cadena de plantilla y envuélvela con ``${ y }`` . Del mismo modo, puede incluir otras expresiones en su literal de cadena, por ejemplo ``${a + b}``. Esta nueva forma de crear cadenas le brinda más flexibilidad para crear cadenas robustas.
+
+Utilice la sintaxis literal de la plantilla con comillas inversas para mostrar cada entrada de la matriz de failure del objeto resultante. Cada entrada debe estar envuelta dentro de un elemento ``li`` con la text-warning de atributo de clase, y listada dentro del resultDisplayArray.
+
+Use un método iterador (cualquier tipo de bucle) para obtener la salida deseada.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_ES6/create-strings-using-template-literals.js)
+
+###  Write Concise Object Literal Declarations Using Object Property Shorthand
+
+ES6 agrega un buen soporte para definir fácilmente literales de objeto. 
+
+Considere el siguiente código:
+
+```
+const getMousePosition = (x, y) => ({
+  x: x,
+  y: y
+});
+```
+getMousePosition es un función simple que devuelve un objeto que contiene dos propiedades. ES6 proporciona el azúcar sintáctico para eliminar la redundancia de tener que escribir x: x. Simplemente puede escribir x una vez, y se convertirá en x: x (o algo equivalente) debajo del capó. Aquí está la misma función de arriba reescrita para usar esta nueva sintaxis:
+
+```
+const getMousePosition = (x, y) => ({ x, y });
+```
+
+Use la propiedad de objeto abreviada con literales de objeto para crear y devolver un objeto con propiedades de name, age, y gender.
+
+El código con la solución se encuentra aquí: [Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_ES6/write-concise-object-literal-declarations-using-object-property-shorthand.js)
+
+### Write Concise Declarative Functions with ES6
+
+Al definir dentro de objetos en ES5, tenemos que usar la function  de la siguiente manera:
+
+```
+const person = {
+  name: "Taylor",
+  sayHello: function() {
+    return `Hello! My name is ${this.name}.`;
+  }
+};
+```
+Con ES6, puede eliminar la palabra clave function y los dos puntos al definir funciones en los objetos. Aquí hay un ejemplo de esta sintaxis:
+
+```
+const person = {
+  name: "Taylor",
+  sayHello() {
+    return `Hello! My name is ${this.name}.`;
+  }
+};
+```
+Refactorice la función setGear dentro de la bicycle de objetos para usar la sintaxis abreviada descrita anteriormente.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_ES6/write-concise-declarative-functions-with-es6.js)
+
+### Use class Syntax to Define a Constructor Function
+
+ES6 proporciona una nueva sintaxis para crear objetos, utilizando la palabra clave _class_.
+
+Cabe destacar que la sintaxis de ``class`` es solo una sintaxis, y no una implementanción basada en la clase completa de un paradigma orientado a objetos, a diferencia de lenguajes como Java, Python, Ruby, etc. 
+
+En ES5 , generalmente definimos una función de constructor y usamos la palabra ``new`` para instanciar un objeto.
+
+```
+var SpaceShuttle = function(targetPlanet){
+  this.targetPlanet = targetPlanet;
+}
+var zeus = new SpaceShuttle('Jupiter');
+```
+La sintaxis de ``class`` simplemente reemplaza la creación de la función del constructor:
+
+```
+class SpaceShuttle {
+  constructor(targetPlanet) {
+    this.targetPlanet = targetPlanet;
+  }
+}
+const zeus = new SpaceShuttle('Jupiter');
+```
+Cabe señalar que la palabra ``class`` declara una nueva función, a la que se agrega un constructor. Este construcor se invoca cuando se llama a ``new`` para crear un nuevo objeto.
+
+__Notas:__
+
+* UpperCamelCase debe usarse por convención para los nombres de clase ES6, como en SpaceShuttle usando anteriormente.
+* El método constructor es un método especial para crear e inicializar un objeto creado con una clase. Aprenderá más sobre esto en la sección de Object Oriented Programming section of the JavaScript Algorithms And Data Structures Certification.
+
+Use la palabra class y escriba un constructor para crear la clase Vegetable. 
+
+La clase Vegetable, le permite crear un objeto vegetable con un nombre de propiedad que se pasa al constructor.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_ES6/use-class-syntax-to-define-a-constructor-function.js)
+
+### Use getters and setters to Control Access to an Object
+
+Puede obtener valores de un objeto y establecer el valor de una propiedad dentro de un objeto. 
+
+Estos se llaman clásicamente _getters_ y _setters_.
+
+Las funciones de getters están destinadas a devolver (get) el valor de la variable privada de un objeto al usuario sin que el usuario acceda directamente a la variable privada.
+
+Las funciones setter están destinadas a modificar (set) el valor de la variable privada de un objeto en función del valor pasado a a función setter. Este cambio podría involucrar cálculos, o incluso sobrescribir completamente el valor anterior. 
+
+```
+class Book {
+  constructor(author) {
+    this._author = author;
+  }
+  // getter
+  get writer() {
+    return this._author;
+  }
+  // setter
+  set writer(updatedAuthor) {
+    this._author = updatedAuthor;
+  }
+}
+const lol = new Book('anonymous');
+console.log(lol.writer);  // anonymous
+lol.writer = 'wut';
+console.log(lol.writer);  // wut
+```
+Observe la sintaxis utilizada para invocar el getter y setter. Ni siquiera parecen funciones. Los getters y setters son importantes porque ocultan detalles de implementación internos. 
+
+Nota: Es una convención preceder el nombre de una variable privada con un guión bajo (_). Sin embargo, la práctica es sí no hace que una variable sea privada.
+
+Use la palabra class para crear una clase Thermostat. El constructor acepta una temperatura en Fahrenheit .
+
+Ahora cree un getter y un setter en la clase, para obtener la temperatura en grados Celsius.
+
+Recuerde que C = 5/9 * (F - 32)  y F = C * 9.0 / 5 + 32, donde F es el valor de la temperatura en Fahrenheit , y C es el valor de la misma temperatura en Celsius.
+
+Nota: Cuando implemente esto, hará un seguimiento de la temperatura dentro de la clase en un escala, Fahrenheit  o Celsius.
+
+Este es el poder de un getter y un setter. Está creando una API para otro usuario, que puede obtener el resultado correcto independientemente de cuál rastree.
+
+En otras palabras, está abstrayendo los detalles de implementación del usuario.
+
+El código con la solución se encuentra aquí:[Download]()
 
 
 
