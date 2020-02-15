@@ -405,7 +405,66 @@ console.log(a, b, c); // 1, 2, 5
 ```
 Utilice la asignación de desestructuración para intercambiar los valores de a y b para que a reciba el valor almacenado en b y b reciba el valor almacenado en a .
 
-El código con la solución se encuentra aquí:[Download]()
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_ES6/use-destructuring-assignment-to-assign-variables-from-arrays.js)
+
+### Use Destructuring Assignment with the Rest Parameter to Reassign Array Elements
+
+En algunas situaciones que involucran la desestructuración que involucran la desesctucturación de la matriz, es posible que queramos recopilar el resto de los elementos en una matriz separada. 
+
+El resultado es similar a `` Array.prototype.slice()`` como se muestra a continuación:
+
+```
+const [a, b, ...arr] = [1, 2, 3, 4, 5, 7];
+console.log(a, b); // 1, 2
+console.log(arr); // [3, 4, 5, 7]
+```
+Las variables a y b toman los valores primero y segundo de la matriz. Después de eso, debido a la presencia del parámetro rest, arr obtiene el resto de los valores en forma de matriz. El elemento resto solo funciona correctamente como la última variable en la lista. Como no puede usar el parámetro rest para capturar una submatriz que omita el último elemento de la matriz original.
+
+
+Use la asignación de desestructuración con el parámetro rest para realizar un Array.prototype.slice() efectivo de modo que arr sea una sub-matriz de la fuente de la matriz original con los dos primeros elementos omitidos.
+
+```
+const source = [1,2,3,4,5,6,7,8,9,10];
+function removeFirstTwo(list) {
+  "use strict";
+  // change code below this line
+  const [a,b, ...arr]= source; // change this
+  // change code above this line
+  return arr;
+}
+const arr = removeFirstTwo(list);
+console.log(arr); // should be [3,4,5,6,7,8,9,10]
+console.log(source); // should be [1,2,3,4,5,6,7,8,9,10];
+
+```
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_ES6/use-destructuring-assignment-with-the-rest-parameter-to-reassign-array-elements.js)
+
+### Use Destructuring Assignment to Pass an Object as a Function's Parameters
+
+En algunos casos, puede desestructurar el objeto en un argumento de función en sí.
+
+Considere el siguiente código:
+
+```
+const profileUpdate = (profileData) => {
+  const { name, age, nationality, location } = profileData;
+  // do something with these variables
+}
+```
+Esto efectivamente destruye el objeto enviado a la función. Esto también se puede hacer en el lugar:
+
+```
+const profileUpdate = ({ name, age, nationality, location }) => {
+  /* do something with these fields */
+}
+```
+Esto elimina algunas líneas adicionales y hace que nuestro código se vea ordenado. Esto tiene el beneficio adicional de no tener que manipular un objeto completo en una función: solo los campos que se necesitan se copian dentro de la función.
+
+Utilice la asignación de desestrucutaración dentro del argumento a la función half para enviar solo max y min dentro de la función.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_ES6/use-destructuring-assignment-to-pass-an-object-as-a-functions-parameters.js)
+
+###
 
 
 
