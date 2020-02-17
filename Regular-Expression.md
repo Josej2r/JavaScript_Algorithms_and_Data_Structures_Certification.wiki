@@ -582,7 +582,63 @@ Arregle la expresión regular para que compruebe los nombres de ``Franklin Roose
 
 Luego arregle el código para que la expresión regular que ha creado se verifique contra myString y se devuelve verdadero o falso dependiendo de si la expresión regular coincide.
 
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Regular_Expressions/check-for-mixed-grouping-of-characters.js)
+
+###  Reuse Patterns Using Capture Groups
+
+Algunos patrones que busca se producirán varias veces en una cadena. Es un desperdicio repetir manualmente esa expresión regular. Hay una mejor manera de especificar cuándo tiene varias subcadenas repetidas en su cadena.
+
+Puede buscar subcadenas repetidas utilizando grupos de captura. Los paréntesis, ``(``y``)``, se utilizan para buscar subcadenas repetidas. Pones la expresión regular del patrón que se repetirá entre paréntesis.
+
+Para especificar dónde aparecerá esa cadena de repetición, utilice una barra diagonal inversa ``(\)`` y luego un número. Este número comienza en 1 y aumenta con cada grupo de captura adicional que use. Un ejemplo sería ``\1`` para que coincida con el primer grupo.
+
+El siguiente ejemplo coincide con cualquier palabra que aparece dos veces separada por un espacio:
+
+```
+let repeatStr = "regex regex";
+let repeatRegex = /(\w+)\s\1/;
+repeatRegex.test(repeatStr); // Returns true
+repeatStr.match(repeatRegex); // Returns ["regex regex", "regex"]
+```
+
+El uso de método ``.match()`` en una cadena devolverá una matriz con la cadena que coincide, junto con su grupo de captura.
+
+Utilice los grupos de captura de reRegex para hacer coincidir los números que se repiten solo tres veces en una cadena, cada uno separado por un espacio.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Regular_Expressions/reuse-patterns-using-capture-groups.js)
+
+### Use Capture Groups to Search and Replace
+
+La búsqueda es útil. Sin embargo, puede hacer que la búsqueda sea aún más poderosa cuando también cambia (o reemplaza) el texto que coincide.
+
+Puede buscar y reemplazar texto en una cadena usando ``.replace()`` en una cadena. Las entradas para ``.replace()`` es primero el patrón de expresiones regulares que desea buscar. El segundo parámetro es la cadena para reemplazar la coincidencia o una función para hacer algo.
+
+```
+let wrongText = "The sky is silver.";
+let silverRegex = /silver/;
+wrongText.replace(silverRegex, "blue");
+// Returns "The sky is blue."
+```
+También puede acceder a los grupos de captura en la cadena de reemplazo con signos de (``$``).
+
+```
+"Code Camp".replace(/(\w+)\s(\w+)/, '$2 $1');
+// Returns "Camp Code"
+```
+Escriba una fixRegex de expresiones regulares utilizando tres grupos de captura que buscarán cada palabra en la cadena "one two three". Luego actualice la variable replaceText para reemplacar "one two three" por la cadena " three two one" y asigne el resultado a la variable resultado. Asegúrese de utilizar grupos de captura en la cadena de reemplazo utilizando la sintaxis de singno dólar ($).
+
 El código con la solución se encuentra aquí:[Download]()
+
+### Remove Whitespace from Start and End
+
+A veces, los caracteres de espacio en blanco alrededor de las cadenas no son deseados pero están ahí. El procesamiento típico de las cadenas es eliminar el espacio en blanco al principio y al final.
+
+Escriba una expresión regular y use los métodos de cadena apropiados para eliminar espacio en blanco al principio y al final de las cadenas.
+
+Nota: El método ``String.prototype.trim ()`` funcionaría aquí, pero deberá completar este desafío utilizando expresiones regulares.
+
+El código con la solución se encuentra aquí:[Download]()
+
 
 
 
