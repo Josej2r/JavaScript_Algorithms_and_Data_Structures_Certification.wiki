@@ -348,6 +348,54 @@ El código con la solución se encuentra aquí:[Download](https://github.com/Jos
 
 ### Match Everything But Letters and Numbers
 
+Aprendiste que puedes usar un atajo para unir alfanuméricos ``[A-Za-z0-9_]`` usando ``\w``. Un patrón natural que quizás desee buscar es lo contrario de los alfanuméricos.
 
+Puede buscar el opuesto de ``\w`` con ``\W``. Tenga en cuenta que el patrón opuesto usa una letra mayúscula. Este acceso directo es el mismo que ``[^ A-Za-z0-9_]``.
+
+```
+let shortHand = /\W/;
+let numbers = "42%";
+let sentence = "Coding!";
+numbers.match(shortHand); // Returns ["%"]
+sentence.match(shortHand); // Returns ["!"]
+```
+Utilice la clase de caracteres abreviados \W para contar el número de caracteres no alfanuméricos en varias comillas y cadenas.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Regular_Expressions/match-everything-but-letters-and-numbers.js)
+
+### Match All Numbers
+
+Has aprendido atajos para patrones de cadena comunes como los alfanuméricos. Otro patrón común es buscar solo dígitos o números.
+
+El acceso directo para buscar caracteres de dígitos es ``\d``, con un minúscula d. Esto es igual a la clase de caracteres ``[0-9]``, que busca un solo carácter de cualquier número entre cero y nueve.
+
+Use la clase de caracteres abreviados ``\d`` para contar cuántos dígitos hay en los títulos de las películas. Los números escritos ("six" en lugar de 6) no cuentan.
+
+El código con la solución se encuentra aquí:[Dowload](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Regular_Expressions/match-all-numbers.js)
+
+### Match All Non-Numbers
+
+El último desafío mostró cómo buscar dígitos usando el acceso director ``\d`` con una d minúscula. También puede buscar no dígitos utilizando un acceso directo similar que utiliza una D mayúscula en su lugar.
+
+El atajo para buscar caracteres que no sean dígitos es ``\D``. Esto es igual a la clase de caracteres ``[^0-9], que busca un solo carácter que no sea un número entre cero y nueve.
+
+Use la clase de caracteres abreviados para no dígitos \D para contar cuántos no dígitos  hay en los títulos de las películas.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Regular_Expressions/match-all-non-numbers.js)
+
+### Restrict Possible Usernames
+
+Los nombres de usuario se usan en todas partes en internet. Son los que dan a los usuarios una identidad única en sus sitios favoritos.
+
+Debe verificar todos los nombres de usuario en una base de datos. Aquí hay algunas reglas simples que los usuarios deben seguir al crear su nombre de usuario.
+
+1) Los nombres de usuario solo pueden usar caracteres alfanuméricos.
+2) Los únicos números en el nombre de usuario deben estar al final.Puede haber cero o más de ellos al final.
+3) Las letras de los nombres de usuario pueden ser minúsculas y mayúsculas.
+4) Los nombres de usuario deben tener al menos dos caracteres de longitud. Un nombre de usuario de dos caracteres solo puede usar letras del alfabeto como caracteres.
+
+ Cambie la expresión regular userCheck para que se ajuste a las restricciones enumeradas anteriormente.
+
+El código con la solución se encuentra aquí:[Download]()
 
 
