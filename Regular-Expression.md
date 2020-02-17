@@ -627,7 +627,7 @@ También puede acceder a los grupos de captura en la cadena de reemplazo con sig
 ```
 Escriba una fixRegex de expresiones regulares utilizando tres grupos de captura que buscarán cada palabra en la cadena "one two three". Luego actualice la variable replaceText para reemplacar "one two three" por la cadena " three two one" y asigne el resultado a la variable resultado. Asegúrese de utilizar grupos de captura en la cadena de reemplazo utilizando la sintaxis de singno dólar ($).
 
-El código con la solución se encuentra aquí:[Download]()
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Regular_Expressions/use-capture-groups-to-search-and-replace.js)
 
 ### Remove Whitespace from Start and End
 
@@ -637,7 +637,7 @@ Escriba una expresión regular y use los métodos de cadena apropiados para elim
 
 Nota: El método ``String.prototype.trim ()`` funcionaría aquí, pero deberá completar este desafío utilizando expresiones regulares.
 
-El código con la solución se encuentra aquí:[Download]()
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Regular_Expressions/remove-whitespace-from-start-and-end.js)
 
 
 
