@@ -396,6 +396,193 @@ Debe verificar todos los nombres de usuario en una base de datos. Aquí hay algu
 
  Cambie la expresión regular userCheck para que se ajuste a las restricciones enumeradas anteriormente.
 
+```
+let username = "JackOfAllTrades";
+let userCheck = /^[a-z]([0-9][0-9]+|[a-z]+\d*)$/i;; // Change this line
+let result = userCheck.test(username);
+```
+``^`` - start of input
+
+``[a-z]`` - first character is a letter
+
+``[0-9][0-9]+ `` - ends with two or more numbers
+
+``|`` - or
+
+``[a-z]+ ``- has one or more letters next
+
+``\d*`` - and ends with zero or more numbers
+
+``$`` - end of input
+
+``i`` - ignore case of input
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Regular_Expressions/restrict-possible-usernames.js)
+
+### Match Whitespace
+
+Los desafíos han cubierto las letras coincidentes del alfabeto y los números. También puede hacer coincidir el  espacio en blanco o los espacios entre letras.
+
+Puede buscar espacios en blanco usando ``\s``, que es una s minúscula. Este patrón no solo coincide con espacios en blanco, sino también con retorno de carro, tabulación, avance de formulario y nuevos caracteres de línea. Puede pensar que similar a la clase de caracteres ``[ \r\t\f\n\v]``
+
+```
+let whiteSpace = "Whitespace. Whitespace everywhere!"
+let spaceRegex = /\s/g;
+whiteSpace.match(spaceRegex);
+// Returns [" ", " "]
+```
+Cambie la expresión regular countWhiteSpace para buscar varios caracteres de espacio en blanco en una cadena.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Regular_Expressions/match-whitespace.js)
+
+### Match Non-Whitespace Characters
+
+Aprendiste a buscar espacios en blanco usando ``\s``, con una s minúscula. También puede buscar todo excepto espacios en blanco.
+
+Busque espacios que no sean espacios en blanco usando ``\S`` que es un s mayúscula. Este patrón no coincidirá con espacios en blanco, retorno de carro, tabulación, avance de formulario y nuevos caracteres de línea. Puede pensar que es similar a la clase de caracteres ``[^ \r\t\f\n\v]``.
+
+```
+let whiteSpace = "Whitespace. Whitespace everywhere!"
+let nonSpaceRegex = /\S/g;
+whiteSpace.match(nonSpaceRegex).length; // Returns 32
+```
+
+Cambie el recuento de countNonWhiteSpace para buscar caracteres que no sean espacios en blanco en una cadena.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Regular_Expressions/match-non-whitespace-characters.js)
+
+### Specify Upper and Lower Number of Matches
+
+Recuerde que utiliza el signo más ``+`` para buscar uno o más caracteres y el asterisco ``*`` para buscar cero o más caracteres. Estos son convenientes, pero a veces desea hacer coincidir un cierto rango de patrones.
+
+Puedes especificar el número inferior y superior de patrones con especificadores de cantidad. Los especificadores de cantidad se usan con llaves (``{`` y ``}``). Pones dos números entre llaves - para el número inferior y superior de patrones.
+
+Por ejemplo, para hacer coincidir solo la letra ``a`` que aparece entre ``3`` y ``5`` veces en la cadena "ah", su expresión regular sería ``/ a {3,5} h /``.
+
+```
+let A4 = "aaaah";
+let A2 = "aah";
+let multipleA = /a{3,5}h/;
+multipleA.test(A4); // Returns true
+multipleA.test(A2); // Returns false
+```
+Cambie la expresión regular ohRegex para que coincida con la frase completa "Oh no" solo cuando tenga de 3 a 6 letras h.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Regular_Expressions/specify-upper-and-lower-number-of-matches.js)
+
+### Specify Only the Lower Number of Matches
+
+Puede especificar el número inferior y superior de patrones con especificadores de cantidad utilizando llaves. A veces solo desea especificar el número inferior de patrones sin límite superior.
+
+Para especificar solo el número más bajo de patrones, mantenga el primer número seguido de una coma.
+
+Por ejemplo, para hacer coincidir solo la cadena "hah" con la letra a que aparece al menos 3 veces, su expresión regular sería ``/ ha {3,} h /``.
+
+```
+let A4 = "haaaah";
+let A2 = "haah";
+let A100 = "h" + "a".repeat(100) + "h";
+let multipleA = /ha{3,}h/;
+multipleA.test(A4); // Returns true
+multipleA.test(A2); // Returns false
+multipleA.test(A100); // Returns true
+```
+Cambie la expresión regular haRegex para que coincida con la palabra "Hazzah" solo cuando tenga cuatro o más letras z.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Regular_Expressions/specify-only-the-lower-number-of-matches.js)
+
+### Specify Exact Number of Matches
+
+Puede especificar el número inferior y superior de patrones con especificadores de cantidad utilizando llaves. A veces solo quieres un número especifico de coincidencias.
+
+Para especificar un cierto número de patrones, solo tiene ese número entre los corchetes.
+
+Por ejemplo, para coincidir solo la palabra ``"hah"`` con la letra a 3 veces, su expresión regular sería ``/ ha {3} h /``.
+
+```
+let A4 = "haaaah";
+let A3 = "haaah";
+let A100 = "h" + "a".repeat(100) + "h";
+let multipleHA = /ha{3}h/;
+multipleHA.test(A4); // Returns false
+multipleHA.test(A3); // Returns true
+multipleHA.test(A100); // Returns false
+```
+
+Cambie la expresión regular timRegex para que coincida con la palabra "Timber" solo cuando tenga cuatro letras m.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Regular_Expressions/specify-exact-number-of-matches.js)
+
+### Check for All or None
+
+A veces, los patrones que desea buscar puede tener partes que pueden existir o no. Sin embargo, puede ser importante verificarlos de todos modos.
+
+Puedes especificar la posible existencia de un elemento con un signo de interrogación, ``?`` esto comprueba cero o uno del elemento anterior. Puede pensar en este símbolo como diciendo que el elemento anterior es opcional.
+
+Por ejemplo, existen ligeras diferencias en el inglés americano y británico y puede usar el signo de interrogación para que coincida con ambas formas de escribir.
+
+```
+let american = "color";
+let british = "colour";
+let rainbowRegex= /colou?r/;
+rainbowRegex.test(american); // Returns true
+rainbowRegex.test(british); // Returns true
+```
+Cambie la expresión regular favRegex para que coincida con la versión de la palabra en inglés americano (favorite) y en ingles británico (favourite).
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Regular_Expressions/check-for-all-or-none.js)
+
+### Positive and Negative Lookahead
+
+Los _lookaheads_ son patrones que le dicen a JavaScript que mire hacia adelante en su cadena para buscar patrones más adelante. Esto puede ser útil cuando desea buscar múltiples patrones en la misma cadena.
+
+Hay dos tipos de lookaheads: positivo y negativo.
+
+Una anticipación positiva buscará asegurarse de que el elemento en el patrón de búsqueda esté allí, pero en realidad no coincidirá. Se usa una búsqueda anticipada positiva como ``(? = ...)`` donde ``...`` es la parte requerida que no coincide.
+
+Por otro lado, una búsqueda anticipada negativa buscará asegurarse de que el elemento en el patrón de búsqueda no esté allí. Se usa un lookahead negativo como ``(?! ...) ```donde el ``...`` es el patrón en el que no desea estar allí.
+
+Los lookheads son un poco confusos, pero algunos ejemplos ayudarán.
+
+```
+let quit = "qu";
+let noquit = "qt";
+let quRegex= /q(?=u)/;
+let qRegex = /q(?!u)/;
+quit.match(quRegex); // Returns ["q"]
+noquit.match(qRegex); // Returns ["q"]
+```
+Un uso más práctico de lookheads es verificar dos o más patrones en una cadena. Aquí hay un verificador de contraseña (ingenuamente) que busca entre 3 y 6 caracteres y al menos un número:
+
+```
+let password = "abc123";
+let checkPass = /(?=\w{3,6})(?=\D*\d)/;
+checkPass.test(password); // Returns true
+```
+
+Use lookheads en pwRegex para hacer coincidir las contraseñas que tengan más de 5 caracteres, no comiencen con números y tengan dos dígitos consecutivos.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Regular_Expressions/positive-and-negative-lookahead.js)
+
+### Check For Mixed Grouping of Characters
+
+Algunas veces queremos verificar grupos de caracteres usando una Expresión Regular y para lograr eso usamos paréntesis ``()``.
+
+Si desea encontrar ``Penguin`` or ``Pumpkin`` en una cadena, puede usar la siguiente expresión regular; ``/P(engu|umpk)in/g``
+
+Luego verifique si los grupos de cadenas deseados están en la cadena de prueba utilizando el método ``test()``.
+
+```
+let testStr = "Pumpkin";
+let testRegex = /P(engu|umpk)in/;
+testRegex.test(testStr);
+// Returns true
+```
+Arregle la expresión regular para que compruebe los nombres de ``Franklin Roosevelt`` o ``Eleanor Roosevelt`` de manera sensible a mayúsculas y minúsculas y debería hacer concesiones para los segundos nombres.
+
+Luego arregle el código para que la expresión regular que ha creado se verifique contra myString y se devuelve verdadero o falso dependiendo de si la expresión regular coincide.
+
 El código con la solución se encuentra aquí:[Download]()
+
 
 
