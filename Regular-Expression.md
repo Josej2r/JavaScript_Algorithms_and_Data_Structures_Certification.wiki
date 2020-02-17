@@ -210,8 +210,78 @@ El código con la solución se encuentra aquí:[Download](https://github.com/Jos
 
 ### Match Characters that Occur One or More Times
 
+A veces, debe hacer coincidir un carácter (o grupo de caracteres) que aparece una o más veces seguidas. Esto significa que ocurre al menos una vez y puede repetirse.
 
+Puede usar el carácter ``+`` para verificar si ese es el caso. Recuerde, el personaje o patrón tiene que estar presente consecutivamente. Es decir, el personaje tiene que repetir uno tras otro.
 
+Por ejemplo, ``/a+/g`` encontraría una coincidencia en ``"abc"`` y devolvería ``["a"]``. Debido al  +, también encontraría una sola coincidencia en "aabc" y devolvería ``["aa"]``.
+
+Si, en cambio, estuviera comprobando la cadena "abab", encontraría dos coincidencias porque los caracteres a no están en un fila,hay una b entre ellos. Finalmente, dado que no hay "a" en la cadena "bcd", no encontraría una coincidencia.
+
+Debería buscar coincidencias cuando la letra s aparece una o más veces en "Mississippi". Escriba una expresión regular que use el signo +.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Regular_Expressions/match-characters-that-occur-one-or-more-times.js)
+
+### Match Characters that Occur Zero or More Times
+
+El último desafío el signo más +,para buscar los caracteres que aparecen una o más veces. También hay una opción que coincide con los caracteres que ocurren cero o más veces.
+
+El personaje para hacer esto es el asterisco o estrella : ``*``
+
+```
+let soccerWord = "gooooooooal!";
+let gPhrase = "gut feeling";
+let oPhrase = "over the moon";
+let goRegex = /go*/;
+soccerWord.match(goRegex); // Returns ["goooooooo"]
+gPhrase.match(goRegex); // Returns ["g"]
+oPhrase.match(goRegex); // Returns null
+```
+Para este desafío, ``chewieQuote `` se ha inicializado como "¡Aaaaaaaaaaaaaaaarrrgh!" detrás de escena. Cree una expresión regular ``chewieRegex `` que use el carácter ``*`` para que coincida con un carácter "A" en mayúscula seguido inmediatamente por cero o más caracteres "a" en minúscula en ``chewieQuote`` . Su expresión regular no necesita banderas ni clases de caracteres, y no debe coincidir con ninguna de las otras citas.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Regular_Expressions/match-characters-that-occur-zero-or-more-times.js)
+
+### Find Characters with Lazy Matching
+
+En expresiones regulares, una coincidencia codiciosa encuentra la parte más larga posible de una cadena que se ajusta el patrón de expresiones regulares y la devuelva como una coincidencia. La alternativa se llama una coincidencia diferida, que encuentra la parte más pequeña posible de la cadena que satisface el patrón de expresiones regulares. 
+
+Puede aplicar la expresión regular ``/t[a-z]*i/`` a la cadena ``"titanic"`` . Esta expresión regular es básicamente un patrón que comienza con ``t``, termina con ``i`` y tiene algunas letras en el medio.
+
+Las expresiones regulares son codiciosas por defecto, por lo que la coincidencia devolvería ``["titani"]``. Encuentra la subcadena más grande posible para ajustarse al patrón.
+
+Sin embargo, puedes usar el ``?`` personaje para cambiarlo a coincidencia perezosa. "titanic" comparado con la expresión regular ajustada de ``/t[a-z]*?i/`` devuelve ``["ti"]``.
+
+Nota. Se debe evitar analizar HTML con expresiones regulares, pero el patrón que coincide con una cadena HTML con expresiones regulares está completamente bien.
+
+Arregle la expresión regular ``/<.*>/`` para que devolver la etiqueta HTML ``<h1>`` y no el texto ``"<h1> Se acerca el invierno </h1>"``. Recuerda el comodín ``.`` en una expresión regular coincide con cualquier caracter.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Regular_Expressions/find-characters-with-lazy-matching.js)
+
+### Find One or More Criminals in a Hunt
+
+Es hora de hacer una pausa y probar tus nuevas habilidades de escritura de expresiones regulares. Un grupo de delincuentes escapó de la cárcel y huyó, pero no sabes cuántos. Sin embargo, usted sabe que permanecen juntos cuando están cerca de otras personas. Usted es responsable de encontrar a todos los criminales a la vez.
+
+Aquí hay un ejemplo para revisar cómo hacer esto:
+
+La expresión regular ``/z+/`` coincide con la letra z cuando aparece una o más veces seguidas. Encontraría coincidencias en todas las siguientes cadenas:
+
+```
+"z"
+"zzzzzz"
+"ABCzzzz"
+"zzzzABC"
+"abczzzzzzzzzzzzzzzzzzzzzabc"
+```
+Pero no encuentra coincidencias en las siguientes cadenas ya que no hay caracteres de z:
+
+```
+""
+"ABC"
+"abcabc"
+```
+Escribe una expresión regular codiciosa que encuentre uno o más delincuentes dentro de un grupo de personas. Un criminal está representado por la letra mayúscula C.
+
+El código con la solución se encuentra aquí:[Download]()
 
 
 
