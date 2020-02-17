@@ -281,7 +281,73 @@ Pero no encuentra coincidencias en las siguientes cadenas ya que no hay caracter
 ```
 Escribe una expresión regular codiciosa que encuentre uno o más delincuentes dentro de un grupo de personas. Un criminal está representado por la letra mayúscula C.
 
-El código con la solución se encuentra aquí:[Download]()
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Regular_Expressions/find-one-or-more-criminals-in-a-hunt.js)
+
+### Match Beginning String Patterns
+
+Los desafíos anteriores mostraron que las expresiones regulares se pueden usar para buscar varias coincidencias. También se utilizan para buscar patrones en posiciones específicas en cadenas.
+
+En un desafío anterior, usó el carácter de intercalación ``^`` dentro de un conjunto de caracteres para crear un conjunto de caracteres negando de la forma ``[^ thingsThatWillNotBeMatched]``. Fuera de un conjunto de caracteres, el cursor se usa para buscar patrones al comienzo de las cadenas. 
+
+```
+let firstString = "Ricky is first and can be found.";
+let firstRegex = /^Ricky/;
+firstRegex.test(firstString);
+// Returns true
+let notFirst = "You can't find Ricky now.";
+firstRegex.test(notFirst);
+// Returns false
+```
+
+Use el carácter de intercalación en una expresión regular para encontrar "Cal" solo al comienzo de la cadena rickAndCal.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Regular_Expressions/match-beginning-string-patterns.js)
+
+### Match Ending String Patterns
+
+En el último desafío, aprendiste a usar el carácter de intercalación para buscar patrones al comienzo de las cadenas. También hay una forma de buscar patrones al final de las cadenas.
+
+Puede buscar el final de las cadenas con el signo ``$`` al final de la expresión regular.
+
+```
+let theEnding = "This is a never ending story";
+let storyRegex = /story$/;
+storyRegex.test(theEnding);
+// Returns true
+let noEnding = "Sometimes a story will have to end";
+storyRegex.test(noEnding);
+// Returns false
+```
+Use el carácter de anclaje $ para hacer coincidir la cadena "caboose"al final de la cadena caboose.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Regular_Expressions/match-ending-string-patterns.js)
+
+### Match All Letters and Numbers
+
+Usando clases de caracteres, pudo buscar todas las letras del alfabeto con [a-z]. Este tipo de clase de caracteres es lo suficientemente común como para que tenga un acceso directo, aunque también incluye algunos caracteres adicionales.
+
+La clase de caracteres más cercana en JavaScript que coincide con el alfabeto es ``\w``. Este acceso directo es igual a ``[A-Za-z0-9_]``. Esta clase de caracteres coincide con letras mayúsculas y minúsculas más números. Tenga en cuenta que estra clase de caracteres también incluye el carácter de subrayado (_).
+
+```
+let longHand = /[A-Za-z0-9_]+/;
+let shortHand = /\w+/;
+let numbers = "42";
+let varNames = "important_var";
+longHand.test(numbers); // Returns true
+shortHand.test(numbers); // Returns true
+longHand.test(varNames); // Returns true
+shortHand.test(varNames); // Returns true
+```
+Estas clases de caracteres de acceso directo también se conocen como clases de caracteres abreviados.
+
+Estas clases de caracteres de acceso directo también se conocen como clases de caracteres abreviados.
+
+Use la clase de caracteres abreviados \w para contar el número de caracteres alfanuméricos en varias comillas y cadenas.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Regular_Expressions/match-all-letters-and-numbers.js)
+
+### Match Everything But Letters and Numbers
+
 
 
 
