@@ -149,3 +149,107 @@ El código con la solución se encuentra aquí:[Download](https://github.com/Jos
 
 ### Catch Use of Assignment Operator Instead of Equality Operator
 
+Programas de ramificación, es decir, aquellos que hacen cosas diferentes si se cumplen ciertas condiciones, confían en las declaraciones ``if``, ``else``, ``else if`` en JavaScript. La condición a veces toma la forma de probar si un resultado es igual a un valor.
+
+Esta lógica se habla como "sí x es igual a y, entonces...", que literalmente puede traducirse en códigos usando el operador de asignación ``=``. Esto conduce a un flujo de control inesperado en su programa.
+
+Como se cubrió en desafíos anteriores, el operador de asignación (``=``) en JavaScript asigna un valor a un nombre de variable. Y los operadores ``==`` y ``===`` verifican la igualdad y la igualdad estricta respectivamente.
+
+El siguiente código asigna x para ser 2, que se evalúa como verdadero. Casi todos los valores en JavaScript se evalúan como verdaderos, excepto los que se como valores "falsy", ``false``, ``0``, ``" "``, ``NaN``, ``undefined`` y ``null``.
+
+```
+let x = 1;
+let y = 2;
+if (x = y) {
+  // this code block will run for any value of y (unless y were originally set as a falsy)
+} else {
+  // this code block is what should run (but won't) in this example
+}
+```
+Arregle la condición para que el programa ejecute la rama correcta y se asigne el valor apropiado al resultado.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Debugging/catch-use-of-assignment-operator-instead-of-equality-operator.js)
+
+### Catch Missing Open and Closing Parenthesis After a Function Call
+
+Cuando una función o método no toma ningún argumento, puede olvidar incluir los paréntesis de apertura y cierre (vacíos) al llamarlo. Muchas veces el resultado de una llamada de función se guarda en una variable para otro uso en su código. Este error se puede detectar registrando valores variables (o sus tipos) en la consola y viendo que uno está configurado como una referencia de función, en lugar del valor esperado que devuelve la función.
+
+Las variables en el siguiente ejemplo son diferentes:
+
+```
+function myFunction() {
+  return "You rock!";
+}
+let varOne = myFunction; // set to equal a function
+let varTwo = myFunction(); // set to equal the string "You rock!"
+```
+Arregle el código para que el resultado variable se establezca en el valor devuelto al llamar a la función getNine.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Debugging/catch-missing-open-and-closing-parenthesis-after-a-function-call.js)
+
+### Catch Arguments Passed in the Wrong Order When Calling a Function
+
+Continuando con la discusión sobre las funciones de llamada, el siguiente error a tener en cuenta es cuando los argumentos de una función se suministran en el orden incorrecto. Si los argumentos son de diferentes tipos, como una función que espera una matriz  y un entero, esto probablemente arrojará un error de tiempo de ejecución. Si los argumentos son del mismo tipo (todos los enteros, por ejemplo), entonces la lógica del código no tendrá sentido. Asegúrese de proporcionar todos los argumentos necesarios, en el orden correcto para evitar estos problemas.
+
+La función raiseToPower eleva una base a un exponente. Desafortunadamente, no se llama correctamente, corrija el código para que el valor de la potencia sea el esperado 8.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Debugging/catch-arguments-passed-in-the-wrong-order-when-calling-a-function.js)
+
+### Catch Off By One Errors When Using IndexingPassed
+
+Apagados por un error ( a veces llamado OBOE) surgen cuando intentas apuntar a un índice específico de una cadena o matriz (para cortar o acceder a un segmento), o al recorrer sus índices. La indexación de JavaScript comienza en cero, no en uno, lo que significa que el último índice siempre es uno menos que la longitud del elemento. Si intenta acceder a un índice igual a la longitud, el programe puede arrojar un error de referencia "índice fuera de rango" o imprimir ``undefined``.
+
+Cuando utiliza métodos de cadena o matriz que toman rangos de índice como argumentos, ayuda leer la documentación y comprender si son inclusivos (el elemento en el índice dado es parte de lo que se devuelve) o no. Aquí hay algunos ejemplos de errores por uno:
+
+```
+let alphabet = "abcdefghijklmnopqrstuvwxyz";
+let len = alphabet.length;
+for (let i = 0; i <= len; i++) {
+  // loops one too many times at the end
+  console.log(alphabet[i]);
+}
+for (let j = 1; j < len; j++) {
+  // loops one too few times and misses the first character at index 0
+  console.log(alphabet[j]);
+}
+for (let k = 0; k < len; k++) {
+  // Goldilocks approves - this is just right
+  console.log(alphabet[k]);
+}
+```
+
+Solucione los dos errores de indexación en la siguiente función para que todos los números del 1 al 5 se impriman en la consola.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Debugging/catch-off-by-one-errors-when-using-indexing.js)
+
+### Use Caution When Reinitializing Variables Inside a Loop
+
+A veces es necesario guardar información, incrementar contadores o restablecer variables dentro de un ciclo. Un problema es cuando las variables deben reinicializarse y no, o viceversa. Esto es particularmente peligroso si accidentalmente restablece la variable que se está utilizando para la condición del terminal, causando un bucle infinito.
+
+La impresión de valores de variables con cada ciclo de su ciclo mediante el uso de ``console.log()`` puede descubrir comportamientos defectuosos relacionados con el restablecimiento o no restablecer una variable.
+
+Se supone que la siguiente función crea una matriz bidimiensional con m filas y n columnas de ceros. Desafortunadamente, no está produciendo la salida esperada porque la variable de fila no se está reinicializando (configurada en una matriz vacía) en el bucle externo. Arregle el código para que devuelva una matriz de ceros 3x2 correcta. que se ve como [[0, 0], [0, 0], [0, 0]].
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Debugging/use-caution-when-reinitializing-variables-inside-a-loop.js)
+
+### Prevent Infinite Loops with a Valid Terminal Condition
+
+El tema final es el temido bucle infinito. Los bucles son excelentes herramientas cuando necesita que su programa ejecute un bucle de código un cierto número de veces o hasta que se cumpla una condición, pero necesitan una condición terminal que finalice el bucle. Es problema que los bucles infinitos congelen o bloqueen el navegador y causen el caos general de ejecución del programa, que nadie quiere.
+
+Hubo un ejemplo de un bucle infinito en la introducción de esta sección: no tenía una condición terminal para salir del bucle while dentro de loopy(). ¡No llame a esta función!.
+
+```
+function loopy() {
+  while(true) {
+    console.log("Hello, world!");
+  }
+}
+```
+
+El trabajo del programador es garantizar que la condición del terminal, que le dice al programa cuándo salir del código de bucle, se alcance finalmente. Un erro es aumentar o disminuir una variable de contador en la dirección incorrecta desde la condición del terminal. Otro está restableciendo accidentalmente un contador o variable de índice dentro del código de bucle, en lugar de aumentarlo o disminuirlo.
+
+La función myFunc() contiene un bucle infinito porque la condición de terminar es !=4 nunca se evaluará como falsa (y romperá el bucle): incrementaré en 2 cada pasada y saltaré sobre 4 ya que es par para comenzar. Arregle el operador de comparación en la condicional terminal para que el bucle solo se ejecute por i menor o igual que 4.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Debugging/prevent-infinite-loops-with-a-valid-terminal-condition.js)
+
+
