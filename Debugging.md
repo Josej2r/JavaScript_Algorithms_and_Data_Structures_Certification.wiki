@@ -81,5 +81,71 @@ Primero, use console.clear() para borrar la consola del navegador. Después de e
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Debugging/understanding-the-differences-between-the-freecodecamp-and-browser-console.js)
 
-### 
+### Use typeof to Check the Type of a Variable
+
+Puedes usar ``typeof`` para verificar la estructura de datos, o tipo, de una variable. Esto es útil en la depuración cuando se trabaja con múltiples tipos de datos. Si crees que estás agregando dos números, pero uno es en realidad una cadena, los resultados pueden ser inesperados. Los errores de tipo pueden acechar en los cálculos o las llamadas a funciones. Tenga en cuidado especialmente cuando está accediendo y trabajando con datos externos en forma de un objeto JSON (JavaScript Object Notation).
+
+Aquí hay algunos ejemplos que usan ``typeof``:
+
+```
+console.log(typeof ""); // outputs "string"
+console.log(typeof 0); // outputs "number"
+console.log(typeof []); // outputs "object"
+console.log(typeof {}); // outputs "object"
+```
+
+JavaScript reconoce seis tipos de datos primitivos (inmutables): ``Booleano``, ``Null``, ``Undefined``, ``String`` y ``Symbol`` (nuevo con ES6) y un tipo para elementos mutables: ``Object``. Tenga en cuenta que en JavaScript, las matrices son técnicamente un tipo de objeto.
+
+Agregue dos instrucciones ``console.log()`` para verificar el tipo de cada una de las dos variables seven y three en el código.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Debugging/use-typeof-to-check-the-type-of-a-variable.js)
+
+### Catch Misspelled Variable and Function Names
+
+Los métodos ``console.log()`` y ``typeof`` son las dos formas principales de verificar los valores intermedios y los tipos de salida del programa. Ahora es el momento de entrar en las formas comunes que toman los errores. Un problema de nivel de sintaxis con el que los escritores rápidos pueden compadecerse es el humilde error de ortografía.
+
+Los caracteres transpuestros, faltantes o en mayúsculas en una variable o nombre de función harán que el navegador busque un objeto que no existe, y dejará en forma de un error de referencia. Los nombres de variables y funciones de JavaScript distinguen entre mayúsculas y minúsculas.
+
+Solucione los dos errores de ortografía en el código para que funcione el cálculo de netWorkingCapital.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Debugging/catch-misspelled-variable-and-function-names.js)
+
+### Catch Unclosed Parentheses, Brackets, Braces and Quotes
+
+Otro error de sintaxis a tener en cuenta es que todos los paréntesis de apertura, corchetes, llaves y comillas tienen un par de cierre. Olvidar una pieza tiende a suceder cuando edita el código existente e inserta elemento con uno de los tipos de pares. Además tenga cuidado al anidar bloques de código en otros, como agregar una función de devolución de llamada como argumento para un método.
+
+Una forma de evitar este error es que, tan pronto como se escriba el carácter de apertura, incluya inmediatamente la coincidencia de cierre, luego mueva el curso hacia atrás y continúe codificando. Afortunadamente, la mayoría de los editores de código modernos generan la segunda mitad del par automáticamente.
+
+Solucione los dos errores de par en el código.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Debugging/catch-unclosed-parentheses-brackets-braces-and-quotes.js)
+
+### Catch Mixed Usage of Single and Double Quotes
+
+JavaScript permite el uso de comillas simples (') y dobles (") para declarar una cadena. Decidir cuál usar generalmente se reduce a preferencias personales, con alguna excepciones.
+
+Tener dos opciones es excelente cuando una cadena tiene contracciones u otro texto entre comillas. Solo tenga cuidado de no cerrar la cadena demasiado pronto, lo que causa un error de sintaxis.
+
+Aquí hay algunos ejemplos de citas:
+
+```
+// These are correct:
+const grouchoContraction = "I've had a perfectly wonderful evening, but this wasn't it.";
+const quoteInString = "Groucho Marx once said 'Quote me as saying I was mis-quoted.'";
+// This is incorrect:
+const uhOhGroucho = 'I've had a perfectly wonderful evening, but this wasn't it.';
+```
+
+Por supuesto, está bien usar solo un estilo de comillas. Puede escapar las comillas de dentro de la cadena utilizando el carácter de escape de barra diagonal inversa (\).:
+
+```
+// Correct use of same quotes:
+const allSameQuotes = 'I\'ve had a perfectly wonderful evening, but this wasn\'t it.';
+```
+
+Arregle la cadena para que use comillas diferentes para el valor de ``href`` o escape de las comillas existentes. Mantenga las comillas dobles alrededor de toda la cadena.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Debugging/catch-mixed-usage-of-single-and-double-quotes.js)
+
+### Catch Use of Assignment Operator Instead of Equality Operator
 
