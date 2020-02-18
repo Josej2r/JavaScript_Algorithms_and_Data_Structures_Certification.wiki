@@ -79,5 +79,7 @@ Si desea ver solo su salida única y no tener que preocuparse por ejecutar los c
 
 Primero, use console.clear() para borrar la consola del navegador. Después de eso, use console.log para registrar la variable de output.
 
-El código con la solución se encuentra aquí:[Download]()
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Debugging/understanding-the-differences-between-the-freecodecamp-and-browser-console.js)
+
+### 
 
