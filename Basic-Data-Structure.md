@@ -256,4 +256,79 @@ Usando un bucle for, esta función itera y accede a cada elemento de la matriz, 
 
 Hemos definido una función, filterArray, que toma arr, una matriz anidada y elem como argumentos, y devuelve una nueva matriz. elem representa un elemento que puede o no estar presente en una o más de las matrices anidadas dentro de arr. Modifique la función, utilizando un bucle for, para devolver una versión filtrada de la matriz aprobada de modo que se haya eliminado cualquier matriz anidada dentro de un arr que contenga elem.
 
- 
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_Data_Structures/iterate-through-all-an-arrays-items-using-for-loops.js)
+
+ ### Create complex multi-dimensional arrays
+
+Increible, acabas de aprender un motón sobre matrices. Esta ha sido una descripción general de alto nivel, y hay muchos más que aprender sobre cómo trabajar con matrices, gran parte de lo cual verá en secciones posteriores. Pero antes de pasar a mirar Objetos, echemos un vistazo más y veamos cómo las matrices pueden volverse un poco más complejas de lo que hemos visto en desafíos anteriores.
+
+Una de las características más poderosas cuando se piensa en las matrices como estructuras de datos , es que las matrices pueden contener, o incluso estar completamente formadas por otras matrices. Hemos visto matrices que contienen matrices en desafíos anteriores, pero bastante simples. Sin embargo, las matrices pueden contener una profundidad infinita de matrices que pueden contener otras matrices, cada una con sus propios niveles arbitrarios de profundidad, y así sucesivamente. De esta manera, una matriz puede convertirse rápidamente en una estructura de datos muy compleja, conocida como una matriz multidimensional o anidada. Considere el siguiente ejemplo:
+
+```
+let nestedArray = [ // top, or first level - the outer most array
+  ['deep'], // an array within an array, 2 levels of depth
+  [
+    ['deeper'], ['deeper'] // 2 arrays nested 3 levels deep
+  ],
+  [
+    [
+      ['deepest'], ['deepest'] // 2 arrays nested 4 levels deep
+    ],
+    [
+      [
+        ['deepest-est?'] // an array nested 5 levels deep
+      ]
+    ]
+  ]
+];
+```
+Si bien este ejemplo puede parecer complicado, este nivel de complejidad no es desconocido, ni siquiera inusual, cuando se trata de grande cantidades de datos. Sin embargo, todavía podemos acceder fácilmente a los niveles más profundos de una matriz de este complejo con notación de corchetes:
+
+```
+console.log(nestedArray[2][1][0][0][0]);
+// logs: deepest-est?
+```
+
+Y ahora que sabemos dónde está ese dato, podemos restablecerlo si necesitamos:
+
+```
+nestedArray[2][1][0][0][0] = 'deeper still';
+
+console.log(nestedArray[2][1][0][0][0]);
+// now logs: deeper still
+````
+
+Hemos definido una variable, myNestedArray, establecida igual a una matriz. Modifique myNestedArray, usando cualquier combinación de cadenas, números y booleanos para elementos de datos, de modo que tenga exactamente cinco niveles de profundidad (recuerde, la matriz más externa es el nivel 1). En algún lugar del tercer nivel incluya la cadena 'deep', en el cuarto nivel incluya la cadena "deeper", y en el quinto nivel incluya la cadena "deepest".
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_Data_Structures/create-complex-multi-dimensional-arrays.js) 
+
+### Add Key-Value Pairs to JavaScript Objects
+
+En su forma más básica, los objetos son solo colecciones de pares clave-valor, o en otras palabras, datos asignados a identificadores únicos que llamamos propiedades o claves. Echemos un vistazo a un ejemplo muy simple:
+
+```
+let FCC_User = {
+  username: 'awesome_coder',
+  followers: 572,
+  points: 1741,
+  completedProjects: 15
+};
+```
+El código anterior defina un objeto llamado FCC_User que tiene cuatro propiedades, cada una de las cuales se asigna a un valor específico. Si quisiéramos saber la cantidad de seguidores que tiene FCC_User, podemos acceder a esa propiedad escribiendo:
+
+```
+let userData = FCC_User.followers;
+// userData equals 572
+```
+Esto se llama notación de putos. Alternativamente, también podemos acceder a la propiedad entre paréntesis, así:
+
+```
+let userData = FCC_User['followers'];
+// userData equals 572
+```
+
+Tenga en cuenta que con la notación de corchetes, incluimos seguidores entre comillas. Esto se debe a que los corchetes realmente no permiten pasar una variables para ser evaluada como un nombre de propiedad (pista: tenga esto en cuenta para más adelante). Si hubiéramos pasado followers sin las comillas, el motor de JavaScript habría intentado evaluarlo como una variable, y se habría lanzado un ``ReferenceError: followers is not defined``.
+
+Usando la misma sintaxis, también podemos agregar  nuevos pares de clave-valor a los objetos. Hemos creado un objeto de foods con tres entradas. Agregue tres entradas más ``bananas`` con un valor de 13, ``grapes`` con un valor de 35 y ``strawberries`` con un valor de 27.
+
+El código con la solución se encuentra aquí:[Download]() 
