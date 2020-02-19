@@ -197,5 +197,7 @@ let thatArray = [...thisArray];
 
 Hemos definido una función, copyMachine, que toma arr ( una matriz) y num (un número) como argumentos. Se supone que la función devuelve una nueva matriz compuesta de copias numéricas de arr. Hemos hecho la mayor parte del trabajo por usted, pero aún no funciona del todo bien. Modifique la función usando la sintaxis de propagación para que funcione correctamente. (pista: otro método que ya hemos cubierto podrías ser útil aquí).
 
-El código con la solución se encuentra aquí:[Download]()
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_Data_Structures/copy-an-array-with-the-spread-operator.js)
+
+### Combine Arrays with the Spread Operator
 
