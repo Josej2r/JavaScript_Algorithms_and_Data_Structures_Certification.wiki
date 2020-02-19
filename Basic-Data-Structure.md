@@ -201,3 +201,35 @@ El código con la solución se encuentra aquí:[Download](https://github.com/Jos
 
 ### Combine Arrays with the Spread Operator
 
+Otra gran ventaja del operador de propagación es la capacidad de combinar matrices o insertar todos los elementos de una matriz en otra, en cualquier índice. Con sintaxis más tradicionales, podemos concatenar matrices, pero esto solo nos permite combinar matrices al final de una y al comienzo de otra. La sintaxis extendida hace que la siguiente operación sea extremadamente simple:
+
+```
+let thisArray = ['sage', 'rosemary', 'parsley', 'thyme'];
+
+let thatArray = ['basil', 'cilantro', ...thisArray, 'coriander'];
+// thatArray now equals ['basil', 'cilantro', 'sage', 'rosemary', 'parsley', 'thyme', 'coriander']
+```
+Utilizando la sintaxis de propagación, acabamos de lograr una operación que habría sido más compleja y más detallada si hubiéramos utilizado los métodos tradicionales.
+
+Hemos definido una función spreadOut() que devuelve la variable sentence. Modifique la función utilizando el operador de propagación para que devuelva la matriz ['learning', 'to', 'code', 'is', 'fun'].
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_Data_Structures/combine-arrays-with-the-spread-operator.js)
+
+### Check For The Presence of an Element With indexOf()
+
+Dado que las matrices se pueden cambiar, o mutar en cualquier momento, no hay garantía sobre dónde estará un dato en particular en una matriz, o si ese elemento aún existe. JavaScript nos proporciona otro método incorporado, ``indexOf()``, que nos permite verificar rápida y fácilmente la presencia de un elemento en una matriz ``.indexOf()`` toma un elemento como parámetro, y cuando se llama, devuelve la posición, o índice, de ese elemento, o -1 si el elemento no existe en la matriz.
+
+Por ejemplo:
+
+```
+let fruits = ['apples', 'pears', 'oranges', 'peaches', 'pears'];
+
+fruits.indexOf('dates'); // returns -1
+fruits.indexOf('oranges'); // returns 2
+fruits.indexOf('pears'); // returns 1, the first index at which the element exists
+```
+indexOf() puede ser increíblemente útil para verificar rápidamente la presencia de un elemento en una matriz. Hemos definido una función, quickCheck, que toma una matriz y un elemento como argumentos. Modifique la función usando indexOf() para que devuelva true si el elemento pasado existe en la matriz o false si no existe.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_Data_Structures/check-for-the-presence-of-an-element-with-indexof.js)
+
+### Iterate Through All an Array's Items Using For Loops
