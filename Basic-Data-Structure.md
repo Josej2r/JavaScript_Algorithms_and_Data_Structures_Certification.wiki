@@ -233,3 +233,27 @@ indexOf() puede ser increíblemente útil para verificar rápidamente la presenc
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_Data_Structures/check-for-the-presence-of-an-element-with-indexof.js)
 
 ### Iterate Through All an Array's Items Using For Loops
+
+A veces, cuando se trabaja con matrices, es muy útil poder recorrer cada elemento para encontrar uno a más elementos que podamos necesitar, o elementos que podamos necesitar, o manipular una matriz en función de qué elementos de datos cumplen un determinado conjunto de criterios. JavaScript ofrece varios métodos integrados que cada uno itera sobre las matrices de maneras ligeramente diferentes para logar resultados diferentes ( como ``every()``, ``forEach()``, ``map()``, etc), sin embargo, la técnica que es más flexible y nos ofrece la mayor cantidad de control es un bucle simple.
+
+Considera lo siguiente:
+
+```
+function greaterThanTen(arr) {
+  let newArr = [];
+  for (let i = 0; i < arr.length; i++) {
+    if (arr[i] > 10) {
+      newArr.push(arr[i]);
+    }
+  }
+  return newArr;
+}
+
+greaterThanTen([2, 12, 8, 14, 80, 0, 1]);
+// returns [12, 14, 80]
+```
+Usando un bucle for, esta función itera y accede a cada elemento de la matriz, y lo somete a una prueba simple que hemos creado. De esta manera, hemos determinado fácil y programática qué elementos de datos son mayores que 10, y hemos devuelto una nueva matriz que contiene esos elementos.
+
+Hemos definido una función, filterArray, que toma arr, una matriz anidada y elem como argumentos, y devuelve una nueva matriz. elem representa un elemento que puede o no estar presente en una o más de las matrices anidadas dentro de arr. Modifique la función, utilizando un bucle for, para devolver una versión filtrada de la matriz aprobada de modo que se haya eliminado cualquier matriz anidada dentro de un arr que contenga elem.
+
+ 
