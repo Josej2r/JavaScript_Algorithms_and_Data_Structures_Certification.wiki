@@ -335,3 +335,60 @@ El código con la solución se encuentra aquí:[Download](https://github.com/Jos
 
 ### Modify an Object Nested Within an Object
 
+Ahora echemos un vistazo a un objeto un poco más complejo. Las propiedades de los objetos se pueden anidar a una profundidad arbitraria, y sus valores pueden ser cualquier tipo de datos admitidos por JavaScript, incluidas las matrices e incluso otros objetos. Considera lo siguiente:
+
+```
+let nestedObject = {
+  id: 28802695164,
+  date: 'December 31, 2016',
+  data: {
+    totalUsers: 99,
+    online: 80,
+    onlineStatus: {
+      active: 67,
+      away: 13
+    }
+  }
+};
+```
+``nestedObject`` tiene tres claves únicas: ``id`` cuyo valor es un número, ``date`` cuyo valor es un objeto que tiene otro objeto anidado dentro de él. Si bien las estructuras pueden volverse complejas rápidamente, aún podemos usar las mismas anotaciones para acceder a la información que necesitamos. 
+
+Aquí hemos definido un objeto, userActivity, que incluye otro objeto anidado dentro de él. Puede modificar las propieades de este objeto anidado de la misma manera que modificó las propiedades en el último desafío. Establezca el valor de la clave online a 45.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_Data_Structures/modify-an-object-nested-within-an-object.js)
+
+### Access Property Names with Bracket Notation
+
+En el primer desafío de objeto, mencionamos el uso de la notación de corchetes como una forma de acceder a los valores de propiedad mediante la evaluación de una variable. Por ejemplo, imagine que nuestro objeto de foods se esta utilizando en un programa para la caja registradora de un supermercado. Tenemos alguna función que establece el selectFood y queremos verificar la presencia de ese alimento en nuestros objetos de alimentos. Esto podría verse así:
+
+```
+let selectedFood = getCurrentFood(scannedItem);
+let inventory = foods[selectedFood];
+```
+
+Este código evaluará el valor almacenado en la variable food en selectFood y devolverá el valor de esa clave en el objeto de food, o undefined si no está presente. La notación de corchetes es muy útil porque a veces las propiedades de los objetos no se conocen antes del tiempo de ejecución o necesitamos acceder a ellas de una manera más dinámica.
+
+Hemos definido una función, checkInventory, que recibe un elemento escaneado como argumento. Devuelve el valor actual de la clave scannedItem en el objeyo foods. Puede suponer que solo se proporcionarán claves válidas como argumento para checkInvetory.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_Data_Structures/access-property-names-with-bracket-notation.js)
+
+### Use the delete Keyword to Remove Object Properties
+
+Ahora ya sabe qué son los objetos y sus características y ventajas básicas. En resumen, son almacenes de valores clave que proporcionan una forma flexible e intuitiva de estructurar datos, proporcionan un tiempo de búsqueda muy rápido. En el resto de estos desafíos, describiremos varias operaciones comunes que puede realizar en objetos para que puede sentirse cómodo aplicando estas estructuras de datos útiles en sus programas.
+
+En desafíos anteriores, hemos agregado y modificado los pares clave-valor de un objeto. Aquí veremos cómo podemos eliminar un par clave-valor de un objeto.
+
+Volvamos a ver nuestro ejemplo de objeto de ``foods`` por última vez. Si quisiéramos eliminar la clave de las apples, podemos eliminarla usando la palabra clave ``delete`` como esta:
+
+```
+delete foods.apples;
+```
+
+Use la palabra clave delete para eliminar las claves de orange, plums y strawberries  del objeto foods.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_Data_Structures/use-the-delete-keyword-to-remove-object-properties.js)
+
+### Check if an Object has a Property
+
+
+
