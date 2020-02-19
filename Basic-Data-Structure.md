@@ -331,4 +331,7 @@ Tenga en cuenta que con la notación de corchetes, incluimos seguidores entre co
 
 Usando la misma sintaxis, también podemos agregar  nuevos pares de clave-valor a los objetos. Hemos creado un objeto de foods con tres entradas. Agregue tres entradas más ``bananas`` con un valor de 13, ``grapes`` con un valor de 35 y ``strawberries`` con un valor de 27.
 
-El código con la solución se encuentra aquí:[Download]() 
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_Data_Structures/add-key-value-pairs-to-javascript-objects.js) 
+
+### Modify an Object Nested Within an Object
+
