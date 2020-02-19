@@ -390,5 +390,69 @@ El código con la solución se encuentra aquí:[Download](https://github.com/Jos
 
 ### Check if an Object has a Property
 
+Ahora podemos agregar, modificar y eliminar claves de los objetos. Pero, ¿y si solo quisiéramos saber si un objeto tiene una propiedad específica? JavaScript nos proporciona dos formas diferentes de hacer esto. Uno usa el método ``hasOwnProperty()`` y el otro usa la palabra clave ``in``. Si tenemos un objeto user con una propiedad de Alan, podríamos verificar su presencia de cualquiera de las siguientes maneras:
+
+```
+users.hasOwnProperty('Alan');
+'Alan' in users;
+// both return true
+```
+
+Hemos creado un objeto, users, con algunos usarios y una función isEveryoneHere a la que pasamos el objeto de los usuarios como argumento. Termine de escribir esta función para que devuelva true solo si el objeto de usuario contiene los cuatro nombres, Alan, Jeff, Sarah y Ryan y false en caso contrario.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_Data_Structures/check-if-an-object-has-a-property.js)
+
+### Iterate Through the Keys of an Object with a for...in Statement
+
+A veces puede que necesita recorrer todas las claves dentro de un objeto. Esto requiere una sintaxis específica en JavaScript llamada for... en la declaración. Para nuestro objeto de usuario, esto podría verse así:
+
+```
+for (let user in users) {
+  console.log(user);
+}
+
+// logs:
+Alan
+Jeff
+Sarah
+Ryan
+```
+
+En esta declaración, definimos una variable de usuario, y como puede ver, esta variable se restableció durante cada iteración a cada una de las key del objeto a medida que la declaración recorría el objeto, dando como resultado que el nombre de cada usuario se imprimiera en la consola. Nota: los objetos no mantienen un orden para las claves almacenadas como  lo hacen las matrices; por lo tanto, la posición de una clave en un objeto, o el orden relativo en el que aparece, es irrelevante al hacer referencia o acceder a esa clave. 
+
+Hemos definido una función countOnline que acepta un argumento (un objeto de usuario). Use una declaración for...in dentro de esta función para recorrer el objeto de usuario pasado a la función y devolver el número de usuarios cuya propiedad en online se establece en true. A continuación se muestra un ejemplo de un objeto de usuario que podría pasarse a countOnline. Cada usuario tendrá una propiedad en online con un valor true o false.
+
+```
+{
+  Alan: {
+    online: false
+  },
+  Jeff: {
+    online: true
+  },
+  Sarah: {
+    online: false
+  }
+}
+```
+El código con la solución se encuentra aquí: [Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_Data_Structures/iterate-through-the-keys-of-an-object-with-a-for...in-statement.js)
+
+### Generate an Array of All Object Keys with Object.keys()
+
+También podemos generar una matriz que contenga todas las claves almacenadas en un objeto utilizando el método ``Object.keys()`` y pasando un objeto como argumento. Esto devolverá una matriz con cadenas que representan cada propiedad en el objeto. Nuevamente, no habrá un orden específico para las entradas en la matriz.
+
+Termine de escribir la función getArrayOfUsers para que devuelva una matriz que contenga todas las propiedades del objeto que recibe como argumento.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_Data_Structures/generate-an-array-of-all-object-keys-with-object.keys.js)
+
+### Modify an Array Stored in an Object
+
+Ahora ha visto todas las operaciones básicas para objetos JavaScript. Puede agregar, modificar y eliminar pares clave-valor, verificar si existen claves e iterar sobre todas las claves de un objeto. A medida que continué aprendiendo JavaScript, verá aplicaciones de objetos aún más versátiles. Además, las lecciones de estructuras de datos ubicadas en la sección de preparación de la entrevista de codificación del plan de estudios también cubren los objetos ES6 Map y Set, los cuales son similares a los objetos ordinarios pero proporcionan algunas características adicionales.  Ahora que ha aprendido los conceptos básicos de las matrices y los objetos, está completamente preparado para comenzar a abordar problemas más complejos con JavaScript.
+
+Eche un vistazo al objeto que proporcionamos en el editor de código. El objeto ``user`` contiene tres claves. La clave ``data`` contiene cinco claves, una de las cuales contiene un array con una serie de ``friends``. A partir de esto, puede ver cuán flexibles son los objetos como estructuras de datos. Comenzaremos a escribir una función ``addFriend``. Termine de escribirlo para que tome un objeto de ``user`` y agregue el nombre del argumento de ``friend`` a la matriz almacenada en ``user.data.friends`` y devuelva esa matriz.
+
+El código con la solución se encuentra aquí:[Download]() 
+
+
 
 
