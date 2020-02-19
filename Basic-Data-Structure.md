@@ -93,5 +93,109 @@ El código con la solución se encuentra aquí:[Download](https://github.com/Jos
 
 ### Remove Items from an Array with pop() and shift()
 
+Tanto ``push()`` como ``unshift()`` tienen métodos correspondientes que son opuestos funcionalmente: ``pop()`` y ``shift()``. Como ya habrá adivinado, en lugar de agrgar, ``pop()`` elimina un elemento del final de una matriz, mientras que ``shift()`` elimina un elemento del principio de la matriz. La diferencia clave entre ``pop()`` y ``shift()`` y sus primos ``push()`` y ``unshift()``, es que ninguno de los métodos toma parámetros, y cada uno solo permite que una matriz sea modificada por un solo elemento a la vez.
 
+Vamos a ver:
+
+```
+let greetings = ['whats up?', 'hello', 'see ya!'];
+
+greetings.pop();
+// now equals ['whats up?', 'hello']
+
+greetings.shift();
+// now equals ['hello']
+```
+
+También podemos devolver el valor del elemento eliminado con cualquier método como este:
+
+```
+let popped = greetings.pop();
+// returns 'hello'
+// greetings now equals []
+```
+
+Hemos definido una función, popShift, que toma una matriz como argumento y devuelve una nueva matriz. Modifique la función, usando pop() y shift(), para eliminar el primer y último elemento de la matriz de argumentos, y asigne los elementos eliminados a sus variables correspondientes, de modo que la matriz devuelta contenga sus valores.
+
+El código con la solución se encuentra aquí:[Downloand](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_Data_Structures/remove-items-from-an-array-with-pop-and-shift.js)
+
+### Remove Items Using splice()
+
+Ok, entonces hemos aprendido, cómo eliminar elementos desde el principio y el final de las matrices usando ``shift()`` y ``pop()``, pero ¿qué sucede si queremos eliminar un elemento de algún lugar en el medio?.¿ o eliminar más de un elemento a la vez?. Bueno ahí es donde entra ``splice()``. ``splice()`` no permite hacer exactamente eso: eliminar cualquier número de elementos consecutivos de cualquier parte de una matriz.
+
+``splice()`` puedo tomar hasta 3 parámetros, pero por ahora, nos centraremos en solo los primeros 2. Los primeros dos parámetros de splice() son enteros que representar índices o posiciones de la matriz que splice() está siendo exhortó a. Y recuerde, las matrices están indexadas a cero, por lo que para indicar el primer elemento de una matriz, usaríamos 0. El primer parámetros de ``splice()`` representa el índice en la matriz desde el cual comenzara a eliminar elementos, mientras que el segundo parámetro indica el número de elementos a eliminar. Por ejemplo:
+
+```
+let array = ['today', 'was', 'not', 'so', 'great'];
+
+array.splice(2, 2);
+// remove 2 elements beginning with the 3rd element
+// array now equals ['today', 'was', 'great']
+```
+``splice()`` no solo modifica la matriz a la que se está llamando, sino que también devuelve una nueva matriz que contiene el valor de los elementos eliminados:
+
+```
+let array = ['I', 'am', 'feeling', 'really', 'happy'];
+
+let newArray = array.splice(3, 2);
+// newArray equals ['really', 'happy']
+```
+Inicializamos una matriz arr. Use splice() para eliminar elementos de arr, de modo que solo contenga elementos que sumen el valor de 10.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_Data_Structures/remove-items-using-splice.js) 
+
+### Add Items Using splice()
+
+¿Recuerdas en el último desafío que mencionamos que ``splice()`` puede tomar hasta tres parámetros? Bueno, puede usar el tercer parámetro, compuesto por uno o más elementos, para agregar a la matriz. Esto puede ser increíblemente útil para cambiar rápidamente un elemento, o un conjunto de elementos, por otro.
+
+```
+const numbers = [10, 11, 12, 12, 15];
+const startIndex = 3;
+const amountToDelete = 1;
+
+numbers.splice(startIndex, amountToDelete, 13, 14);
+// the second entry of 12 is removed, and we add 13 and 14 at the same index
+console.log(numbers);
+// returns [ 10, 11, 12, 13, 14, 15 ]
+```
+Aquí comenzamos con una serie de números. Luego pasamos lo siguiente a splice().El índice en el que comenzará e eliminar elementos (3), el número de elementos que se eliminarán (1) y los elementos (13,14) que se insertarán en ese mismo índice. Tenga en cuenta que puede haber cualquier número de elementos (separados por comas) después de amountToDelete, cada uno de los cuales se inserta.
+
+Hemos definido una función, htmlColorNames, que toma una matriz de colores HTML como argumento. Modifique la función usando splice() para eliminar los dos primeros elementos de la matriz y agregue 'DarkSalmon' y 'BlanchedAlmond' en sus respectivos lugares.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_Data_Structures/add-items-using-splice.js)
+
+### Copy Array Items Using slice()
+
+El siguiente método que cubriremos es ``slice()``. ``slice()`` en lugar de modificar una matriz, copias o extractos, copias o extractos, un número dado de elementos a una nueva matriz, dejando intacta la matriz a la que se llama ``.slice()`` solo toma 2 parámetros, el primero es el índice en el que comenzara la extracción , y el segundo es el índice en el que se detiene la extracción (la extracción se realizará hasta, pero sin incluir el elemento en este índice). Considera esto:
+
+```
+let weatherConditions = ['rain', 'snow', 'sleet', 'hail', 'clear'];
+
+let todaysWeather = weatherConditions.slice(1, 3);
+// todaysWeather equals ['snow', 'sleet'];
+// weatherConditions still equals ['rain', 'snow', 'sleet', 'hail', 'clear']
+
+```
+En efecto, hemos creado una nueva matriz extrayendo elementos de una matriz existente.
+
+Hemos definido una función, pronóstico, que toma una matriz como argumento. Modifique la función usando slice() para extraer información de la matriz de argumentos y devolver una nueva matriz que contenga los elementos 'warm' y 'sunny'.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_Data_Structures/copy-array-items-using-slice.js)
+
+### Copy an Array with the Spread Operator
+
+Mientras que ``slice()`` nos permite ser selectivos sobre qué elementos de una matriz copiar, entre varias otras tareas útiles, el nuevo operador de propagación de ES6 nos permite copiar fácilmente todos los elementos de una matriz, en orden, con una sintaxis simple y altamente legible. La sintaxis de propagación simplemente se ve así: ``...``
+
+En la práctica, podemos usar el operador de propagación para copiar una matriz así:
+
+```
+let thisArray = [true, true, undefined, false, null];
+let thatArray = [...thisArray];
+// thatArray equals [true, true, undefined, false, null]
+// thisArray remains unchanged, and is identical to thatArray
+```
+
+Hemos definido una función, copyMachine, que toma arr ( una matriz) y num (un número) como argumentos. Se supone que la función devuelve una nueva matriz compuesta de copias numéricas de arr. Hemos hecho la mayor parte del trabajo por usted, pero aún no funciona del todo bien. Modifique la función usando la sintaxis de propagación para que funcione correctamente. (pista: otro método que ya hemos cubierto podrías ser útil aquí).
+
+El código con la solución se encuentra aquí:[Download]()
 
