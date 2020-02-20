@@ -64,4 +64,80 @@ Repita una cadena dada str (primer argumento) para num veces (segundo argumento)
 
 El código con la solución se encuentra aquí:[Download]()
 
-### 
+### Truncate a String
+
+Truncar una cadena (primer argumento) si es más larga que la longitud máxima de cadena dada (segundo argumento). Devuelve la cadena truncada con un ``...`` final.
+
+El código con la solución se encuentra aquí:[Download]()
+
+### Finders Keepers
+
+Crear una función que mire a través de una matriz (primer argumento) y devuelva el primer elemento de la matriz que pasa una prueba de verdad (segundo argumento). Si ningún elemento pasa la prueba, regrese undefined.
+
+El código con la solución se encuentra aquí:[Download]()
+
+### Boo who
+
+Comprueba si un valor se clasifica como una primitiva booleana. Devuelve true o false.
+
+Las primitivas booleanas son true o false.
+
+El código con la solución se encuentra aquí:[Download]()
+
+### Title Case a Sentence
+
+Devuelve la cadena provista con la primera letra de cada palabra en mayúscula. Asegúrese de que el resto de la palabra esté en minúsculas.
+
+A los efectos de este ejercicio, también debe capitalizar palabras de conexión como "the" y "of".
+
+El código con la solución se encuentra aquí:[Dowloand]()
+
+### Slice and Splice
+
+Te dan dos matrices y un índice. Utilice los métodos de matriz  cortar (`` slice``) y unir (``splice``) para copiar cada elemento de la primera matriz en la segunda matriz, en orden.
+
+Comience insertando elementos en el índice n de la segunda matriz. 
+
+Devuelva la matriz resultante. Las matrices de entrada deben permanecer iguales después de que se ejecute la función.
+
+El código con la solución se encuentra aquí:[Download]()
+
+
+### Falsy Bouncer
+
+Eliminar todos los valores falsos de una matriz. 
+
+Los valores falsy en JavaScript son ``false``, ``null``, ``0``, ``" "``,, ``undefined`` y ``NaN``.
+
+Sugerencia: intente convertir cada valor a un valor booleeano.
+
+El código con la solución se encuentra aquí:[Download]()
+
+### Where do I Belong
+
+Devuelva el índice más bajo en el que se debe insertar un valor (segundo argumento) en una matriz (primer argumento) una vez que se ha ordenado. El valor devuelto debe se un número.
+
+Por ejemplo, ``getIndexToIns([1,2,3,4], 1.5)`` debería devolver 1, porque es mayor que 1 (índice 0), pero menor que 2 (índice 1).
+
+Del mismo modo, getIndexToIns ([20,3,5], 19) debería devolver 2 porque una vez que se hay ordenado la matriz, se verá como  [3,5,20] y 19 es menor que 20 (índice 2) y mayor que 5 (índice 1).
+
+El código con la solución se encuentra aquí:[Download]()
+
+### Mutations
+
+Devuelve verdadero si la cadena en el primer elemento de la matriz contiene todas las letras de la cadena en el segundo elemento de la matriz.
+
+Por ejemplo,  ["hello", "Hello"] debería devolver verdadero porque todas las letras en la segunda cadena están presentes en la primera, ignorando mayúsculas y minúsculas.
+
+Los argumentos  ["hello", "hey"] deberían devolver falso porque la cadena "hello" no contiene "y".
+
+Por último, ["Alien", "line"], debería devolver true porque todas las letras en "line" están presentes en "Alien".
+
+El código con la solución se encuentra aquí:[Download]()
+
+### Chunky Monkey
+
+Escriba una función que divida una matriz (primer argumento) en grupos de la longitud del size(segundo argumento) y los devuelva como una matriz bidimensional.
+
+El código con la solución se encuentra aquí:[Download]()
+
