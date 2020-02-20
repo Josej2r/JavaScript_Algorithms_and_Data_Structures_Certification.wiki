@@ -36,7 +36,7 @@ Si el entero se representa con la letra n, un factoriales el producto de todos l
 
 Los factoriales a menudo se representa con la notación abreviada n!.
 
-Por ejemplo: 5!= 1*2*3*4*5 = 120.
+Por ejemplo: 5!= 1 * 2 * 3 * 4 * 5 = 120.
 
 Solo se proporcionarán a la función enteros mayores o iguales a cero.
 
