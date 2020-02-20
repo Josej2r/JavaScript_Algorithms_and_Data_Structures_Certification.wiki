@@ -52,7 +52,7 @@ El código con la solución se encuentra aquí:[Download]()
 
 ### Return Largest Numbers in Arrays
 
-Devuelve una matriz que consta del mayor número de cada sub-matriz proporcionada. Para simplificar, la matriz provista contendrá exactamente 4 sub-matrices.
+Devuelve una matriz que consta del número mayor de cada sub-matriz proporcionada. Para simplificar, la matriz provista contendrá exactamente 4 sub-matrices.
 
 Recuerde puede iterar a través de una matriz con un bucle for simple y acceder a cada miembro con la sintaxis de matriz arr[i].
 
