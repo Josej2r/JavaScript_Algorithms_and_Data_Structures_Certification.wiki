@@ -22,6 +22,7 @@ __Upcoming Lessons__
 * [Verify an Object's Constructor with instanceof](#verify_obj)
 * [Understand Own Properties](#Understand_prop)
 * [Use Prototype Properties to Reduce Duplicate Code](#prototype)
+* [Iterate Over All Properties](#Iterate_prop)
 
 <a name= "basic_JO"></a>
 ### Create a Basic JavaScript Object
@@ -274,3 +275,68 @@ El código con la solución se encuentra aquí:[Download](https://github.com/Jos
 
 <a name="prototype"></a>
 ### Use Prototype Properties to Reduce Duplicate Code
+
+Dado que ``numLegs`` probablemente tendrá el mismo valor para todas las instancias de Bird, esencialmente tiene una variable duplicada numLegs dentro de cada instancia de Bird.
+
+Esto puede no ser un problema cuando solo hay dos instancias, pero imagine si hay millones de instancias. Eso sería una grna cantidad de variables duplicadas.
+
+Una mejor manera es usar el ``prototype`` de Bird. Las propiedades en el ``prototype`` comparten entre TODAS las instancias de Bird. Aquí se explica cómo agregar ``numLegs`` al prototype de Bird:
+
+```
+Bird.prototype.numLegs = 2;
+```
+
+Ahora todas las instancias de Bird tienen la propiedad numLegs.
+
+```
+console.log(duck.numLegs);  // prints 2
+console.log(canary.numLegs);  // prints 2
+```
+
+Como todas las instancias tienen automáticamente las propiedades en el prototipo, piense en un prototi`p como una "receta" para crear objetos. Tenga en cuenta que el prototipo para duck y canary es parte del constructor Bird como ``Bird.prototype``. Casi todos los objetos en JavaScript tienen una propiedad ``prototype`` que es parte de la función constructora que la creó.
+
+Agregue una propiedad numLegs al prototype de Dog.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_OO_Programming/use-prototype-properties-to-reduce-duplicate-code.js)
+
+
+<a name="Iterate_prop"></a>
+### Iterate Over All Properties
+
+Ahora ha visto dos tipos de propiedades: ``own`` propiedades propias y las ``prototype``. Own se definen directamente en la instancia del objeto en sí. Y las propiedades de ``prototype`` se definen en el ``prototype``.
+
+```
+function Bird(name) {
+  this.name = name;  //own property
+}
+
+Bird.prototype.numLegs = 2; // prototype property
+
+let duck = new Bird("Donald");
+```
+
+Así es como se agregan las propiedades propias del duck a la matriz ownProps y las propiedades del prototype a la matriz prototypeProps.
+
+```
+let ownProps = [];
+let prototypeProps = [];
+
+for (let property in duck) {
+  if(duck.hasOwnProperty(property)) {
+    ownProps.push(property);
+  } else {
+    prototypeProps.push(property);
+  }
+}
+
+console.log(ownProps); // prints ["name"]
+console.log(prototypeProps); // prints ["numLegs"]
+```
+
+Agregue todas las propiedades propias de beagle a la matriz ownProps. Agregue todas las propiedades de prototype de Dog a la matriz prototypeProps.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_OO_Programming/iterate-over-all-properties.js)
+
+### Understand the Constructor Property
+
+
