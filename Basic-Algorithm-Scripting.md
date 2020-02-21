@@ -26,7 +26,7 @@ Es posible que deba convertir la cadena en una matriz antes de poder revertirla.
 
 Su resultado debe ser una cadena.
 
-El código con la solución se encuentra aquí:[Download]()
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_Algorithm_Scripting/reverse-a-string.js)
 
 ### Factorialize a Number
 
@@ -40,7 +40,7 @@ Por ejemplo: 5!= 1 * 2 * 3 * 4 * 5 = 120.
 
 Solo se proporcionarán a la función enteros mayores o iguales a cero.
 
-El código con la solución se encuentra aquí:[Download]()
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_Algorithm_Scripting/factorialize-a-number.js)
 
 ### Find the Longest Word in a String
 
@@ -48,7 +48,7 @@ Devuelve la longitud de la palabra más larga en la oración proporcionada.
 
 Su respuesta debe ser un número.
 
-El código con la solución se encuentra aquí:[Download]()
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_Algorithm_Scripting/find-the-longest-word-in-a-string.js)
 
 ### Return Largest Numbers in Arrays
 
@@ -56,7 +56,7 @@ Devuelve una matriz que consta del número mayor de cada sub-matriz proporcionad
 
 Recuerde puede iterar a través de una matriz con un bucle for simple y acceder a cada miembro con la sintaxis de matriz arr[i].
 
-El código con la solución se encuentra aquí:[Download]()
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_Algorithm_Scripting/return-largest-numbers-in-arrays.js)
 
 ### Confirm the Ending
 
