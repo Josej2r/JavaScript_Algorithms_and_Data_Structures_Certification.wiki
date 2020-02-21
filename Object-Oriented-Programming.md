@@ -21,6 +21,7 @@ __Upcoming Lessons__
 * [Extend Constructors to Receive Arguments](#ext_constrc)
 * [Verify an Object's Constructor with instanceof](#verify_obj)
 * [Understand Own Properties](#Understand_prop)
+* [Use Prototype Properties to Reduce Duplicate Code](#prototype)
 
 <a name= "basic_JO"></a>
 ### Create a Basic JavaScript Object
@@ -242,3 +243,34 @@ El código con la solución se encuentra aquí:[Download](https://github.com/Jos
 <a name="Understand_prop"></a>
 ### Understand Own Properties
 
+En el siguiente ejemplo, el constructor Bird define dos propiedades: name y numLegs:
+
+```
+function Bird(name) {
+  this.name  = name;
+  this.numLegs = 2;
+}
+
+let duck = new Bird("Donald");
+let canary = new Bird("Tweety");
+```
+``name`` y ``numLegs`` se denominan propiedades propias, porque se definen directamente en el objeto de instancia. Eso significa que duck y canary tienen cada uno su propia copia separada de estas propiedades. De hecho, cada instancia de Bird tendrá su propia copia de estas propiedades. El siguiente código agrega todas las propiedades propias de duck a la matiz ``ownProps``:
+
+```
+let ownProps = [];
+
+for (let property in duck) {
+  if(duck.hasOwnProperty(property)) {
+    ownProps.push(property);
+  }
+}
+
+console.log(ownProps); // prints [ "name", "numLegs" ]
+```
+
+Agregue las propiedades ``own`` de canary a la matriz ownProps.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_OO_Programming/understand-own-properties.js)
+
+<a name"prototype"></a>
+### Use Prototype Properties to Reduce Duplicate Code
