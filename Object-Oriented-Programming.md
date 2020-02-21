@@ -23,6 +23,11 @@ __Upcoming Lessons__
 * [Understand Own Properties](#Understand_prop)
 * [Use Prototype Properties to Reduce Duplicate Code](#prototype)
 * [Iterate Over All Properties](#Iterate_prop)
+* [Change the Prototype to a New Object](#change_protype)
+* [Remember to Set the Constructor Property when Changing the Prototype](#set_constructor)
+* [Understand Where an Object’s Prototype Comes From](#understand_where_OO)
+* [Understand the Prototype Chain](#chain_propty)
+* [Use Inheritance So You Don't Repeat Yourself](#Inherit)
 
 <a name= "basic_JO"></a>
 ### Create a Basic JavaScript Object
@@ -339,4 +344,156 @@ El código con la solución se encuentra aquí:[Download](https://github.com/Jos
 
 ### Understand the Constructor Property
 
+Hay una propiedad de ``constructor`` especial ubicada en las instancias del objeto duck y beagle que se crearon en los desafíos anteriores:
 
+```
+let duck = new Bird();
+let beagle = new Dog();
+
+console.log(duck.constructor === Bird);  //prints true
+console.log(beagle.constructor === Dog);  //prints true
+```
+
+Tenga en cuenta que la propiedad ``constructor`` es una referencia a la función del constructor que creó la instancia. La ventaja de la propiedad del ``constructor`` es que es posible verificar esta propiedad para averiguar qué tipo de objeto es. Aquí hay un ejemplo de cómo se podría usar esto:
+
+```
+function joinBirdFraternity(candidate) {
+  if (candidate.constructor === Bird) {
+    return true;
+  } else {
+    return false;
+  }
+}
+```
+Nota: dado que la propiedad del constructor se puede sobrescribir (que se cubrirá en los próximos desafíos), generalmente es mejor usar el método de ``instanceof`` para verificar el tipo de un objeto.
+
+Escriba una función joinDogFratenity que tome un parámetro candidate y , utilizando la propiedad del constructor, devuelva true si el candidate es un Dog, de lo contrario devuelva falso.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_OO_Programming/understand-the-constructor-property.js) 
+
+<a name="change_protype"></a>
+### Change the Prototype to a New Object 
+
+Hasta ahora, ha estado agregando propiedades al prototype individualmente:
+
+```
+Bird.prototype.numLegs = 2;
+```
+
+Esto se vuelve tedioso después de más de unas pocas propiedades.
+
+```
+Bird.prototype.eat = function() {
+  console.log("nom nom nom");
+}
+
+Bird.prototype.describe = function() {
+  console.log("My name is " + this.name);
+}
+```
+
+Una forma más eficiente es establecer el ``prototype`` en un nuevo objeto que ya contenga las propiedades. De esta manera, las propiedades se agregan todas a la vez:
+
+```
+Bird.prototype = {
+  numLegs: 2, 
+  eat: function() {
+    console.log("nom nom nom");
+  },
+  describe: function() {
+    console.log("My name is " + this.name);
+  }
+};
+```
+
+Agregue la propiedad numLegs y los métodos eat() y describe() al prototype de Dog configurando el prototype a un nuevo objeto.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_OO_Programming/change-the-prototype-to-a-new-object.js)
+
+<a name="set_constructor"></a>
+### Remember to Set the Constructor Property when Changing the Prototype
+
+Hay un efecto secundario crucial de configurar manualmente el prototype a un nuevo objeto.¡Borra la propiedad de constructor!. Esta propiedad se puede usar para verificar qué función constructora creó la instancia, pero dado que la propiedad se ha sobrescrito, ahora da resultados falsos:
+
+```
+duck.constructor === Bird; // false -- Oops
+duck.constructor === Object; // true, all objects inherit from Object.prototype
+duck instanceof Bird; // true, still works
+```
+Para solucionar esto, siempre que un prototype se configura manualmente en un nuevo objeto, recuerde definir la propiedad del ``constructor``:
+
+```
+Bird.prototype = {
+  constructor: Bird, // define the constructor property
+  numLegs: 2,
+  eat: function() {
+    console.log("nom nom nom");
+  },
+  describe: function() {
+    console.log("My name is " + this.name); 
+  }
+};
+```
+Defina la propiedad del constructor prototype en Dog.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_OO_Programming/remember-to-set-the-constructor-property-when-changing-the-prototype.js)
+
+
+<a name="understand_where_OO"></a>
+### Understand Where an Object’s Prototype Comes From
+
+Al igual que las personas heredan genes de sus padres, un objeto hereda su prototype directamente de la función constructora que lo creó. Por ejemplo, aquí el constructor Bird crea el objeto duck:
+
+```
+function Bird(name) {
+  this.name = name;
+}
+
+let duck = new Bird("Donald");
+```
+``duck`` hereda su prototype de la función Bird. Puede mostrar esta relación con el método ``isPrototypeOf``:
+
+```
+Bird.prototype.isPrototypeOf(duck);
+// returns true
+
+``
+Use ``isPrototypeOf`` para verificar el prototipo de beagle.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_OO_Programming/understand-where-an-objects-prototype-comes-from.js)
+
+<a name="chain_propty"></a>
+### Understand the Prototype Chain
+
+Todos los objetos en JavaScript ( con algunas excepciones) tienen un ``prototype``. Además, el prototipo de un objeto en sí es un objeto.
+
+```
+function Bird(name) {
+  this.name = name;
+}
+
+typeof Bird.prototype; // => object
+```
+
+Debido a que un prototype  es un objeto, ¡ un prototype  puede tener su propio prototype !. En este caso, el prototype de Bird.prototype  es Object.prototype:
+
+```
+Object.prototype.isPrototypeOf(Bird.prototype);
+// returns true
+```
+
+¿Cómo es esto útil? Puede recordar el método ``hasOwnProperty`` de un desafío anterior:
+
+```
+let duck = new Bird("Donald");
+duck.hasOwnProperty("name"); // => truev
+``
+
+El método ``hasOwnProperty`` se define en Object.prototype, al que se puede acceder mediante Bird.prototype, al que luego se puede acceder por duck. Este es un ejemplo del prototype  chain. En esta prototype chain, Bird es el supertype para duck, mientras que el duck es el subtype. Object es un supertype para Bird y duck. Object es un supertype para todos los objetos en JavaScript. Por lo tanto, cualquier objeto puede usar el método ``hasOwnProperty``.
+
+Modifique el código para mostrar la chain prototype correcta.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_OO_Programming/understand-the-prototype-chain.js)
+
+<a name="Inherit"></a>
+### Use Inheritance So You Don't Repeat Yourself
