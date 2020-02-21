@@ -16,6 +16,11 @@ __Upcoming Lessons__
 * [Use Dot Notation to Access the Properties of an Object](#dotNotation)
 * [Create a Method on an Object](#CreateMethod)
 * [Make Code More Reusable with the this Keyword](#keyword_this)
+* [Define a Constructor Function](#Constr_funct)
+* [Use a Constructor to Create Objects](#const_obj)
+* [Extend Constructors to Receive Arguments](#ext_constrc)
+* [Verify an Object's Constructor with instanceof](#verify_obj)
+* [Understand Own Properties](#Understand_prop)
 
 <a name= "basic_JO"></a>
 ### Create a Basic JavaScript Object
@@ -83,4 +88,157 @@ El código con la solución se encuentra aquí:[Download](https://github.com/Jos
 
 <a name="keyword_this"></a>
 ### Make Code More Reusable with the this Keyword
+
+El último desafío introdujo un método para el objeto duck. Usó la notación de punto duck.name para acceder al valor de la propiedad name dentro de la declaración de devolución:
+
+
+``sayName: function() {return "The name of this duck is " + duck.name + ".";}``
+
+Si bien esta es una forma válida acceder a la propiedad del objeto, aquí hay una trampa. Si el nombre de la variable cambia, cualquier código que haga referencia al nombre original también debería actualizarse. En una definición breve de objeto, no es un problema, pero si un objeto tiene muchas referencias a sus propiedades, hay una mayor posibilidad de error.
+
+Una forma de evitar estos problemas es con la palabra clave ``this``:
+
+```
+let duck = {
+  name: "Aflac",
+  numLegs: 2,
+  sayName: function() {return "The name of this duck is " + this.name + ".";}
+};
+```
+
+``this`` es un tema profundo, y el ejemplo anterior es solo una forma de usarlo. En el contexto actual, esto se refiere al objeto con el que está asociado el método: duck. Si el bnombre del objeto se cambia a  ``mallard``, no es necesario encontrar todas las referencias a duck en el código. Hace que el código sea reutilizable y más fácil de leer.
+
+Modifique el método dog.sayLegs para eliminar cualquier referencia a dog. Use el ejemplo de duck como guía.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_OO_Programming/make-code-more-reusable-with-the-this-keyword.js)
+
+<a name"Constr_funct"></a>
+### Define a Constructor Function
+
+Los constructores son funciones que crean nuevos objetos. Definen propiedades y comportamientos que pertenecerán al nuevo objeto. Piense en ellos como una plantilla para la creación de nuevos objetos.
+
+Aquí hay un ejemplo de constructor:
+
+```
+function Bird() {
+  this.name = "Albert";
+  this.color = "blue";
+  this.numLegs = 2;
+}
+```
+
+Este constructor define un objeto ``Bird`` con propiedades ``name``, ``color`` y ``numLegs`` establecidos en Albert, blue y 2 respectivamente. Los constructores siguen algunas convenciones:
+
+* Los constructores se definen con un nombre en __mayúsculas__ para distinguirlos de otras funciones que no son constructores.
+
+* Los constructores usan la palabra ``this`` para establecer las propiedades del objeto que crearán. Dentro del constructor, esto se refiere al nuevo objeto que creará.
+
+* Los constructores definen propiedades y comportamiento en lugar de devolver un valor como podrían hacerlo otras funciones.
+
+Cree un constructor, Dog con propiedades de name, color y numLegs que se configuran en una cadena, una cadena y número, respectivamente.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_OO_Programming/define-a-constructor-function.js)
+
+<a name="const_obj"></a>
+### Use a Constructor to Create Objects
+
+
+Aquí está el constructor Bird del desafío anterior:
+
+```
+function Bird() {
+  this.name = "Albert";
+  this.color  = "blue";
+  this.numLegs = 2;
+  // "this" inside the constructor always refers to the object being created
+}
+
+let blueBird = new Bird();
+
+```
+
+Observe que el operador ``new`` se usa al llamar a un constructor. Esto le dice a JavaScript que cree una nueva instancia de ``Bird`` llamada ``blueBird``. Sin el operador ``new``, ``this`` dentro del constructor no apuntaría al objeto recién creado, dando resultados inesperados. Ahora ``blueBird`` tiene todas las propiedades definidas dentro del constructor ``Bird``:
+
+```
+blueBird.name; // => Albert
+blueBird.color; // => blue
+blueBird.numLegs; // => 2
+```
+Al igual que cualquier otro objeto, se puede acceder y modificar sus propiedades:
+
+```
+blueBird.name = 'Elvira';
+blueBird.name; // => Elvira
+```
+
+Use el constructor ``Dog`` de la última lección para crear una nueva instacia de Dog, asignándola a una variable hound.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_OO_Programming/use-a-constructor-to-create-objects.js)
+
+<a name="ext_constrc"></a>
+### Extend Constructors to Receive Arguments
+
+Los constructores  de Bird y Dog del último desafío funcionan bien. Sin embargo, tenga en cuenta que todos los Birds creados con el constructor Bird se denominan automáticamente Albert, son de color azuñ y tienen dos patas. ¿Qué pasa si quieres pájaros con diferentes valores de nombres y colores? Es posible cambiar las propiedades de cada ave manualmente, pero eso sería mucho trabajo:
+
+```
+let swan = new Bird();
+swan.name = "Carlos";
+swan.color = "white";
+```
+
+Suponga que esta escribiendo un programa para realizar un seguimiento de cientos o incluso miles de aves diferentes en un aviario. Se necesitaría muchos tiempo para crear todas las aves, luego cambiar las propiedades a diferentes valores cada una. Para crear más fácilmente objetos Bird, puede diseñar su constructor Bird para aceptar parámetros:
+
+```
+function Bird(name, color) {
+  this.name = name;
+  this.color = color;
+  this.numLegs = 2;
+}
+```
+Luego, pase los valores como argumentos para definir cada ave única en el constructor: `` let cardinal = new Bird("Bruce", "red");`` . Esto proporciona una nueva instancia de Bird con propiedades de name y color establecidas en Bruce y red respectivamente. La propiedad numLegs todavía está establecida en 2. El cardinal tiene estas propiedades.
+
+```
+cardinal.name // => Bruce
+cardinal.color // => red
+cardinal.numLegs // => 2
+```
+El constructor es más flexible. Ahora es posible definir las propiedades para cada Bird en el momento de su creación, que es una forma en que los constructores de JavaScript son tan útiles. Agrupan objetos en función de características y comportamientos compartidos y definen un plan que automatiza su creación.
+
+Crea otro constructor de Dog. Esta vez, configúrelo para tomar el name y el color de los parámetros, y tenga la propiedad numLegs fijada en 4. Luego, cree un nuevo perro guardado como terrier. Pásalo dos cadenas argumentos para las propiedades de name y color.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_OO_Programming/extend-constructors-to-receive-arguments.js)
+
+<a name="verify_obj"></a>
+### Verify an Object's Constructor with instanceof
+
+Cada vez que una función constructora crea un nuevo objeto, se dice que ese objeto es una  instancia de su constructor. JavaScript proporciona una forma conveniente de verificar esto con el operador ``instanceof `` ``instanceof `` le permite comprobar un objeto con un constructor, devolviendo verdadero o falso en función de si ese objeto fue creado o no con el constructor. Aquí hay un ejemplo:
+
+```
+let Bird = function(name, color) {
+  this.name = name;
+  this.color = color;
+  this.numLegs = 2;
+}
+
+let crow = new Bird("Alexis", "black");
+
+crow instanceof Bird; // => true
+```
+Si se crea un objeto sin usar un constructor, ``instanceof `` verificará que no sea una instancia de ese constructor:
+
+```
+let canary = {
+  name: "Mildred",
+  color: "Yellow",
+  numLegs: 2
+};
+
+canary instanceof Bird; // => false
+```
+Cree una nueva instancia del constructor House, llamándolo myHouse y pasando varios dormitorios. Luego use ``instanceof `` para verificar que es una instancia de House.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_OO_Programming/verify-an-objects-constructor-with-instanceof.js)
+
+<a name="Understand_prop"></a>
+### Understand Own Properties
 
