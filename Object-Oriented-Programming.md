@@ -272,5 +272,5 @@ Agregue las propiedades ``own`` de canary a la matriz ownProps.
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_OO_Programming/understand-own-properties.js)
 
-<a name"prototype"></a>
+<a name="prototype"></a>
 ### Use Prototype Properties to Reduce Duplicate Code
