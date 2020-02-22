@@ -28,6 +28,13 @@ __Upcoming Lessons__
 * [Understand Where an Object’s Prototype Comes From](#understand_where_OO)
 * [Understand the Prototype Chain](#chain_propty)
 * [Use Inheritance So You Don't Repeat Yourself](#Inherit)
+* [Inherit Behaviors from a Supertype](#Inherit_sptype)
+* [Set the Child's Prototype to an Instance of the Parent](#set_child)
+* [Reset an Inherited Constructor Property](#reset_inherited)
+* [Add Methods After Inheritance](#method_inhe)
+* [Override Inherited Methods](#override_inherit)
+* [Use a Mixin to Add Common Behavior Between Unrelated Objects](#mixin)
+* [Use Closure to Protect Properties Within an Object from Being Modified Externally](#closure)
 
 <a name= "basic_JO"></a>
 ### Create a Basic JavaScript Object
@@ -497,3 +504,287 @@ El código con la solución se encuentra aquí:[Download](https://github.com/Jos
 
 <a name="Inherit"></a>
 ### Use Inheritance So You Don't Repeat Yourself
+
+Hay un principio en la programación llamado Don't Repeat Yourself (DRY). La razón por la que el código repetido es un problema es porque cualquier cambio requiere corregir el código en varios lugares. Esto generalmente significa más trabajo para los programadores y más espacio para errores.
+
+Observe en el siguiente ejemplo que Bird y Dog comparten el método de descripción:
+
+```
+Bird.prototype = {
+  constructor: Bird,
+  describe: function() {
+    console.log("My name is " + this.name);
+  }
+};
+
+Dog.prototype = {
+  constructor: Dog,
+  describe: function() {
+    console.log("My name is " + this.name);
+  }
+};
+```
+El método describe se repite en dos lugares. El código se puede editar para seguir el principio DRY creando un ``supertype`` (o padre) llamado Animal:
+
+```
+function Animal() { };
+
+Animal.prototype = {
+  constructor: Animal, 
+  describe: function() {
+    console.log("My name is " + this.name);
+  }
+};
+```
+Como Animal incluye el método de description, puedes eliminarlo de Bird y Dog:
+
+```
+Bird.prototype = {
+  constructor: Bird
+};
+
+Dog.prototype = {
+  constructor: Dog
+};
+```
+
+El método eat se repite tanto en Cat como en Bear. Edite el código siguiendo el principio de DRY moviendo el método eat al supertipo Animal.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_OO_Programming/use-inheritance-so-you-dont-repeat-yourself.js)
+
+<a name="Inherit_sptype"></a>
+### Inherit Behaviors from a Supertype
+
+En el desafío anterior, creó un supertipo llamado Animal que definía comportamientos compartidos por todos los animales:
+
+```
+function Animal() { }
+Animal.prototype.eat = function() {
+  console.log("nom nom nom");
+};
+```
+Este y el próximo desafío cubrirán cómo reutilizar los métodos de Animal dentro de Bird y Dog sin definirlos nuevamente. Utiliza una técnica llamada herencia. Este desafío cubre el primer paso: crear una instancia del supertitpo (o padre). Ya conoce una forma de crear una instancia de Animal utilizando el nuevo operador:
+
+```
+let animal = new Animal();
+```
+Existen algunas desventajas al usar esta sintaxis para la herencia, que son demasiado complejas para el alcance de este desafío. En cambio, aquí hay un enfoque alternativo sin esas desventajas:
+
+```
+let animal = Object.create(Animal.prototype);
+```
+
+Object.create(obj) crear un nuevo objeto y establece obj como el prototipo del nuevo objeto. Recuerde que el prototipo es como la "receta" para crear un objeto. Al configurar el prototype de Animal, efectivamente le está dando la instancia del animal la misma receta que cualquier otra instancia de Animal.
+
+```
+animal.eat(); // prints "nom nom nom"
+animal instanceof Animal; // => true
+```
+
+Use Object.create para hacer dos instancias de Animal llamado duck y beagle.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_OO_Programming/inherit-behaviors-from-a-supertype.js)
+
+<a name="set_child"></a>
+### Set the Child's Prototype to an Instance of the Parent
+
+En el desafío anterior viste el primer paso para heredar el comportamiento del supertipo (o padre) Animal: crear una nueva instancia de Animal-
+
+Este desafío cubre el siguiente paso: configurar el ``prototype`` del subtipo ( o niño) en este caso, Bird, para que sea una instancia de Animal.
+
+```
+Bird.prototype = Object.create(Animal.prototype);
+```
+
+Recuerde que el prototype es como la receta para crear un objeto. En cierto modo, la recete de Bird ahora incluye  todos los "ingredientes" clave de Animal.
+
+```
+let duck = new Bird("Donald");
+duck.eat(); // prints "nom nom nom"
+```
+
+duck hereda todas las propiedades de los Animales, incluido el método de aeat.
+
+Modifique el código para que las instancias de Dog hereden de Animal.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_OO_Programming/set-the-childs-prototype-to-an-instance-of-the-parent.js)
+
+<a name="reset_inherited"></a>
+### Reset an Inherited Constructor Property
+
+Cuando un objeto hereda su prototype de otro objeto, también hereda la propiedad constructora del supertipo.
+
+Aquí hay un ejemplo:
+
+```
+function Bird() { }
+Bird.prototype = Object.create(Animal.prototype);
+let duck = new Bird();
+duck.constructor // function Animal(){...}
+```
+
+Pero duck y todas las instancias de Bird deberían mostrar que fueron construidas por Bird y no por Animal. Para hacerlo, puede establecer manualmente la propiedad del constructor de Bird en el objeto Bird:
+
+```
+Bird.prototype.constructor = Bird;
+duck.constructor // function Bird(){...}
+```
+Arregle el código para duck.constructor y beagle.constructor devuelvan sus respectivos constructores.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_OO_Programming/reset-an-inherited-constructor-property.js)
+
+<a name="method_inhe"></a>
+### Add Methods After Inheritance
+
+Una función constructora que hereda su objeto prototype de una función constructora de supertipo puede tener sus propios métodos además de los métodos heredados.
+
+Por ejemplo, Bird es un constructor que hereda su prototipo de Animal:
+
+```
+function Animal() { }
+Animal.prototype.eat = function() {
+  console.log("nom nom nom");
+};
+function Bird() { }
+Bird.prototype = Object.create(Animal.prototype);
+Bird.prototype.constructor = Bird;
+````
+Además de lo que se hereda de Animal, desea agregar un comportamiento que sea exclusivo de los objetos Bird. Aquí, Bird obtendrá una función fly(). Las funciones se agregan al prototipo de Bird de la misma manera que cualquier función de constructor:
+
+```
+Bird.prototype.fly = function() {
+  console.log("I'm flying!");
+};
+```
+
+Ahora las instancias de Bird tendrán los métodos eat() y fly():
+
+```
+let duck = new Bird();
+duck.eat(); // prints "nom nom nom"
+duck.fly(); // prints "I'm flying!"
+```
+
+Agregue todo el código necesario para que el objeto Dog herede de Animal y el prototipo de constructor Dog esté configurado en Dog. Luego agregue un método bark() al objeto Dog para que el beagle pueda eat() y bark(). El método bark() debería imprimir "Woof" en la consola.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_OO_Programming/add-methods-after-inheritance.js)
+
+<a name="override_inherit"></a>
+### Override Inherited Methods
+
+En lecciones anteriores, aprendió que un objeto puede heredar su comportamiento (métodos) de otro objeto haciendo referencia a su objeto prototype:
+
+```
+ChildObject.prototype = Object.create(ParentObject.prototype);
+```
+
+Luego, ChildObject recibió sus propios métodos al encadenarlos en su prototipo:
+
+```
+ChildObject.prototype.methodName = function() {...};
+```
+
+Es posible anular un método heredado. Se hace de la misma manera: agregando un método a ChildObject.prototype usando el mismo nombre de método que el que se anula. Aquí hay un ejemplo de Bird que anula el método eat() heredado de Animal:
+
+```
+function Animal() { }
+Animal.prototype.eat = function() {
+  return "nom nom nom";
+};
+function Bird() { }
+
+// Inherit all methods from Animal
+Bird.prototype = Object.create(Animal.prototype);
+
+// Bird.eat() overrides Animal.eat()
+Bird.prototype.eat = function() {
+  return "peck peck peck";
+};
+```
+Si tiene una instancia `` let duck = new Bird();`` y llamas a ``duck.eat()`` , así es como JavaScript busca el método en la cadena de prototipos de duck:
+
+1. duck => Is eat() defined here? No.
+
+2. Bird => Is eat() defined here? => Yes. Execute it and stop searching.
+
+3. Animal => eat() is also defined, but JavaScript stopped searching before reaching this level.
+
+4 . Object => JavaScript stopped searching before reaching this level.
+
+Anule el método fñy() para Penguin para que devuelva "Alas, this is a flightless bird."
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_OO_Programming/override-inherited-methods.js)
+
+
+<a name="mixin"></a>
+### Use a Mixin to Add Common Behavior Between Unrelated Objects
+
+Como has visto el comportamiento se comparte a través de la herencia. Sin embargo, hay casos en que la herencia no es la mejor solución. La herencia no funciona bien para objetos no relacionados como Bird y Airplane. Ambos pueden fly, pero un pájaro no es un tipo de avión y viceversa.
+
+Para objetos no relacionados, es mejor usar mixins. Un mixin permite que otros objetos usen una colección de funciones.
+
+```
+let flyMixin = function(obj) {
+  obj.fly = function() {
+    console.log("Flying, wooosh!");
+  }
+};
+```
+
+``flyMixin`` toma cualquier objeto y le da el método ``fly``.
+
+```
+let bird = {
+  name: "Donald",
+  numLegs: 2
+};
+
+let plane = {
+  model: "777",
+  numPassengers: 524
+};
+
+flyMixin(bird);
+flyMixin(plane);
+```
+
+Aquí el bird y plane pasan a ``flyMixin``, que luego asigna la función de vuelo a cada objeto. Ahora el ``bird`` y ``plane`` pueden volar:
+
+```
+bird.fly(); // prints "Flying, wooosh!"
+plane.fly(); // prints "Flying, wooosh!"
+```
+
+Observe cómo el mixin permite que el mismo método de fly sea reutilizado por los objetos no relacionados, bird y plane.
+
+Cree un mixin llamado glideMixin que defina un método llamado glide. Luego use el glideMixin para dar a bird y boat la capacidad de deslizarse.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_OO_Programming/use-a-mixin-to-add-common-behavior-between-unrelated-objects.js)
+
+
+<a name="closure"></a>
+### Use Closure to Protect Properties Within an Object from Being Modified Externally
+
+En el desafío anterior, el bird tenía un name. Se considera público porque se puede acceder y cambiar fuera de la definición de bird.
+
+```
+bird.name = "Duffy";
+```
+
+Por lo tanto, cualquier parte de su código puede cambiar fácilmente el nombre de bird a cualquier valor. Piense en cosas como las contraseñas y las cuentas bancarias que se pueden cambiar fácilmente por cualquier parte de su base de código. Eso podría causar muchos problemas.
+
+La forma más sencilla de hacer que esta propiedad pública sea privada es creando una variable dentro de la función constructora. Esto cambia el alcance de esa variable para que esté dentro de la función de constructor versus disponible globalmente. De esta manera, solo se puede acceder a la variable y cambiarla por métodos también dentro de la función constructora.
+
+```
+function Bird() {
+  let hatchedEgg = 10; // private variable
+
+  /* publicly available method that a bird object can use */
+  this.getHatchedEggCount = function() { 
+    return hatchedEgg;
+  };
+}
+let ducky = new Bird();
+ducky.getHatchedEggCount(); // returns 10
+
+```
