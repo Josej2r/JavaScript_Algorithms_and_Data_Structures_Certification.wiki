@@ -22,6 +22,19 @@ __Upcoming Lessons__
 * [Pig Latin](#pig)
 * [Search and Replace](#search_replace)
 * [DNA Pairing](#DNA)
+* [Missing letters](#miss_letter)
+* [Sorted Union](#sorted)
+* [Convert HTML Entities](#conver_HTML)
+* [Sum All Odd Fibonacci Numbers](#sum_fibo)
+* [Sum All Primes](#sum_primes)
+* [Smallest Common Multiple](#small_CM)
+* [Drop it](#drop)
+* [Steamroller](#Steamroller)
+* [Binary Agents](#b_agent)
+* [Everything Be True](#every_true)
+* [Arguments Optional](#arg_opt)
+* [Make a Person](#make_person)
+* [Map the Debris](#map_debris)
 
 <a name="sum_range"></a>
 ### Sum All Numbers in a Range
@@ -111,7 +124,151 @@ El personaje y su par se emparejan en una matriz, y todas las matrices se agrupa
 
 El código con la solución se encuentra aquí:[Download]()
 
+<a name="miss_letter"></a>
+### Missing letters
 
-### 
+Encuentra la letra que falta en el rango de letras pasado y devuélvela.
+
+Si todas las letras están presentes en el rango, regrese undefined.
+
+El código con la solución se encuentra aquí:[Download]().
+
+<a name="sorted"></a>
+### Sorted Union
+
+Escriba una función que tome dos o más matrices y devuelva una matriz de valores únicos en el orden de las matrices proporcionadas originales.
+
+En otras palabras, todos los valores presentes de todas las matrices deben incluirse en su orden original, pero sin duplicados en la matriz final.
+
+Los números únicos deben clasificarse por su orden original, pero la matriz final no debe clasificarse en orden numérico.
+
+Verifique las pruebas de afirmación para ver ejemplos.
+
+El código con la solución se encuentra aquí:[Download]()
+
+<a name="conver_HTML"></a>
+### Convert HTML Entities
+
+Convierta los caracteres ``&``, ``<``, ``>``,``"`` y ``'``, en una cadena a sus correspondientes entidades HTML.
+
+El código con la solución se encuentra aquí:[Download]()
+
+<a name="sum_fibo"></a>
+### Sum All Odd Fibonacci Numbers
+
+Dado un número entero positivo, num, devuelve la suma de todos los número impares de Fibonacci que son menores o iguales que num.
+
+Los primeros dos números en la secuencia de Fibonacci son 1 y 1. Cada número adicional en la secuencia es la suma de los dos números anteriores. Los primeros seis números de la secuencia de Fibonacci son 1, 1, 2, 3, 5 y 8.
+
+Por ejemplo, ``sumFibs(10) debería devolver 10 porque todos los números impares de Fibonacci menos o iguales a 10 son 1, 1, 3 y 5.
+
+El código con la solución se encuentra aquí:[Download]()
+
+<a name="sum_primes"></a>
+### Sum All Primes
+
+Un número primo es un número entero mayor que 1 con exactamente dos divisores: 1 y él mismo. Por ejemplo, 2 es primo porque solo es divisible por 1 y 2. En contraste el 4 no es primo ya que es divisible por 1,2 y 4.
+
+Reescribe sumPrimes para que devuelva la suma de todos los números primos que sean menores o iguales que num.
+
+El código con la solución se encuentra aquí:[Download]()
+
+<a name="small_CM"></a>
+### Smallest Common Multiple
+
+Encuentre el múltiplo común más pequeño de los parámetros proporcionados que se pueden dividir equitativamente por ambos, así como por todos los números secuenciales en el rango entre estos parámetros.
+
+El rango será una matriz de dos números que no necesariamente estarán en orden numérico.
+
+Por ejemplo, si se le da 1 y 3, encuentre el mínimo común múltiplo de 1 y 3 que también sea divisible por todos los números entre 1 y 3. La respuesta aquí sería 6.
+
+El código con la solución se encuentra aquí:[Download]()
+
+<a name="drop"></a>
+### Drop it
+
+Dado el array ``arr``, repita y elimine cada elemento comenzando desde el primer elemento (el índice 0) hasta que la función ``func`` regrese true cuando el elemento iterado se pasa a través de  él.
+
+Luego, devuelva el resto de la matriz una vez que se cumpla la condición; de lo contrario, ``arr`` debería devolverse como una matriz vacía.
+
+El código con la solución se encuentra aquí:[Download]()
+
+<a name="Steamroller"></a>
+### Steamroller
+
+Acoplar una matriz anidad. Debe tener en cuenta los distintos niveles de anidamiento.
+
+El código con la solución se encuentra aquí:[Download]()
+
+<a name="b_agent"></a>
+### Binary Agents
+
+Devuelve una oración traducida al inglés de la cadena binaria aprobada. 
+
+La cadena binaria estará separada por espacios.
+
+El código con la solución se encuentra aquí:[Download]()
+
+<a name="every_true></a>
+### Everything Be True
+
+Compruebe si el predicado (segundo argumento) es verdadero en todos los elementos de una colección (primer argumento).
+
+En otras palabras, se le da una colección de objetos. El predicado ``pre`` sera una propiedad de objeto y deberá devolver true si su valor es true. De lo contrario, devuelve false.
+
+En JavaScript, los valores de ``truthy `` son valores que se traducen en true cuando se evalúan en un contexto booleano.
+
+Recuerde, puede acceder a las propiedades del objeto mediante notación de puntos o notación de [].
+
+El código con la solución se encuentra aquí:[Download]()
+
+<a name="arg_opt"></a>
+### Arguments Optional
+
+Cree una función que sume dos argumentos juntos. Si solo se proporciona un argumento, devuelve una función que espera un argumento y devuelve la suma.
+
+Por ejemplo, ``addTogether(2, 3)`` debería devolver 5 , y ``addTogether(2)`` debería devolver una función.
+
+Llamar a esta función devuelta son un solo argumento devolverá la suma:
+
+``var sumTwoAnd = addTogether(2);``
+``sumTwoAnd(3)`` y devuelva 5.
+
+Si alguno de los argumentos no es necesario válido, devuelve undefined.
+
+El código con la solución se encuentra aquí:[Download]()
+
+<a name="make_person"></a>
+### Make a Person
+
+Complete el constructor de objetos con los siguientes métodos a continuación:
+
+```
+getFirstName()
+getLastName()
+getFullName()
+setFirstName(first)
+setLastName(last)
+setFullName(firstAndLast)
+```
+Ejecute las pruebas para ver el resultado esperado para cada método. Los métodos que toman un argumento deben aceptar solo un argumento y tiene que ser una cadena. Estos métodos deben ser el único medio disponible para interactuar con el objeto.
+
+El código con la solución se encuentra aquí:[Download]()
+
+<a name="map_debris"></a>
+### Map the Debris
+
+Devuelve una matriz que transforma la altitud media de los elementos en sus períodos orbitales (en segundos).
+
+La matriz contendrá objetos en el formato ``{name: 'name', avgAlt: avgAlt}``.
+
+Puedes leer sobre los períodos orbitales en [Wikipedia](http://en.wikipedia.org/wiki/Orbital_period)
+
+Los valores deben redondearse al número entero más cercano. El cuerpo en órbita es la Earth.
+
+El radio de la Tierra es 6367.4447  km, y el valor de GM de la Tierra es 398600.4418 km3s-2.
+
+El código con la solución se encuentra aquí:[Download]()
+
 
 
