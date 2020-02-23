@@ -15,3 +15,5 @@ En esta Wiki a forma de apuntes personales para el estudio, se van a ir traducie
 * [Basic Algorithm Scripting](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/wiki/Basic-Algorithm-Scripting)
 
 * [Object Oriented Programming](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/wiki/Object-Oriented-Programming)
+
+* [Functional Programming](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/wiki/Functional-Programming)
