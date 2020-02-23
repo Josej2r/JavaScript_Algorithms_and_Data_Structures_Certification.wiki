@@ -209,7 +209,7 @@ La cadena binaria estará separada por espacios.
 
 El código con la solución se encuentra aquí:[Download]()
 
-<a name="every_true></a>
+<a name="every_true"></a>
 ### Everything Be True
 
 Compruebe si el predicado (segundo argumento) es verdadero en todos los elementos de una colección (primer argumento).
