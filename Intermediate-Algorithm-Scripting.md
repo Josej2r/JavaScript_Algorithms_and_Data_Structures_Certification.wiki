@@ -105,7 +105,7 @@ Los pares de bases son un par de AT y CG. Haga coincidir el elemento que falta c
 
 Devuelve el carácter proporcionado como primer elemento en cada matriz.
 
-Por ejemplo, para la entra de GCG, devuelva [["G", "C"], ["C", "G"], ["G", "C"]] .
+Por ejemplo, para la entra de GCG, devuelva ``[["G", "C"], ["C", "G"], ["G", "C"]]`` .
 
 El personaje y su par se emparejan en una matriz, y todas las matrices se agrupan en una matriz encapsuladora.
 
