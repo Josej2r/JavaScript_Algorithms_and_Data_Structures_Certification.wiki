@@ -20,3 +20,23 @@ __Upcoming Lessons__
 
 <a name="learn_FP"></a>
 ### Learn About Functional Programming
+
+La programación funcional es un estilo de programación donde las soluciones son funciones simples y aisladas, sin efectos secundarios fuera del alcance de la función.
+
+`` INPUT -> PROCESS -> OUTPUT``
+
+La programación funcional:
+
+1) Funciones aisladas: no hay dependencia del estado del programa, que incluye variables globales que están sujetas a cambios.
+
+2) Funciones Puras: la misa entrada siempre da la misma salida.
+
+3) Funciones con efectos secundarios limitados: cualquier cambio o mutación en el estado del programa fuera de la función se controla cuidadosamente.
+
+A los miembros de freeCodeCamp les encante el té.
+
+En el editor de código, las funciones prepareTea y getTea ya están definidas para usted. Llama a la función getTea para obtener 40 tazas de té para el equipo y almacénalas en la variable tea4TeamFCC.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Functional_Programming/learn-about-functional-programming.js)
+
+
