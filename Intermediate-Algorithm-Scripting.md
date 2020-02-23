@@ -81,7 +81,7 @@ Se garantiza que las cadenas de entrada serán palabras en inglés en minúscula
 
 El código con la solución se encuentra aquí:[Download]()
 
-<a name"search_replace"></a>
+<a name="search_replace"></a>
 ### Search and Replace
 
 Realice una búsqueda y reemplace en la oración usando los argumentos proporcionados y devuelva la  nueva oración. 
