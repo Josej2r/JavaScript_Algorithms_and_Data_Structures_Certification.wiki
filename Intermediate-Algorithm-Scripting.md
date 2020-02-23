@@ -66,7 +66,7 @@ Convierta una cadena a columna vertebral. El caso de la columna vertebral es tod
 
 El código con la solución se encuentra aquí:[Download]()
 
-<a name="pig></a>
+<a name="pig"></a>
 ### Pig Latin
 
 Traduzca la cadena proporcionada al latín. 
