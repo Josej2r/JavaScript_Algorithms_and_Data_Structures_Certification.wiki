@@ -35,6 +35,8 @@ __Upcoming Lessons__
 * [Override Inherited Methods](#override_inherit)
 * [Use a Mixin to Add Common Behavior Between Unrelated Objects](#mixin)
 * [Use Closure to Protect Properties Within an Object from Being Modified Externally](#closure)
+* [Understand the Immediately Invoked Function Expression (IIFE)](#IIFE)
+* [Use an IIFE to Create a Module](#use_IIFE)
 
 <a name= "basic_JO"></a>
 ### Create a Basic JavaScript Object
@@ -788,3 +790,72 @@ let ducky = new Bird();
 ducky.getHatchedEggCount(); // returns 10
 
 ```
+Aquí ``getHatchedEggCount `` es un método privilegiado, porque tiene acceso a la variable privada ``hatchedEgg``. Esto es posible porque ``hatchedEgg`` se declara en el mismo contexto que ``getHatchedEggCount ``. En JavaScript, una función siempre tiene acceso al contexto en el que se creó. Esto se llama ``closure``.
+
+Cambie como se declara weight  en la función Bird para que sea una variable privada. Luego, cree un método getWeight que devuelva el valor de weight 15.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_OO_Programming/use-closure-to-protect-properties-within-an-object-from-being-modified-externally.js)
+
+<a name="IIFE"></a>
+### Understand the Immediately Invoked Function Expression (IIFE)
+
+Un patrón común en JavaScript es ejecutar una función tan pronto como se declare:
+
+```
+(function () {
+  console.log("Chirp, chirp!");
+})(); // this is an anonymous function expression that executes right away
+// Outputs "Chirp, chirp!" immediately
+```
+
+Tenga en cuenta que la función no tiene nombre y no se almacena en una variable. Los dos paréntesis () al final de la expresión de función hacen que se ejecute o invoque de inmediato. Este patrón se conoce como una expresión de función invocada inmediatamente o IIFE.
+
+Vuelve a escribir la función makeNest y elimine su llamada para que sea una expresión de función invocada inmediatamente anónima (IIFE).
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_OO_Programming/understand-the-immediately-invoked-function-expression-iife.js)
+
+<a name="use_IIFE"></a>
+### Use an IIFE to Create a Module
+
+Una expresión de función invocada inmediatamente (IIFE) se usa a menudo para agrupar funcionalidades relacionadas en un solo objeto o módulo. Por ejemplo, un desafío anterior definió dos mixins:
+
+```
+function glideMixin(obj) {
+  obj.glide = function() {
+    console.log("Gliding on the water");
+  };
+}
+function flyMixin(obj) {
+  obj.fly = function() {
+    console.log("Flying, wooosh!");
+  };
+}
+```
+Podemos agrupar estos mixims en un módulo de la siguente manera:
+
+```
+let motionModule = (function () {
+  return {
+    glideMixin: function(obj) {
+      obj.glide = function() {
+        console.log("Gliding on the water");
+      };
+    },
+    flyMixin: function(obj) {
+      obj.fly = function() {
+        console.log("Flying, wooosh!");
+      };
+    }
+  }
+})(); // The two parentheses cause the function to be immediately invoked
+```
+
+Tenga en cuenta que tiene una expresión de función invocada inmediatamente (IIFE) que devuelve un objeto ``motionModule``. Este objeto devuelto contiene todos los comportamientos de mixin como propiedades del objeto. La ventaja del patrón el módulo es que todos los comportamientos de movimiento se pueden empaquetar en un solo objeto que luego pueden usar otras partes de su código. Aquí hay un ejemplo usándolo:
+
+```
+motionModule.glideMixin(duck);
+duck.glide();
+```
+Cree un módulo llamado funModule para envolver los dos mixins isCuteMixin y singMixin. funModule debería devolver un objeto.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_OO_Programming/use-an-iife-to-create-a-module.js)
