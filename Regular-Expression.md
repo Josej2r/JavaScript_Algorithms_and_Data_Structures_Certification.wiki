@@ -84,7 +84,7 @@ Complete la expresión regular waldoRegex para encontrar "Waldo" en la cadena wa
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Regular_Expressions/match-literal-strings.js)
 
-<a name="">match_literal_diff</a>
+<a name="match_literal_diff"></a>
 ### Match a Literal String with Different Possibilities
 
 Usando expresiones regulares como /coding/ , puede buscar el patrón "coding" en otra cadena.
