@@ -3,6 +3,29 @@
 ## Introduction to the Basic Data Structure Challenges
 
 Los datos se pueden almacenar y acceder de muchas maneras diferentes, tanto en JavaScriptt como en otros idiomas. Esta sección le enseñará cómo manipular matrices, así como acceder y copiar la información dentro de ellas. También le enseñará cómo manipular y acceder a los datos dentro de los objetos de JavaScript, utilizando la notación de punto y paréntesis. Cuando haya terminado con esta sección, debe comprender las propiedades básicas y las diferencias entre matrices y objetos, así como cómo elegir cuál usar para un propósito determinado.
+__Upcoming Lessons__
+
+* [Use an Array to Store a Collection of Data](#arr_store)
+* [Access an Array's Contents Using Bracket Notation](#acc_arr)
+* [Add Items to an Array with push() and unshift()](#add_items)
+* [Remove Items from an Array with pop() and shift()](#remove_items)
+* [Remove Items Using splice()](#remove_splice)
+* [Add Items Using splice()](#add_splice)
+* [Copy Array Items Using slice()](#copy_splice)
+* [Copy an Array with the Spread Operator](#copy_spread)
+* [Combine Arrays with the Spread Operator](#combine_spread)
+* [Check For The Presence of an Element With indexOf()](#check_indexOf)
+* [Iterate Through All an Array's Items Using For Loops](#iterate_all)
+* [Create complex multi-dimensional arrays](#create_multi)
+* [Add Key-Value Pairs to JavaScript Objects](#add_key)
+* [Modify an Object Nested Within an Object](#modify_obj)
+* [Access Property Names with Bracket Notation](#accss_prop)
+* [Use the delete Keyword to Remove Object Properties](#del_key)
+* [Check if an Object has a Property](#check_prop)
+* [Iterate Through the Keys of an Object with a for...in Statement](#iterate_key)
+* [Generate an Array of All Object Keys with Object.keys()](#generate_arr)
+* [Modify an Array Stored in an Object](#modify_arr)
+
 
 <a name="arr_store"></a>
 ### Use an Array to Store a Collection of Data
