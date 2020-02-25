@@ -20,9 +20,9 @@ Nota: No todos los navegadores son compatibles con las funciones de ES6. Si usa 
 
 __Upcoming Lessons__
 
-* [Explore Differences Between the var and let Keywords]()
-* [Compare Scopes of the var and let Keywords]()
-* [Declare a Read-Only Variable with the const Keyword]()
+* [Explore Differences Between the var and let Keywords](#Explore_diff)
+* [Compare Scopes of the var and let Keywords](#Compare_scopes)
+* [Declare a Read-Only Variable with the const Keyword](#Var_read_only)
 * [Mutate an Array Declared with const]()
 * [Prevent Object Mutation]()
 * [Use Arrow Functions to Write Concise Anonymous Functions]()
@@ -52,7 +52,7 @@ __Upcoming Lessons__
 * [Handle a Fulfilled Promise with then]()
 * [Handle a Rejected Promise with catch]()
 
-<a name=""></a>
+<a name="Explore_diff"></a>
 ### Explore Differences Between the var and let Keywords
 
 Uno de los mayores problemas al declarar variables con la palabra clave ``var`` es que puede sobrescribir las declaraciones de variables sin un erro.
@@ -83,7 +83,7 @@ Actualice el código para que solo use la palabra clave let.
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_ES6/explore-differences-between-the-var-and-let-keywords.js)
 
-<a name=""></a>
+<a name="Compare_scopes"></a>
 ### Compare Scopes of the var and let Keywords
 
 Cuando declara una variable con la palabra clave var, se declara globalmente o localmente si se declara dentro de una función. 
@@ -159,7 +159,7 @@ Este ejercicio está diseñado para ilustrar la diferencia entre cómo var y let
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_ES6/compare-scopes-of-the-var-and-let-keywords.js)
 
-<a name=""></a>
+<a name="Var_read_only"></a>
 ### Declare a Read-Only Variable with the const Keyword
 
 La palabra clave ``let`` no es la única forma nueva de declarar variables. En ES6, también puede declarar variables utilizando la palabra clave ``const``
