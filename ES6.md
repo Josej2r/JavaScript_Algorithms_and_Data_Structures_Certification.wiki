@@ -23,15 +23,15 @@ __Upcoming Lessons__
 * [Explore Differences Between the var and let Keywords](#Explore_diff)
 * [Compare Scopes of the var and let Keywords](#Compare_scopes)
 * [Declare a Read-Only Variable with the const Keyword](#Var_read_only)
-* [Mutate an Array Declared with const]()
-* [Prevent Object Mutation]()
-* [Use Arrow Functions to Write Concise Anonymous Functions]()
-* [Write Arrow Functions with Parameters]()
-* [Set Default Parameters for Your Functions]()
-* [Use the Rest Parameter with Function Parameters]()
-* [Use the Spread Operator to Evaluate Arrays In-Place]()
-* [Use Destructuring Assignment to Extract Values from Objects]()
-* [Use Destructuring Assignment to Assign Variables from Objects]()
+* [Mutate an Array Declared with const](#mutate_Arr)
+* [Prevent Object Mutation](#pre_obj_mutation)
+* [Use Arrow Functions to Write Concise Anonymous Functions](#arrow_functions)
+* [Write Arrow Functions with Parameters](#write_arrow)
+* [Set Default Parameters for Your Functions](#default_par)
+* [Use the Rest Parameter with Function Parameters](#rest_par)
+* [Use the Spread Operator to Evaluate Arrays In-Place](#spread_operator)
+* [Use Destructuring Assignment to Extract Values from Objects](#destruct_assign)
+* [Use Destructuring Assignment to Assign Variables from Objects](destruct_assign2)
 * [Use Destructuring Assignment to Assign Variables from Nested Objects]()
 * [Use Destructuring Assignment to Assign Variables from Arrays]()
 * [Use Destructuring Assignment with the Rest Parameter to Reassign Array Elements]()
@@ -180,7 +180,7 @@ Cambie el código para que todas las variables se declaren usando let o const. U
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_ES6/declare-a-read-only-variable-with-the-const-keyword.js)
 
-<a name=""></a>
+<a name="mutate_Arr"></a>
 ### Mutate an Array Declared with const
 
 La declaración ``const`` tiene muchos casos de uso en JavaScript moderno. 
@@ -202,7 +202,7 @@ Una matriz se declara como ``const s = [5, 7, 2]``. Cambie la matriz a [2, 5, 7]
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_ES6/mutate-an-array-declared-with-const.js)
 
-<a name=""></a>
+<a name="pre_obj_mutation"></a>
 ### Prevent Object Mutation
 
 Como se vio en el desafío anterior, la declaración ``const`` por sí sola realmente no protege sus datos de la mutación. Para garantizar que sus datos no cambien, JavaScript proporciona una función ``Object.freeze`` para evitar la mutación de datos.
@@ -224,7 +224,7 @@ En este desafío, usará ``Object.freeze`` para evitar que las constantes matem�
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_ES6/prevent-object-mutation.js)
 
-<a name=""></a>
+<a name="arrow_functions"></a>
 ### Use Arrow Functions to Write Concise Anonymous Functions
 
 En JavaScript, a menudo no necesitamos nombrar nuestras funciones, especialmente al pasar una función como argumento a otra función. En cambio, creamos funciones en línea. No necesitamos nombrar estas funciones porque no las reutilizaremos en ningún otro lugar.
@@ -256,7 +256,7 @@ Vuelva a escribir la función asignada a la variable magic que devuelve una nuev
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_ES6/use-arrow-functions-to-write-concise-anonymous-functions.js)
 
-<a name=""></a>
+<a name="write_arrow"></a>
 ### Write Arrow Functions with Parameters
 
 Al igual que una función normal, puede pasar argumentos a una función de flecha.
@@ -282,7 +282,7 @@ Vuelva a escribir la función myContact que agrega el contenido de arr2 a arr1 p
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_ES6/write-arrow-functions-with-parameters.js)
 
-<a name=""></a>
+<a name="default_par"></a>
 ### Set Default Parameters for Your Functions
 
 Para ayudarnos a crear funciones más flexibles, ES6 presenta parámetros predeterminados para las funciones.
@@ -302,7 +302,7 @@ Modifique el increment de la función agregando parámetros predeterminados para
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_ES6/set-default-parameters-for-your-functions.js)
 
-<a name=""></a>
+<a name="rest_par"></a>
 ### Use the Rest Parameter with Function Parameters
 
 Para ayudarnos a crear funciones más flexibles, ES6 introduce el parámetro ``rest`` para parámetros de función. Con el parámetro rest (son los ... ), puede crear funciones que toman un número variable de argumentos. Estos argumentos se almacenan en una matriz a la que se puede acceder más tarde desde el interior de la función.
@@ -322,7 +322,7 @@ Modifique la función ``sum`` usando el parámetro rest de tal manera que la sum
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_ES6/use-the-rest-parameter-with-function-parameters.js)
 
-<a name=""></a>
+<a name="spread_operator"></a>
 ### Use the Spread Operator to Evaluate Arrays In-Place
 
 ES6 presenta el operador _spread_ , que nos permite expandir matrices y otras expresiones en lugares donde se esperan múltiples parámetros o elementos. 
@@ -350,7 +350,7 @@ Copie todo el contenido de arr1 en otra matriz arr2 utilizando el operador sprea
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_ES6/use-the-spread-operator-to-evaluate-arrays-in-place.js)
 
-<a name=""></a>
+<a name="destruct_assign"></a>
 ### Use Destructuring Assignment to Extract Values from Objects
 
 La _Destructuring Assignment_ es una sintaxis especial introducida en ES6, para asignar cuidadosamente los valores tomados directamente de un objeto.
@@ -377,7 +377,7 @@ Reemplace las dos asignaciones con una asignación de desestructuraciones equiva
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_ES6/use-destructuring-assignment-to-extract-values-from-objects.js)
 
-<a name=""></a>
+<a name="destruct_assign2"></a>
 ### Use Destructuring Assignment to Assign Variables from Objects 
 
 La desestructurción le permite asignar un nuevo nombre de variable al extraer valores. Puede hacer esto colocando el nuevo nombre después de dos puntos al asignar el valor. 
