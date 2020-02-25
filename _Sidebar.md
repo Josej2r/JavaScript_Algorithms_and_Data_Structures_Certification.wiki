@@ -17,3 +17,5 @@
 * [Functional Programming](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/wiki/Functional-Programming)
 
 * [Intermediate Algorithm Scripting](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/wiki/Intermediate-Algorithm-Scripting)
+
+* [JavaScript Algorithms and Data Structures Projects](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/wiki/JavaScript-Algorithms-and-Data-Structures-Projects)
