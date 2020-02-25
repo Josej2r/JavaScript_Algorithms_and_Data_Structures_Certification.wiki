@@ -4,7 +4,7 @@
 
 Los datos se pueden almacenar y acceder de muchas maneras diferentes, tanto en JavaScriptt como en otros idiomas. Esta sección le enseñará cómo manipular matrices, así como acceder y copiar la información dentro de ellas. También le enseñará cómo manipular y acceder a los datos dentro de los objetos de JavaScript, utilizando la notación de punto y paréntesis. Cuando haya terminado con esta sección, debe comprender las propiedades básicas y las diferencias entre matrices y objetos, así como cómo elegir cuál usar para un propósito determinado.
 
-<a name=""></a>
+<a name="arr_store"></a>
 ### Use an Array to Store a Collection of Data
 
 El siguiente es un ejemplo de la implementación más simple de una estructura de datos de matriz. Esto se conoce como una matriz unidimensional, lo que significa que solo tiene un nivel o que no tiene otras matrices anidadas dentro de ella. Observe que contiene booleanos, cadenas y números, entre otros tipos de datos válidos de JavaScript:
@@ -44,7 +44,7 @@ Hemos definido una variable llamadaa yourArray. Complete la declaración asignan
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_Data_Structures/use-an-array-to-store-a-collection-of-data.js)
 
-<a name=""></a>
+<a name="acc_arr"></a>
 ### Access an Array's Contents Using Bracket NotationPassed
 
 La característica fundamental de cualquier estructura de datos es por supuesto, la capacidad no solo de almacenar datos, sino también de poder recuperar esos datos por comando. Entonces, ahora hemos aprendido cómo crear una matriz, comencemos a pensar en cómo podemos acceder a la información de esa matriz.
@@ -72,7 +72,7 @@ Para completar este desafío, establezca la segunda posición de myArray a lo qu
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_Data_Structures/access-an-arrays-contents-using-bracket-notation.js)
 
-<a name=""></a>
+<a name="add_items"></a>
 ### Add Items to an Array with push() and unshift()
 
 La longitud de una matriz, como los tipos de datos que puede contener, no es fija. Las matrices se pueden definir con una longitud de cualquier número de elementos, y los elementos se pueden agregar o eliminar con el tiempo; en otras palabras, las matrices son mutables. En este desafío, veremos dos métodos con los que podemos modificar mediante programación una matriz: ``Array.push()`` y ``Array.unshift()``.
@@ -94,7 +94,7 @@ Hemos definido una función, mixedNumbers, a la que estamos pasando una matriz c
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_Data_Structures/add-items-to-an-array-with-push-and-unshift.js)
 
-<a name=""></a>
+<a name="remove_items"></a>
 ### Remove Items from an Array with pop() and shift()
 
 Tanto ``push()`` como ``unshift()`` tienen métodos correspondientes que son opuestos funcionalmente: ``pop()`` y ``shift()``. Como ya habrá adivinado, en lugar de agrgar, ``pop()`` elimina un elemento del final de una matriz, mientras que ``shift()`` elimina un elemento del principio de la matriz. La diferencia clave entre ``pop()`` y ``shift()`` y sus primos ``push()`` y ``unshift()``, es que ninguno de los métodos toma parámetros, y cada uno solo permite que una matriz sea modificada por un solo elemento a la vez.
@@ -123,7 +123,7 @@ Hemos definido una función, popShift, que toma una matriz como argumento y devu
 
 El código con la solución se encuentra aquí:[Downloand](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_Data_Structures/remove-items-from-an-array-with-pop-and-shift.js)
 
-<a name=""></a>
+<a name="remove_splice"></a>
 ### Remove Items Using splice()
 
 Ok, entonces hemos aprendido, cómo eliminar elementos desde el principio y el final de las matrices usando ``shift()`` y ``pop()``, pero ¿qué sucede si queremos eliminar un elemento de algún lugar en el medio?.¿ o eliminar más de un elemento a la vez?. Bueno ahí es donde entra ``splice()``. ``splice()`` no permite hacer exactamente eso: eliminar cualquier número de elementos consecutivos de cualquier parte de una matriz.
@@ -149,7 +149,7 @@ Inicializamos una matriz arr. Use splice() para eliminar elementos de arr, de mo
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_Data_Structures/remove-items-using-splice.js) 
 
-<a name=""></a>
+<a name="add_splice"></a>
 ### Add Items Using splice()
 
 ¿Recuerdas en el último desafío que mencionamos que ``splice()`` puede tomar hasta tres parámetros? Bueno, puede usar el tercer parámetro, compuesto por uno o más elementos, para agregar a la matriz. Esto puede ser increíblemente útil para cambiar rápidamente un elemento, o un conjunto de elementos, por otro.
@@ -170,7 +170,7 @@ Hemos definido una función, htmlColorNames, que toma una matriz de colores HTML
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_Data_Structures/add-items-using-splice.js)
 
-<a name=""></a>
+<a name="copy_splice"></a>
 ### Copy Array Items Using slice()
 
 El siguiente método que cubriremos es ``slice()``. ``slice()`` en lugar de modificar una matriz, copias o extractos, copias o extractos, un número dado de elementos a una nueva matriz, dejando intacta la matriz a la que se llama ``.slice()`` solo toma 2 parámetros, el primero es el índice en el que comenzara la extracción , y el segundo es el índice en el que se detiene la extracción (la extracción se realizará hasta, pero sin incluir el elemento en este índice). Considera esto:
@@ -189,7 +189,7 @@ Hemos definido una función, pronóstico, que toma una matriz como argumento. Mo
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_Data_Structures/copy-array-items-using-slice.js)
 
-<a name=""></a>
+<a name="copy_spread"></a>
 ### Copy an Array with the Spread Operator
 
 Mientras que ``slice()`` nos permite ser selectivos sobre qué elementos de una matriz copiar, entre varias otras tareas útiles, el nuevo operador de propagación de ES6 nos permite copiar fácilmente todos los elementos de una matriz, en orden, con una sintaxis simple y altamente legible. La sintaxis de propagación simplemente se ve así: ``...``
@@ -207,7 +207,7 @@ Hemos definido una función, copyMachine, que toma arr ( una matriz) y num (un n
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_Data_Structures/copy-an-array-with-the-spread-operator.js)
 
-<a name=""></a>
+<a name="combine_spread"></a>
 ### Combine Arrays with the Spread Operator
 
 Otra gran ventaja del operador de propagación es la capacidad de combinar matrices o insertar todos los elementos de una matriz en otra, en cualquier índice. Con sintaxis más tradicionales, podemos concatenar matrices, pero esto solo nos permite combinar matrices al final de una y al comienzo de otra. La sintaxis extendida hace que la siguiente operación sea extremadamente simple:
@@ -224,7 +224,7 @@ Hemos definido una función spreadOut() que devuelve la variable sentence. Modif
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_Data_Structures/combine-arrays-with-the-spread-operator.js)
 
-<a name=""></a>
+<a name="check_indexOf"></a>
 ### Check For The Presence of an Element With indexOf()
 
 Dado que las matrices se pueden cambiar, o mutar en cualquier momento, no hay garantía sobre dónde estará un dato en particular en una matriz, o si ese elemento aún existe. JavaScript nos proporciona otro método incorporado, ``indexOf()``, que nos permite verificar rápida y fácilmente la presencia de un elemento en una matriz ``.indexOf()`` toma un elemento como parámetro, y cuando se llama, devuelve la posición, o índice, de ese elemento, o -1 si el elemento no existe en la matriz.
@@ -242,7 +242,7 @@ indexOf() puede ser increíblemente útil para verificar rápidamente la presenc
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_Data_Structures/check-for-the-presence-of-an-element-with-indexof.js)
 
-<a name=""></a>
+<a name="iterate_all"></a>
 ### Iterate Through All an Array's Items Using For Loops
 
 A veces, cuando se trabaja con matrices, es muy útil poder recorrer cada elemento para encontrar uno a más elementos que podamos necesitar, o elementos que podamos necesitar, o manipular una matriz en función de qué elementos de datos cumplen un determinado conjunto de criterios. JavaScript ofrece varios métodos integrados que cada uno itera sobre las matrices de maneras ligeramente diferentes para logar resultados diferentes ( como ``every()``, ``forEach()``, ``map()``, etc), sin embargo, la técnica que es más flexible y nos ofrece la mayor cantidad de control es un bucle simple.
@@ -269,7 +269,7 @@ Hemos definido una función, filterArray, que toma arr, una matriz anidada y ele
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_Data_Structures/iterate-through-all-an-arrays-items-using-for-loops.js)
 
-<a name=""></a>
+<a name="create_multi"></a>
  ### Create complex multi-dimensional arrays
 
 Increible, acabas de aprender un motón sobre matrices. Esta ha sido una descripción general de alto nivel, y hay muchos más que aprender sobre cómo trabajar con matrices, gran parte de lo cual verá en secciones posteriores. Pero antes de pasar a mirar Objetos, echemos un vistazo más y veamos cómo las matrices pueden volverse un poco más complejas de lo que hemos visto en desafíos anteriores.
@@ -314,7 +314,7 @@ Hemos definido una variable, myNestedArray, establecida igual a una matriz. Modi
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_Data_Structures/create-complex-multi-dimensional-arrays.js) 
 
-<a name=""></a>
+<a name="add_key"></a>
 ### Add Key-Value Pairs to JavaScript Objects
 
 En su forma más básica, los objetos son solo colecciones de pares clave-valor, o en otras palabras, datos asignados a identificadores únicos que llamamos propiedades o claves. Echemos un vistazo a un ejemplo muy simple:
@@ -346,7 +346,7 @@ Usando la misma sintaxis, también podemos agregar  nuevos pares de clave-valor 
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_Data_Structures/add-key-value-pairs-to-javascript-objects.js) 
 
-<a name=""></a>
+<a name="modify_obj"></a>
 ### Modify an Object Nested Within an Object
 
 Ahora echemos un vistazo a un objeto un poco más complejo. Las propiedades de los objetos se pueden anidar a una profundidad arbitraria, y sus valores pueden ser cualquier tipo de datos admitidos por JavaScript, incluidas las matrices e incluso otros objetos. Considera lo siguiente:
@@ -371,7 +371,7 @@ Aquí hemos definido un objeto, userActivity, que incluye otro objeto anidado de
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_Data_Structures/modify-an-object-nested-within-an-object.js)
 
-<a name=""></a>
+<a name="accss_prop"></a>
 ### Access Property Names with Bracket Notation
 
 En el primer desafío de objeto, mencionamos el uso de la notación de corchetes como una forma de acceder a los valores de propiedad mediante la evaluación de una variable. Por ejemplo, imagine que nuestro objeto de foods se esta utilizando en un programa para la caja registradora de un supermercado. Tenemos alguna función que establece el selectFood y queremos verificar la presencia de ese alimento en nuestros objetos de alimentos. Esto podría verse así:
@@ -387,7 +387,7 @@ Hemos definido una función, checkInventory, que recibe un elemento escaneado co
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_Data_Structures/access-property-names-with-bracket-notation.js)
 
-<a name=""></a>
+<a name="del_key"></a>
 ### Use the delete Keyword to Remove Object Properties
 
 Ahora ya sabe qué son los objetos y sus características y ventajas básicas. En resumen, son almacenes de valores clave que proporcionan una forma flexible e intuitiva de estructurar datos, proporcionan un tiempo de búsqueda muy rápido. En el resto de estos desafíos, describiremos varias operaciones comunes que puede realizar en objetos para que puede sentirse cómodo aplicando estas estructuras de datos útiles en sus programas.
@@ -404,7 +404,7 @@ Use la palabra clave delete para eliminar las claves de orange, plums y strawber
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_Data_Structures/use-the-delete-keyword-to-remove-object-properties.js)
 
-<a name=""></a>
+<a name="check_prop"></a>
 ### Check if an Object has a Property
 
 Ahora podemos agregar, modificar y eliminar claves de los objetos. Pero, ¿y si solo quisiéramos saber si un objeto tiene una propiedad específica? JavaScript nos proporciona dos formas diferentes de hacer esto. Uno usa el método ``hasOwnProperty()`` y el otro usa la palabra clave ``in``. Si tenemos un objeto user con una propiedad de Alan, podríamos verificar su presencia de cualquiera de las siguientes maneras:
@@ -419,7 +419,7 @@ Hemos creado un objeto, users, con algunos usarios y una función isEveryoneHere
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_Data_Structures/check-if-an-object-has-a-property.js)
 
-<a name=""></a>
+<a name="iterate_key"></a>
 ### Iterate Through the Keys of an Object with a for...in Statement
 
 A veces puede que necesita recorrer todas las claves dentro de un objeto. Esto requiere una sintaxis específica en JavaScript llamada for... en la declaración. Para nuestro objeto de usuario, esto podría verse así:
@@ -455,7 +455,7 @@ Hemos definido una función countOnline que acepta un argumento (un objeto de us
 ```
 El código con la solución se encuentra aquí: [Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_Data_Structures/iterate-through-the-keys-of-an-object-with-a-for...in-statement.js)
 
-<a name=""></a>
+<a name="generate_arr"></a>
 ### Generate an Array of All Object Keys with Object.keys()
 
 También podemos generar una matriz que contenga todas las claves almacenadas en un objeto utilizando el método ``Object.keys()`` y pasando un objeto como argumento. Esto devolverá una matriz con cadenas que representan cada propiedad en el objeto. Nuevamente, no habrá un orden específico para las entradas en la matriz.
@@ -464,6 +464,7 @@ Termine de escribir la función getArrayOfUsers para que devuelva una matriz que
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_Data_Structures/generate-an-array-of-all-object-keys-with-object.keys.js)
 
+<a name="modify_arr"></a>
 ### Modify an Array Stored in an Object
 
 Ahora ha visto todas las operaciones básicas para objetos JavaScript. Puede agregar, modificar y eliminar pares clave-valor, verificar si existen claves e iterar sobre todas las claves de un objeto. A medida que continué aprendiendo JavaScript, verá aplicaciones de objetos aún más versátiles. Además, las lecciones de estructuras de datos ubicadas en la sección de preparación de la entrevista de codificación del plan de estudios también cubren los objetos ES6 Map y Set, los cuales son similares a los objetos ordinarios pero proporcionan algunas características adicionales.  Ahora que ha aprendido los conceptos básicos de las matrices y los objetos, está completamente preparado para comenzar a abordar problemas más complejos con JavaScript.
