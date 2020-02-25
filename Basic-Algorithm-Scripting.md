@@ -10,6 +10,27 @@ En esta sección aprenderemos a resolver problemas básicos de algoritmos usando
 
 Sugerencia: Si se atasca, intente usar ``console.log()`` para registrar valores variables en la consola. Esto ayudará a depurar problemas.
 
+__Upcoming Lessons__
+
+* [Convert Celsius to Fahrenheit](#cel_to_fah)
+* [Reverse a String](#reverse_str)
+* [Factorialize a Number](#factorial_num)
+* [Find the Longest Word in a String](#find_str)
+* [Return Largest Numbers in Arrays](#return_largs)
+* [Confirm the Ending](#return_largs)
+* [Repeat a String Repeat a String](#repeat_strr)
+* [Truncate a String](#truncate_str)
+* [Finders Keepers](#finder_keep)
+* [Boo who](#Boo_who)
+* [Title Case a Sentence](#title_case)
+* [Slice and Splice](#slice_splice)
+* [Falsy Bouncer](#falsy)
+* [Where do I Belong](#where_belong)
+* [Mutations](#mutations)
+* [Chunky Monkey](#chunky_monkey)
+
+
+<a name="cel_to_fah"></a>
 ### Convert Celsius to Fahrenheit
 
 El algoritmo para convertir de Celsius a Fahrenheit  es la temperatura en Celsius multiplicada por (9/5), más 32.
@@ -18,6 +39,7 @@ Se le da una variable celsius que representa una temperatura en Celsius. Use la 
 
 El código con la solución se encuentra aqui:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_Algorithm_Scripting/convert-celsius-to-fahrenheit.js)
 
+<a name="reverse_str"></a>
 ### Reverse a String
 
 Invierta la cadena provista. 
@@ -28,6 +50,7 @@ Su resultado debe ser una cadena.
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_Algorithm_Scripting/reverse-a-string.js)
 
+<a name="factorial_num"></a>
 ### Factorialize a Number
 
 Devuelve el factorial del entero proporcionado.
@@ -42,6 +65,7 @@ Solo se proporcionarán a la función enteros mayores o iguales a cero.
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_Algorithm_Scripting/factorialize-a-number.js)
 
+<a name="find_str"></a>
 ### Find the Longest Word in a String
 
 Devuelve la longitud de la palabra más larga en la oración proporcionada.
@@ -50,6 +74,7 @@ Su respuesta debe ser un número.
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_Algorithm_Scripting/find-the-longest-word-in-a-string.js)
 
+<a name="return_largs"></a>
 ### Return Largest Numbers in Arrays
 
 Devuelve una matriz que consta del número mayor de cada sub-matriz proporcionada. Para simplificar, la matriz provista contendrá exactamente 4 sub-matrices.
@@ -58,6 +83,7 @@ Recuerde puede iterar a través de una matriz con un bucle for simple y acceder 
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_Algorithm_Scripting/return-largest-numbers-in-arrays.js)
 
+<a name="confirm_end"></a>
 ### Confirm the Ending
 
 Compruebe si una cadena (primer argumento,str) termina con la cadena de destino dada (segundo argumento, target).
@@ -66,24 +92,28 @@ Este desafío se puede resolver con el método ``.endWith()`` , que se introdujo
 
 El código con la solución se encuentra aquí:[Download]()
 
+<a name="repeat_strr"></a>
 ### Repeat a String Repeat a String
 
 Repita una cadena dada str (primer argumento) para num veces (segundo argumento). Devuelve una cadena vacía sin num no es un número positivo.
 
 El código con la solución se encuentra aquí:[Download]()
 
+<a name="truncate_str"></a>
 ### Truncate a String
 
 Truncar una cadena (primer argumento) si es más larga que la longitud máxima de cadena dada (segundo argumento). Devuelve la cadena truncada con un ``...`` final.
 
 El código con la solución se encuentra aquí:[Download]()
 
+<a name="finder_keep"></a>
 ### Finders Keepers
 
 Crear una función que mire a través de una matriz (primer argumento) y devuelva el primer elemento de la matriz que pasa una prueba de verdad (segundo argumento). Si ningún elemento pasa la prueba, regrese undefined.
 
 El código con la solución se encuentra aquí:[Download]()
 
+<a name="Boo_who"></a>
 ### Boo who
 
 Comprueba si un valor se clasifica como una primitiva booleana. Devuelve true o false.
@@ -92,6 +122,7 @@ Las primitivas booleanas son true o false.
 
 El código con la solución se encuentra aquí:[Download]()
 
+<a name="title_case"></a>
 ### Title Case a Sentence
 
 Devuelve la cadena provista con la primera letra de cada palabra en mayúscula. Asegúrese de que el resto de la palabra esté en minúsculas.
@@ -100,6 +131,7 @@ A los efectos de este ejercicio, también debe capitalizar palabras de conexión
 
 El código con la solución se encuentra aquí:[Dowloand]()
 
+<a name="slice_splice"></a>
 ### Slice and Splice
 
 Te dan dos matrices y un índice. Utilice los métodos de matriz  cortar (`` slice``) y unir (``splice``) para copiar cada elemento de la primera matriz en la segunda matriz, en orden.
@@ -110,7 +142,7 @@ Devuelva la matriz resultante. Las matrices de entrada deben permanecer iguales 
 
 El código con la solución se encuentra aquí:[Download]()
 
-
+<a name="falsy"></a>
 ### Falsy Bouncer
 
 Eliminar todos los valores falsos de una matriz. 
@@ -121,6 +153,7 @@ Sugerencia: intente convertir cada valor a un valor booleeano.
 
 El código con la solución se encuentra aquí:[Download]()
 
+<a name="where_belong"></a>
 ### Where do I Belong
 
 Devuelva el índice más bajo en el que se debe insertar un valor (segundo argumento) en una matriz (primer argumento) una vez que se ha ordenado. El valor devuelto debe se un número.
@@ -131,6 +164,7 @@ Del mismo modo, getIndexToIns ([20,3,5], 19) debería devolver 2 porque una vez 
 
 El código con la solución se encuentra aquí:[Download]()
 
+<a name="mutations"></a>
 ### Mutations
 
 Devuelve verdadero si la cadena en el primer elemento de la matriz contiene todas las letras de la cadena en el segundo elemento de la matriz.
@@ -143,6 +177,7 @@ Por último, ["Alien", "line"], debería devolver true porque todas las letras e
 
 El código con la solución se encuentra aquí:[Download]()
 
+<a name="chunky_monkey"></a>
 ### Chunky Monkey
 
 Escriba una función que divida una matriz (primer argumento) en grupos de la longitud del size(segundo argumento) y los devuelva como una matriz bidimensional.
