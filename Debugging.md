@@ -44,6 +44,20 @@ La depuración es frustrante, pero ayuda a desarrollar (y seguir) un enfoque pas
 Por ejemplo, si la función A funciona y devuelve lo que se supone que debe hacer, entonces la función B puede tener el problema. O comience a verificar los valores en un bloque de código desde el medio para intentar reducir el espacio de búsqueda a la mitad. Un problema en un lugar indica un error en la primera mitad del código. Si no, es probable en el segundo.
 
 Esta sección cubrirá un par de herramientas útiles para encontrar errores, y algunas de las formas comunes que toman. Afortunadamente, la depuración es una habilidad que se puede aprender que solo requiere un poco de paciencia y práctica para dominar.
+__Upcoming Lessons__
+
+* [Use the JavaScript Console to Check the Value of a Variable](#JS_console)
+* [Understanding the Differences between the freeCodeCamp and Browser Console](#diff_console)
+* [Use typeof to Check the Type of a Variable](#typeof_var)
+* [Catch Misspelled Variable and Function Names](#Catch_miss)
+* [Catch Unclosed Parentheses, Brackets, Braces and Quotes](#Catch_unclosed)
+* [Catch Mixed Usage of Single and Double Quotes](#Catch_d_quotes)
+* [Catch Use of Assignment Operator Instead of Equality Operator](#Catch_assg_oppr)
+* [Catch Missing Open and Closing Parenthesis After a Function Call](#Catch_miss)
+* [Catch Arguments Passed in the Wrong Order When Calling a Function](#Catch_arrg_passed)
+* [Catch Off By One Errors When Using Indexing](#Catch_off)
+* [Use Caution When Reinitializing Variables Inside a Loop](#Caution_indide_loop)
+* [Prevent Infinite Loops with a Valid Terminal Condition](#Prevent_infinite_lopps)
 
 <a name="JS_console"></a>
 ### Use the JavaScript Console to Check the Value of a Variable
@@ -64,20 +78,7 @@ Use el método console.log() para imprimir el valor de la variable a donde se in
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/tree/master/Codes_Debugging)
 
-__Upcoming Lessons__
 
-* [Use the JavaScript Console to Check the Value of a Variable](#JS_console)
-* [Understanding the Differences between the freeCodeCamp and Browser Console](#diff_console)
-* [Use typeof to Check the Type of a Variable](#typeof_var)
-* [Catch Misspelled Variable and Function Names](#Catch_miss)
-* [Catch Unclosed Parentheses, Brackets, Braces and Quotes](#Catch_unclosed)
-* [Catch Mixed Usage of Single and Double Quotes](#Catch_d_quotes)
-* [Catch Use of Assignment Operator Instead of Equality Operator](#Catch_assg_oppr)
-* [Catch Missing Open and Closing Parenthesis After a Function Call](#Catch_miss)
-* [Catch Arguments Passed in the Wrong Order When Calling a Function](#Catch_arrg_passed)
-* [Catch Off By One Errors When Using Indexing](#Catch_off)
-* [Use Caution When Reinitializing Variables Inside a Loop](#Caution_indide_loop)
-* [Prevent Infinite Loops with a Valid Terminal Condition](#Prevent_infinite_lopps)
 
 
 <a name="diff_console"></a>
