@@ -52,6 +52,7 @@ __Upcoming Lessons__
 * [Handle a Fulfilled Promise with then]()
 * [Handle a Rejected Promise with catch]()
 
+<a name=""></a>
 ### Explore Differences Between the var and let Keywords
 
 Uno de los mayores problemas al declarar variables con la palabra clave ``var`` es que puede sobrescribir las declaraciones de variables sin un erro.
@@ -82,6 +83,7 @@ Actualice el código para que solo use la palabra clave let.
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_ES6/explore-differences-between-the-var-and-let-keywords.js)
 
+<a name=""></a>
 ### Compare Scopes of the var and let Keywords
 
 Cuando declara una variable con la palabra clave var, se declara globalmente o localmente si se declara dentro de una función. 
@@ -157,6 +159,7 @@ Este ejercicio está diseñado para ilustrar la diferencia entre cómo var y let
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_ES6/compare-scopes-of-the-var-and-let-keywords.js)
 
+<a name=""></a>
 ### Declare a Read-Only Variable with the const Keyword
 
 La palabra clave ``let`` no es la única forma nueva de declarar variables. En ES6, también puede declarar variables utilizando la palabra clave ``const``
@@ -177,6 +180,7 @@ Cambie el código para que todas las variables se declaren usando let o const. U
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_ES6/declare-a-read-only-variable-with-the-const-keyword.js)
 
+<a name=""></a>
 ### Mutate an Array Declared with const
 
 La declaración ``const`` tiene muchos casos de uso en JavaScript moderno. 
@@ -198,6 +202,7 @@ Una matriz se declara como ``const s = [5, 7, 2]``. Cambie la matriz a [2, 5, 7]
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_ES6/mutate-an-array-declared-with-const.js)
 
+<a name=""></a>
 ### Prevent Object Mutation
 
 Como se vio en el desafío anterior, la declaración ``const`` por sí sola realmente no protege sus datos de la mutación. Para garantizar que sus datos no cambien, JavaScript proporciona una función ``Object.freeze`` para evitar la mutación de datos.
@@ -219,6 +224,7 @@ En este desafío, usará ``Object.freeze`` para evitar que las constantes matem�
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_ES6/prevent-object-mutation.js)
 
+<a name=""></a>
 ### Use Arrow Functions to Write Concise Anonymous Functions
 
 En JavaScript, a menudo no necesitamos nombrar nuestras funciones, especialmente al pasar una función como argumento a otra función. En cambio, creamos funciones en línea. No necesitamos nombrar estas funciones porque no las reutilizaremos en ningún otro lugar.
@@ -250,6 +256,7 @@ Vuelva a escribir la función asignada a la variable magic que devuelve una nuev
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_ES6/use-arrow-functions-to-write-concise-anonymous-functions.js)
 
+<a name=""></a>
 ### Write Arrow Functions with Parameters
 
 Al igual que una función normal, puede pasar argumentos a una función de flecha.
@@ -275,6 +282,7 @@ Vuelva a escribir la función myContact que agrega el contenido de arr2 a arr1 p
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_ES6/write-arrow-functions-with-parameters.js)
 
+<a name=""></a>
 ### Set Default Parameters for Your Functions
 
 Para ayudarnos a crear funciones más flexibles, ES6 presenta parámetros predeterminados para las funciones.
@@ -294,6 +302,7 @@ Modifique el increment de la función agregando parámetros predeterminados para
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_ES6/set-default-parameters-for-your-functions.js)
 
+<a name=""></a>
 ### Use the Rest Parameter with Function Parameters
 
 Para ayudarnos a crear funciones más flexibles, ES6 introduce el parámetro ``rest`` para parámetros de función. Con el parámetro rest (son los ... ), puede crear funciones que toman un número variable de argumentos. Estos argumentos se almacenan en una matriz a la que se puede acceder más tarde desde el interior de la función.
@@ -313,6 +322,7 @@ Modifique la función ``sum`` usando el parámetro rest de tal manera que la sum
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_ES6/use-the-rest-parameter-with-function-parameters.js)
 
+<a name=""></a>
 ### Use the Spread Operator to Evaluate Arrays In-Place
 
 ES6 presenta el operador _spread_ , que nos permite expandir matrices y otras expresiones en lugares donde se esperan múltiples parámetros o elementos. 
@@ -340,6 +350,7 @@ Copie todo el contenido de arr1 en otra matriz arr2 utilizando el operador sprea
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_ES6/use-the-spread-operator-to-evaluate-arrays-in-place.js)
 
+<a name=""></a>
 ### Use Destructuring Assignment to Extract Values from Objects
 
 La _Destructuring Assignment_ es una sintaxis especial introducida en ES6, para asignar cuidadosamente los valores tomados directamente de un objeto.
@@ -366,6 +377,7 @@ Reemplace las dos asignaciones con una asignación de desestructuraciones equiva
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_ES6/use-destructuring-assignment-to-extract-values-from-objects.js)
 
+<a name=""></a>
 ### Use Destructuring Assignment to Assign Variables from Objects 
 
 La desestructurción le permite asignar un nuevo nombre de variable al extraer valores. Puede hacer esto colocando el nuevo nombre después de dos puntos al asignar el valor. 
@@ -387,6 +399,7 @@ Reemplace las dos asignaciones con una asignación de desestructuración equival
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_ES6/use-destructuring-assignment-to-assign-variables-from-objects.js)
 
+<a name=""></a>
 ### Use Destructuring Assignment to Assign Variables from Nested Objects
 
 Puede usar los mismo principios de las dos lecciones anteriores para desestructurar los valores de los objetos anidados.
@@ -418,6 +431,7 @@ Reemplace las dos asignaciones con una asignación de desestructuración equival
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_ES6/use-destructuring-assignment-to-assign-variables-from-nested-objects.js)
 
+<a name=""></a>
 ### Use Destructuring Assignment to Assign Variables from Arrays
 
 ES6 hace que las matrices de desestructuración sean tan fáciles como los objetos de desestructuración.
@@ -441,6 +455,7 @@ Utilice la asignación de desestructuración para intercambiar los valores de a 
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_ES6/use-destructuring-assignment-to-assign-variables-from-arrays.js)
 
+<a name=""></a>
 ### Use Destructuring Assignment with the Rest Parameter to Reassign Array Elements
 
 En algunas situaciones que involucran la desestructuración que involucran la desesctucturación de la matriz, es posible que queramos recopilar el resto de los elementos en una matriz separada. 
@@ -473,6 +488,7 @@ console.log(source); // should be [1,2,3,4,5,6,7,8,9,10];
 ```
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_ES6/use-destructuring-assignment-with-the-rest-parameter-to-reassign-array-elements.js)
 
+<a name=""></a>
 ### Use Destructuring Assignment to Pass an Object as a Function's Parameters
 
 En algunos casos, puede desestructurar el objeto en un argumento de función en sí.
@@ -498,6 +514,7 @@ Utilice la asignación de desestrucutaración dentro del argumento a la función
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_ES6/use-destructuring-assignment-to-pass-an-object-as-a-functions-parameters.js)
 
+<a name=""></a>
 ### Create Strings using Template Literals
 
 Una nueva característica de ES6 es la _template literal_ plantilla literal. Este es un tipo especial de cadena que facilita la creación de cadenas complejas.
@@ -529,6 +546,7 @@ Use un método iterador (cualquier tipo de bucle) para obtener la salida deseada
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_ES6/create-strings-using-template-literals.js)
 
+<a name=""></a>
 ###  Write Concise Object Literal Declarations Using Object Property Shorthand
 
 ES6 agrega un buen soporte para definir fácilmente literales de objeto. 
@@ -551,6 +569,7 @@ Use la propiedad de objeto abreviada con literales de objeto para crear y devolv
 
 El código con la solución se encuentra aquí: [Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_ES6/write-concise-object-literal-declarations-using-object-property-shorthand.js)
 
+<a name=""></a>
 ### Write Concise Declarative Functions with ES6
 
 Al definir dentro de objetos en ES5, tenemos que usar la function  de la siguiente manera:
@@ -577,6 +596,7 @@ Refactorice la función setGear dentro de la bicycle de objetos para usar la sin
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_ES6/write-concise-declarative-functions-with-es6.js)
 
+<a name=""></a>
 ### Use class Syntax to Define a Constructor Function
 
 ES6 proporciona una nueva sintaxis para crear objetos, utilizando la palabra clave _class_.
@@ -614,6 +634,7 @@ La clase Vegetable, le permite crear un objeto vegetable con un nombre de propie
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_ES6/use-class-syntax-to-define-a-constructor-function.js)
 
+<a name=""></a>
 ### Use getters and setters to Control Access to an Object
 
 Puede obtener valores de un objeto y establecer el valor de una propiedad dentro de un objeto. 
@@ -661,6 +682,7 @@ En otras palabras, está abstrayendo los detalles de implementación del usuario
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_ES6/use-getters-and-setters-to-control-access-to-an-object.js)
 
+<a name=""></a>
 ### Create a Module Script
 
 JavaScript comenzó con un pequeño papel que desempeñar en una web que en su mayoría es HTML. Hoy en día es enorme y algunos sitios web se crean casi por completo con JavaSript. Para que JavaScript sea más modular, limpio y fácil de mantener; ES6 introdujo una forma de compartir fácilmente el código entre archivos JavaScript. Esto implica exportar partes de un archivo para su uso en uno o más archivos e importar las partes que necesita, donde las necesita. Para aprovechar esta funcionalidad, debe crear un script en su documento HTML con un tipo de ``module``. Aquí hay un ejemplo:
@@ -674,6 +696,7 @@ Agregue un script al documento HTML del módulo de tipo y dele el archivo fuente
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_ES6/create-a-module-script.js)
 
+<a name=""></a>
 ### Use export to Share a Code Block
 
 Imagine un  archivo llamado ``math_functions.js`` que contiene varias funciones relacionadas con operaciones matemáticas. Uno de ellos se almacena en una variable, ``add``, que toma dos números y devuelve su suma. Desea utilizar esta función en varios archivos JavaScripts diferentes. Para compartirlo con estos otros archivos, primero debe ``export`` exportarlo. 
@@ -703,6 +726,7 @@ Hay dos funciones relacionadas con cadenas en el editor. Exporte ambos utilizand
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_ES6/use-export-to-share-a-code-block.js)
 
+<a name=""></a>
 ### Reuse JavaScript Code Using import
 
 ``import`` le permite elegir qué partes de un archivo o módulo cargar. En la lección anterior, los ejemplos exportados se agregan desde el archivo ``math_functions.js_. Así es como puede importarlo para usarlo en otro archivo.
@@ -721,6 +745,7 @@ Agregue la instrucción import adecuada que permitirá que el archivo actual use
 
 El código con la solución se encuentra aquçi:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_ES6/reuse-javascript-code-using-import.js)
 
+<a name=""></a>
 ### Use * to Import Everything from a File
 
 Suponga que tiene un archivo y desea importar todo su contenido al archivo actual. Esto se puede hacer con ``import * as``. Aquí hay un ejemplo donde el contenido de un archivo llamado math_functions.js se importa a un archivo en el mismo directorio:
@@ -738,6 +763,7 @@ El código en este archivo requiere el contenido del archivo: string_functions.j
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_ES6/use--to-import-everything-from-a-file.js)
 
+<a name=""></a>
 ### Create an Export Fallback with export default
 
 En la lección de ``export``, aprendió sobre la sintaxis denominada exportación con nombre. Esto le permitió hacer múltiples funciones y variables disponibles para su uso en otros archivos. 
@@ -764,6 +790,7 @@ La siguiente función debe ser el valor de reserva para el módulo. Agregue el c
 
 El código con la solución se encuentra aquí: [Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_ES6/create-an-export-fallback-with-export-default.js)
 
+<a name=""></a>
 ### Import a Default Export
 
 En el último desafío, aprendió sobre el valor predeterminado de exportación y sus usos. Para importar una exportación predeterminada, debe usar una sintaxis de importación diferente. En el siguiente ejemplo. add es la exportación predeterminada del archivo math_functions.js. Aquí está como importarlo: 
@@ -777,6 +804,7 @@ En el siguiente código, importe la exportación predeterminada desde el archivo
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_ES6/import-a-default-export.js)
 
+<a name=""></a>
 ### Create a JavaScript Promise
 
 Una promesa en JavaScript es exactamente lo que parece, la usa para hacer una promesa de hacer algo, generalmente de forma asincrónica. Cuando finaliza la tarea, cumple su promesa o no lo hace. ``promise`` es una función constructora, por lo que debe usar la palabra ``new`` para crear una. Toma una función, como argumento, con dos parámetros: ``resolve`` y ``reject``. Estos son métodos utilizados para determinar el resultado de la promesa. La sintaxis se ve así:
@@ -790,6 +818,7 @@ Cree una nueva promesa llamada makeServerRequest. Pase una función con parámet
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_ES6/create-a-javascript-promise.js)
 
+<a name=""></a>
 ### Complete a Promise with resolve and reject
 
 Una promesa tiene tres estado: ``pending``, `` fulfilled`` y ``rejected´´. La promesa que creó en el último desafío está atascada para siempre en el estado pendiente porque no agregó una forma de completar la promesa. Los parámetros de resolve y reject dados al argumento de promise se utilizan para hacer esto, resolve se usa cuando quiere que su promesa tenga exito, y reject se usa cuando quiere que falle. Estos son métodos que toman un argumento, como se ve a continuación.
@@ -809,6 +838,7 @@ Haga que promise maneje el éxito y el fracaso, si responseFromServer  es verdad
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_ES6/complete-a-promise-with-resolve-and-reject.js)
 
+<a name="Handle_fuli"></a>
 ### Handle a Fulfilled Promise with then
 
 Las promesas son más útiles cuando tiene un proceso que requiere una cantidad de tiempo desconocida en su código ( es decir, algo asíncrono), a menudo una solicitud del servidor. Cuando realiza una solicitud de servidor, lleva cierto tiempo y , una vez que se completa, generalmente desea hacer algo con la respuesta del servido. Esto se pude lograr utilizando el método ``then``. El método ``then`` se ejecuta inmediatamente después de que su promesa se cumpla con resolve. Aquí un ejemplo:
@@ -824,6 +854,7 @@ Agregue el método then a su promise. Utlice el result como el parámetro de su 
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_ES6/handle-a-fulfilled-promise-with-then.js)
 
+<a name="Handle_RPw"></a>
 ### Handle a Rejected Promise with catch
 
 ``catch`` es el método utilizado cuando su promesa ha sido rechazada. Se ejecuta inmediatamente después de que se llama al método de reject de una promesa. Aquí está la sintaxis:
