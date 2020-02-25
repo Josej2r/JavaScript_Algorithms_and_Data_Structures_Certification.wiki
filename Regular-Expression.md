@@ -4,6 +4,8 @@
 
 Las expresiones regulares son cadenas especiales que representan un patrón de búsqueda. También conocidos como "regex" o "regexp", ayudan a los programadores a unir, buscar y reemplazar texto. Las expresiones regulares pueden parecer cítricas porque algunos caracteres tienen un significado especial. El objetivo es combinar los símbolos y el texto en un patrón que coincida con lo que desea, pero solo con lo que desea. Esta sección cubrirá los caracteres, algunos atajos y los usos comunes para escribir expresiones regulares.
 
+
+<a name=""></a>
 ### Using the Test Method
 
 Las expresiones regulares se utilizan en lenguajes de programación para unir partes de cadenas. Crear patrones para ayudarte a hacer esa coincidencia.
@@ -22,6 +24,7 @@ Aplique la expresión regular myRegex en la cadena myString usando el método .t
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Regular_Expressions/using-the-test-method.js)
 
+<a name=""></a>
 ### Match Literal Strings
 
 En el último desafío, buscó la palabra "Hello" usando la expresión regular /Hello/. Esa expresión regular buscó una coincidencia literal de la cadena "Hello". Aquí hay otro ejemplo buscando una coincidencia literal de la cadena "Kevin":
@@ -45,6 +48,7 @@ Complete la expresión regular waldoRegex para encontrar "Waldo" en la cadena wa
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Regular_Expressions/match-literal-strings.js)
 
+<a name=""></a>
 ### Match a Literal String with Different Possibilities
 
 Usando expresiones regulares como /coding/ , puede buscar el patrón "coding" en otra cadena.
@@ -59,6 +63,7 @@ Complete la expresión regular petRegex para que coincida con las mascotas "dog"
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Regular_Expressions/match-a-literal-string-with-different-possibilities.js)
 
+<a name=""></a>
 ### Ignore Case While Matching
 
 Hasta ahora, has visto expresiones regulares para hacer coincidencia literales de cadenas. Pero a veces, es posible que también desee hacer coincidencias las diferencias entre mayúsculas y minúsculas.
@@ -69,6 +74,7 @@ Escriba una expresión regular fccRegex para que coincida con "freeCodeCamp", si
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Regular_Expressions/ignore-case-while-matching.js)
 
+<a name=""></a>
 ### Extract Matches
 
 Hasta ahora, solo ha estado comprobando si existe un patrón o no dentro de una cadena. También puede extraer las coincidencias reales que encontró con el método ``.match()``.
@@ -87,6 +93,7 @@ Aplique el método ``.match()`` para extraer la palabra coding.
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Regular_Expressions/extract-matches.js)
 
+<a name=""></a>
 ### Find More Than the First Match
 
 Hasta ahora, solo ha podido extraer o buscar un patrón una vez.
@@ -110,6 +117,7 @@ Nota: Puede tener varias banderas en su expresión regular como ``/search/gi``.
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Regular_Expressions/find-more-than-the-first-match.js)
 
+<a name=""></a>
 ### Match Anything with Wildcard Period
 
 A veces no (o no necesita) conocer los caracteres exactos en sus patrones. Pensando en todas las palabras que coinciden, digamos, un error ortográfico llevaría mucho tiempo. Afortunadamente, puede ahorrar tiempo usando el carácter comodín: ``.``.
@@ -128,6 +136,7 @@ Complete el unRegex para que coincida con las cadenas "run", "sun", "fun", "pun"
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Regular_Expressions/match-anything-with-wildcard-period.js)
 
+<a name=""></a>
 ### Match Single Character with Multiple Possibilities
 
 Aprendió a unir patrones literales (/literal/) y caracteres comodín (/./). Esos son los extremos de la expresiones regulares, donde uno encuentra coincidencias exactas y el otro coincide con todo.Hay opciones que son un equilibrio entre los dos extremos.
@@ -154,6 +163,7 @@ Nota. Asegúrese de hacer coincidir las vocales mayúsculas u minúsculas.
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Regular_Expressions/match-single-character-with-multiple-possibilities.js)
 
+<a name=""></a>
 ### Match Letters of the Alphabet
 
 Viste cómo puedes usar conjuntos de caracteres para especificar un grupo de caracteres para que coincidan , pero eso es mucho escribir cuando necesitas unir una gran variedad de caracteres (por ejemplo, cada letra del alfabeto). Afortunadamente, hay una característica incorporada que hace que esto sea breve y simple.
@@ -177,6 +187,7 @@ Nota: Asegúrese de hacer coincidir las letras mayúsculas y minúsculas.
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Regular_Expressions/match-letters-of-the-alphabet.js)
 
+<a name=""></a>
 ### Match Numbers and Letters of the Alphabet
 
 El uso del guión - para hacer coincidir un rango de caracteres no se limita a las letras. También funciona para hacer coincidir un rango de números.
@@ -196,6 +207,7 @@ Cree una expresión regular única que coincida con un rango de letras entre h y
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Regular_Expressions/match-numbers-and-letters-of-the-alphabet.js)
 
+<a name=""></a>
 ### Match Single Characters Not Specified
 
 Hasta ahora, ha creado un conjunto de caracteres que desea unir, pero también puede crear un conjunto de caracteres que no desea unir. Estos tipos de conjuntos de caracteres se denominan conjuntos de caracteres negados.
@@ -208,6 +220,7 @@ Cree una expresión regular única que coincida con todos los caracteres que no 
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Regular_Expressions/match-single-characters-not-specified.js)
 
+<a name=""></a>
 ### Match Characters that Occur One or More Times
 
 A veces, debe hacer coincidir un carácter (o grupo de caracteres) que aparece una o más veces seguidas. Esto significa que ocurre al menos una vez y puede repetirse.
@@ -222,6 +235,7 @@ Debería buscar coincidencias cuando la letra s aparece una o más veces en "Mis
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Regular_Expressions/match-characters-that-occur-one-or-more-times.js)
 
+<a name=""></a>
 ### Match Characters that Occur Zero or More Times
 
 El último desafío el signo más +,para buscar los caracteres que aparecen una o más veces. También hay una opción que coincide con los caracteres que ocurren cero o más veces.
@@ -241,6 +255,7 @@ Para este desafío, ``chewieQuote `` se ha inicializado como "¡Aaaaaaaaaaaaaaaa
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Regular_Expressions/match-characters-that-occur-zero-or-more-times.js)
 
+<a name=""></a>
 ### Find Characters with Lazy Matching
 
 En expresiones regulares, una coincidencia codiciosa encuentra la parte más larga posible de una cadena que se ajusta el patrón de expresiones regulares y la devuelva como una coincidencia. La alternativa se llama una coincidencia diferida, que encuentra la parte más pequeña posible de la cadena que satisface el patrón de expresiones regulares. 
@@ -257,6 +272,7 @@ Arregle la expresión regular ``/<.*>/`` para que devolver la etiqueta HTML ``<h
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Regular_Expressions/find-characters-with-lazy-matching.js)
 
+<a name=""></a>
 ### Find One or More Criminals in a Hunt
 
 Es hora de hacer una pausa y probar tus nuevas habilidades de escritura de expresiones regulares. Un grupo de delincuentes escapó de la cárcel y huyó, pero no sabes cuántos. Sin embargo, usted sabe que permanecen juntos cuando están cerca de otras personas. Usted es responsable de encontrar a todos los criminales a la vez.
@@ -283,6 +299,7 @@ Escribe una expresión regular codiciosa que encuentre uno o más delincuentes d
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Regular_Expressions/find-one-or-more-criminals-in-a-hunt.js)
 
+<a name=""></a>
 ### Match Beginning String Patterns
 
 Los desafíos anteriores mostraron que las expresiones regulares se pueden usar para buscar varias coincidencias. También se utilizan para buscar patrones en posiciones específicas en cadenas.
@@ -303,6 +320,7 @@ Use el carácter de intercalación en una expresión regular para encontrar "Cal
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Regular_Expressions/match-beginning-string-patterns.js)
 
+<a name=""></a>
 ### Match Ending String Patterns
 
 En el último desafío, aprendiste a usar el carácter de intercalación para buscar patrones al comienzo de las cadenas. También hay una forma de buscar patrones al final de las cadenas.
@@ -322,6 +340,7 @@ Use el carácter de anclaje $ para hacer coincidir la cadena "caboose"al final d
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Regular_Expressions/match-ending-string-patterns.js)
 
+<a name=""></a>
 ### Match All Letters and Numbers
 
 Usando clases de caracteres, pudo buscar todas las letras del alfabeto con [a-z]. Este tipo de clase de caracteres es lo suficientemente común como para que tenga un acceso directo, aunque también incluye algunos caracteres adicionales.
@@ -346,6 +365,7 @@ Use la clase de caracteres abreviados \w para contar el número de caracteres al
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Regular_Expressions/match-all-letters-and-numbers.js)
 
+<a name=""></a>
 ### Match Everything But Letters and Numbers
 
 Aprendiste que puedes usar un atajo para unir alfanuméricos ``[A-Za-z0-9_]`` usando ``\w``. Un patrón natural que quizás desee buscar es lo contrario de los alfanuméricos.
@@ -363,6 +383,7 @@ Utilice la clase de caracteres abreviados \W para contar el número de caractere
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Regular_Expressions/match-everything-but-letters-and-numbers.js)
 
+<a name=""></a>
 ### Match All Numbers
 
 Has aprendido atajos para patrones de cadena comunes como los alfanuméricos. Otro patrón común es buscar solo dígitos o números.
@@ -373,6 +394,7 @@ Use la clase de caracteres abreviados ``\d`` para contar cuántos dígitos hay e
 
 El código con la solución se encuentra aquí:[Dowload](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Regular_Expressions/match-all-numbers.js)
 
+<a name=""></a>
 ### Match All Non-Numbers
 
 El último desafío mostró cómo buscar dígitos usando el acceso director ``\d`` con una d minúscula. También puede buscar no dígitos utilizando un acceso directo similar que utiliza una D mayúscula en su lugar.
@@ -383,6 +405,7 @@ Use la clase de caracteres abreviados para no dígitos \D para contar cuántos n
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Regular_Expressions/match-all-non-numbers.js)
 
+<a name=""></a>
 ### Restrict Possible Usernames
 
 Los nombres de usuario se usan en todas partes en internet. Son los que dan a los usuarios una identidad única en sus sitios favoritos.
@@ -419,6 +442,7 @@ let result = userCheck.test(username);
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Regular_Expressions/restrict-possible-usernames.js)
 
+<a name=""></a>
 ### Match Whitespace
 
 Los desafíos han cubierto las letras coincidentes del alfabeto y los números. También puede hacer coincidir el  espacio en blanco o los espacios entre letras.
@@ -435,6 +459,7 @@ Cambie la expresión regular countWhiteSpace para buscar varios caracteres de es
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Regular_Expressions/match-whitespace.js)
 
+<a name=""></a>
 ### Match Non-Whitespace Characters
 
 Aprendiste a buscar espacios en blanco usando ``\s``, con una s minúscula. También puede buscar todo excepto espacios en blanco.
@@ -451,6 +476,7 @@ Cambie el recuento de countNonWhiteSpace para buscar caracteres que no sean espa
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Regular_Expressions/match-non-whitespace-characters.js)
 
+<a name=""></a>
 ### Specify Upper and Lower Number of Matches
 
 Recuerde que utiliza el signo más ``+`` para buscar uno o más caracteres y el asterisco ``*`` para buscar cero o más caracteres. Estos son convenientes, pero a veces desea hacer coincidir un cierto rango de patrones.
@@ -470,6 +496,7 @@ Cambie la expresión regular ohRegex para que coincida con la frase completa "Oh
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Regular_Expressions/specify-upper-and-lower-number-of-matches.js)
 
+<a name=""></a>
 ### Specify Only the Lower Number of Matches
 
 Puede especificar el número inferior y superior de patrones con especificadores de cantidad utilizando llaves. A veces solo desea especificar el número inferior de patrones sin límite superior.
@@ -491,6 +518,7 @@ Cambie la expresión regular haRegex para que coincida con la palabra "Hazzah" s
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Regular_Expressions/specify-only-the-lower-number-of-matches.js)
 
+<a name=""></a>
 ### Specify Exact Number of Matches
 
 Puede especificar el número inferior y superior de patrones con especificadores de cantidad utilizando llaves. A veces solo quieres un número especifico de coincidencias.
@@ -513,6 +541,7 @@ Cambie la expresión regular timRegex para que coincida con la palabra "Timber" 
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Regular_Expressions/specify-exact-number-of-matches.js)
 
+<a name=""></a>
 ### Check for All or None
 
 A veces, los patrones que desea buscar puede tener partes que pueden existir o no. Sin embargo, puede ser importante verificarlos de todos modos.
@@ -532,6 +561,7 @@ Cambie la expresión regular favRegex para que coincida con la versión de la pa
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Regular_Expressions/check-for-all-or-none.js)
 
+<a name=""></a>
 ### Positive and Negative Lookahead
 
 Los _lookaheads_ son patrones que le dicen a JavaScript que mire hacia adelante en su cadena para buscar patrones más adelante. Esto puede ser útil cuando desea buscar múltiples patrones en la misma cadena.
@@ -564,6 +594,7 @@ Use lookheads en pwRegex para hacer coincidir las contraseñas que tengan más d
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Regular_Expressions/positive-and-negative-lookahead.js)
 
+<a name=""></a>
 ### Check For Mixed Grouping of Characters
 
 Algunas veces queremos verificar grupos de caracteres usando una Expresión Regular y para lograr eso usamos paréntesis ``()``.
@@ -584,6 +615,7 @@ Luego arregle el código para que la expresión regular que ha creado se verifiq
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Regular_Expressions/check-for-mixed-grouping-of-characters.js)
 
+<a name=""></a>
 ###  Reuse Patterns Using Capture Groups
 
 Algunos patrones que busca se producirán varias veces en una cadena. Es un desperdicio repetir manualmente esa expresión regular. Hay una mejor manera de especificar cuándo tiene varias subcadenas repetidas en su cadena.
@@ -607,6 +639,7 @@ Utilice los grupos de captura de reRegex para hacer coincidir los números que s
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Regular_Expressions/reuse-patterns-using-capture-groups.js)
 
+<a name=""></a>
 ### Use Capture Groups to Search and Replace
 
 La búsqueda es útil. Sin embargo, puede hacer que la búsqueda sea aún más poderosa cuando también cambia (o reemplaza) el texto que coincide.
@@ -629,6 +662,7 @@ Escriba una fixRegex de expresiones regulares utilizando tres grupos de captura 
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Regular_Expressions/use-capture-groups-to-search-and-replace.js)
 
+<a name=""></a>
 ### Remove Whitespace from Start and End
 
 A veces, los caracteres de espacio en blanco alrededor de las cadenas no son deseados pero están ahí. El procesamiento típico de las cadenas es eliminar el espacio en blanco al principio y al final.
