@@ -16,7 +16,7 @@ Diviértete y recuerda usar el método Leer-Buscar-Preguntar si te quedas atasca
 
 __Upcoming Lessons__
 
-* [Palindrome Checker](#Palindrome Checker)
+* [Palindrome Checker](#palindrome)
 * [Roman Numeral Converter](#roman)
 * [Caesars Cipher](#Caesars)
 * [Telephone Number Validator](#Telephone)
