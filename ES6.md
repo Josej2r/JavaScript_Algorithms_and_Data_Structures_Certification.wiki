@@ -31,9 +31,9 @@ __Upcoming Lessons__
 * [Use the Rest Parameter with Function Parameters](#rest_par)
 * [Use the Spread Operator to Evaluate Arrays In-Place](#spread_operator)
 * [Use Destructuring Assignment to Extract Values from Objects](#destruct_assign)
-* [Use Destructuring Assignment to Assign Variables from Objects](destruct_assign2)
-* [Use Destructuring Assignment to Assign Variables from Nested Objects]()
-* [Use Destructuring Assignment to Assign Variables from Arrays]()
+* [Use Destructuring Assignment to Assign Variables from Objects](#destruct_assign_obj)
+* [Use Destructuring Assignment to Assign Variables from Nested Objects](#destruct_assign_nest)
+* [Use Destructuring Assignment to Assign Variables from Arrays](#destruc_assig_arr)
 * [Use Destructuring Assignment with the Rest Parameter to Reassign Array Elements]()
 * [Use Destructuring Assignment to Pass an Object as a Function's Parameters]()
 * [Create Strings using Template Literals]()
@@ -377,10 +377,10 @@ Reemplace las dos asignaciones con una asignación de desestructuraciones equiva
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_ES6/use-destructuring-assignment-to-extract-values-from-objects.js)
 
-<a name="destruct_assign2"></a>
+<a name="destruct_assign_obj"></a>
 ### Use Destructuring Assignment to Assign Variables from Objects 
 
-La desestructurción le permite asignar un nuevo nombre de variable al extraer valores. Puede hacer esto colocando el nuevo nombre después de dos puntos al asignar el valor. 
+La desestructuración le permite asignar un nuevo nombre de variable al extraer valores. Puede hacer esto colocando el nuevo nombre después de dos puntos al asignar el valor. 
 
 Usando el mismo objeto del último ejemplo:
 
@@ -399,7 +399,7 @@ Reemplace las dos asignaciones con una asignación de desestructuración equival
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_ES6/use-destructuring-assignment-to-assign-variables-from-objects.js)
 
-<a name=""></a>
+<a name="destruct_assign_nest"></a>
 ### Use Destructuring Assignment to Assign Variables from Nested Objects
 
 Puede usar los mismo principios de las dos lecciones anteriores para desestructurar los valores de los objetos anidados.
@@ -431,7 +431,7 @@ Reemplace las dos asignaciones con una asignación de desestructuración equival
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_ES6/use-destructuring-assignment-to-assign-variables-from-nested-objects.js)
 
-<a name=""></a>
+<a name="destruc_assig_arr"></a>
 ### Use Destructuring Assignment to Assign Variables from Arrays
 
 ES6 hace que las matrices de desestructuración sean tan fáciles como los objetos de desestructuración.
