@@ -44,6 +44,7 @@ La depuración es frustrante, pero ayuda a desarrollar (y seguir) un enfoque pas
 Por ejemplo, si la función A funciona y devuelve lo que se supone que debe hacer, entonces la función B puede tener el problema. O comience a verificar los valores en un bloque de código desde el medio para intentar reducir el espacio de búsqueda a la mitad. Un problema en un lugar indica un error en la primera mitad del código. Si no, es probable en el segundo.
 
 Esta sección cubrirá un par de herramientas útiles para encontrar errores, y algunas de las formas comunes que toman. Afortunadamente, la depuración es una habilidad que se puede aprender que solo requiere un poco de paciencia y práctica para dominar.
+
 __Upcoming Lessons__
 
 * [Use the JavaScript Console to Check the Value of a Variable](#JS_console)
