@@ -39,3 +39,5 @@ Use the every Method to Check that Every Element in an Array Meets a Criteria]()
 Use the some Method to Check that Any Elements in an Array Meet a Criteria]()
 * [
 Introduction to Currying and Partial Application]()
+
+
