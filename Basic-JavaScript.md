@@ -1,15 +1,11 @@
 # Basic JavaScript
 
-## Indice de contenidos
-
-* [Introduction to JavaScript](#Introduction)
-
-
-<a name="Introduction"></a> 
+<a name=""></a> 
 ## Introduction to JavaScript
 
 JavaScript es un lenguaje de programación de alto nivel que admiten todos los navegadores web modernos. También es una de las tecnologías principales de la web, junto con HTML y CSS que pueden haber aprendido anteriormente. Esta sección cubrirá conceptos básicos de JavaScript, que van desde variables y aritmética hasta objetos y bucles.
 
+<a name=""></a> 
 ### Comment Your JavaScript Code
 
 Los comentarios son líneas de código que JavaScript ignorará intencionalmente. Los comentarios son una excelente manera de dejar notas para usted y para otras personas que luego necesitarán averiguar qué hace ese código.
@@ -36,6 +32,7 @@ Intente crear un comentario de cada tipo.
 
 El código con la solución se encuentra aquí: [Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/comment-your-javascript-code.js)
 
+<a name=""></a> 
 ### Declare JavaScript Variables
 
 En informática, los datos son cualquier cosa que sea significativa para la computadora. JavaScript proporciona siete tipos de datos diferentes que son ``undefined``, ``null``, `` boolean``, ``string``, `` symbol``, ``number`` y ``object``.
@@ -56,6 +53,7 @@ Use la palabra var, para crear una variable llamada myName.
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/declare-javascript-variables.js)
 
+<a name=""></a> 
 ### Storing Values with the Assignment Operator
 
 En JavaScript, puede almacenar un valor en una variable con el operador de asignación (=).
@@ -88,6 +86,7 @@ Defina una variable a con un var e inicialícela en un valor de 9.
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/initializing-variables-with-the-assignment-operator.js)
 
+<a name=""></a> 
 ### Understanding Uninitialized Variables
 
 Cuando se declaran las variables de JavaScript, tienen un valor inicial de ``undefined``. Si realiza una operación matemática en una variable undifined, su resultado será ``Nan``, que significa, Not a Number. Si concatena un string con una variable undefined, obtendrá un string "undefined".
@@ -96,6 +95,7 @@ Inicialice las tres variables a, b y c, con 5, 10 y "I am a" respectivamente par
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/understanding-uninitialized-variables.js)
 
+<a name=""></a> 
 ### Understanding Case Sensitivity in Variables
 
 En JavaScript, todas las variables y nombres de funciones distinguen entre mayúsculas y minúsculas. Esto significa que la capitalización importa.
@@ -118,6 +118,7 @@ Modifique las declaraciones y asignaciones existentes para que sus nombres usen 
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/understanding-case-sensitivity-in-variables.js)
 
+<a name=""></a> 
 ### Add Two Numbers with JavaScriptPassed
 
 ``Number`` es un tipo de datos en JavaScript que representa datos numéricos.
@@ -135,6 +136,7 @@ Cambie el 0 para que la suma sea igual a 20.
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/add-two-numbers-with-javascript.js)
 
+<a name=""></a> 
 ### Subtract One Number from Another with JavaScript
 
 También podemos restar un número de otro. JavaScript usa el símbolo ``-`` para la resta.
@@ -148,6 +150,8 @@ Cambie el 0 para que la diferencia sea 12.
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/subtract-one-number-from-another-with-javascript.js)
 
+
+<a name=""></a> 
 ### Multiply Two Numbers with JavaScript
 
 También podemos multiplicar un número por otro. JavaScript usa el símbolo ``*`` para la multiplicación de dos números.
@@ -161,6 +165,8 @@ Cambie el 0 para que el producto sea 80.
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/multiply-two-numbers-with-javascript.js)
 
+
+<a name=""></a> 
 ### Divide One Number by Another with JavaScriptPassed
 
 También podemos dividir un número por otro. JavaScript usa el símbolo ``/`` para la división.
@@ -174,6 +180,8 @@ Cambie el 0 para que ``quotient`` sea igual a 2.
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/divide-one-number-by-another-with-javascript.js)
 
+
+<a name=""></a> 
 ### Increment a Number with JavaScript
 
 Puedes incrementar o agregar fácilmente uno a una variable con el operador ``++``.
@@ -190,6 +198,8 @@ Cambie el código para usar el operador ++ en myVar.
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/increment-a-number-with-javascript.js)
 
+
+<a name=""></a> 
 ### Decrement a Number with JavaScript
 
 Puede decrementar o disminuir fácilmente una variable en uno con el operador ``--``.
@@ -206,6 +216,8 @@ Cambie el código para usar el operador -- en myVar.
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/decrement-a-number-with-javascript.js)
 
+
+<a name=""></a> 
 ### Create Decimal Numbers with JavaScriptPassed
 
 También podemos almacenar números decimales en variables. Los números decimales a veces se denominan números reales se pueden representar con precisión en como flotante. Esto puede conducir a errores de redondeo.
@@ -216,6 +228,8 @@ Cree una variable ``myDecimal`` y asígnele un valor decimal con una parte fracc
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/create-decimal-numbers-with-javascript.js)
 
+
+<a name=""></a> 
 ### Multiply Two Decimals with JavaScript
 
 En JavaScript, también puede realizar cálculos con números decimales, al igual que los números enteros.
@@ -226,6 +240,8 @@ Cambie 0.0 para que el producto sea igual a 5.0.
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/multiply-two-decimals-with-javascript.js)
 
+
+<a name=""></a> 
 ### Divide One Decimal by Another with JavaScriptPassed
 
 Ahora dividamos un decimal por otro.
@@ -234,6 +250,8 @@ Cambia 0.0 para que el cociente sea igual a 2.2.
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/divide-one-decimal-by-another-with-javascript.js)
 
+
+<a name=""></a> 
 ### Finding a Remainder in JavaScript
 
 El operador ``%`` da el resto de la división entre dos números.
@@ -263,6 +281,8 @@ Establezca el ``remainder`` igual al resto de 11 dividido por 3 utilizando el op
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/finding-a-remainder-in-javascript.js)
 
+
+<a name=""></a> 
 ### Compound Assignment With Augmented Addition
 
 En programación, es común usar asignaciones para modificar el contenido de una variable. Recuerde que todo a la derecha del signo igual se evalúa primero, por lo que podemos decir:
@@ -284,6 +304,8 @@ Convierta las asignaciones para a, b y c para usar el operador +=.
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/compound-assignment-with-augmented-addition.js)
 
+
+<a name=""></a> 
 ### Compound Assignment With Augmented Subtraction
 
 Al igual que el operador ``+=``, ``-=`` resta un número de una variable.
@@ -300,6 +322,8 @@ Convierte las asignaciones para a, b y c para usar el operador -=.
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/compound-assignment-with-augmented-subtraction.js)
 
+
+<a name=""></a> 
 ### Compound Assignment With Augmented Multiplication
 
 El operador ``*=`` multiplica una variable por un número.
@@ -314,6 +338,8 @@ Convierte las asignaciones para a, b y c para usar el operador ``*=``.
 
 El código con las solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/compound-assignment-with-augmented-multiplication.js)
 
+
+<a name=""></a> 
 ### Compound Assignment With Augmented Division
 
 El operador ``/=`` divide una variable por otro número.
@@ -328,6 +354,8 @@ Convierta las asignaciones para a, b y c para usar el operador /=.
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/compound-assignment-with-augmented-division.js)
 
+
+<a name=""></a> 
 ### Declare String Variables
 
 Anteriormente hemos usado el código:
@@ -340,6 +368,8 @@ Cree dos nuevas variables de cadena: myFirstName y myLastName y asígneles los v
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/declare-string-variables.js)
 
+
+<a name=""></a> 
 ### Escaping Literal Quotes in Strings
 
 Cuando define un string, debe comenzar y terminar con una comilla simple o doble. ¿qué sucede cuando necesita una comilla de forma literal `'`o ``"`` dentro de su cadena?
@@ -356,6 +386,8 @@ Use las barras invertidas para asignar una cadena a la variable myStr de modo qu
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/escaping-literal-quotes-in-strings.js)
 
+
+<a name=""></a> 
 ### Quoting Strings with Single Quotes
 
 Los valores de String en JavaScript pueden escribirse con comillas simples o dobles, siempre que comience y termine con el mismo tipo de comillas. A diferencia de otros lenguajes de programación, las comillas simples y dobles funcionan igual en JavaScript.
@@ -385,6 +417,8 @@ En este momento, la etiqueta ``<a>`` en la cadena usa comillas dobles en todas p
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/quoting-strings-with-single-quotes.js)
 
+
+<a name=""></a> 
 ### Escape Sequences in Strings
 
 Las citas no son los únicos caracteres que se pueden escapar dentro de una cadena. Hay dos razones para usar caracteres de escape:
@@ -424,6 +458,8 @@ Aquí está el texto con las secuencias de escape escritas.
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/escape-sequences-in-strings.js)
 
+
+<a name=""></a> 
 ### Concatenating Strings with Plus Operator
 
 En JavaScript, cuando el operador ``+`` se usa con un valor de cadena, se llama operador de concatenación. Puede construir una nueva cadena a partir de otras cadenas concatenándolas juntas.
@@ -440,6 +476,8 @@ Construya ``myStr`` a partir de las cadenas ``"This is the start. "`` y ``"This 
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/concatenating-strings-with-plus-operator.js)
 
+
+<a name=""></a> 
 ### Concatenating Strings with the Plus Equals Operator
 
 También podemos usar el operador ``+=`` para concatenar una cadena al final de una variable de cadena existente. Esto puede ser muy útil para romper una cadena larga en varias líneas.
@@ -451,6 +489,7 @@ Construya ``myStr`` sobre varias líneas concatenadas estas dos cadenas: ``"This
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/concatenating-strings-with-the-plus-equals-operator.js)
 
+<a name=""></a> 
 ### Constructing Strings with Variables
 
 A veces necesitarás construir un string, estilo Mad Libs. Al usar el operador de concatenación (+), puede insertar una o más variables en una cadena que está construyendo.
@@ -459,6 +498,7 @@ Establezca ``myName`` en una cadena igual a su nombre y cree ``myStr`` con ``myN
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/constructing-strings-with-variables.js)
 
+<a name=""></a> 
 ### Appending Variables to Strings
 
 Así como podemos construir una cadena sobre múltiples líneas a partir de literales de cadena, también podemos agregar variables a una cadena usando el operador más igual a (+=).
@@ -475,6 +515,7 @@ Establezca ``someAdjective`` y añádalo a ``myStr`` usando el operador ``+=``.
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/appending-variables-to-strings.js).
 
+<a name=""></a> 
 ### Find the Length of a String
 
 Puede encontrar la longitud de un valor de string escribiendo ``.length`` después de la variable de cadena o literal de cadena.
@@ -487,6 +528,7 @@ Use la propiedad .length para contar la cantidad de caracteres en la variable la
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/find-the-length-of-a-string.js)
 
+<a name=""></a> 
 ### Use Bracket Notation to Find the First Character in a String
 
 La notación de corchetes es una forma e obtener un carácter en un índice específico dentro de una cadena.
@@ -499,6 +541,7 @@ Use la notación de corchetes para encontrar el primer carácter en la variable 
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/use-bracket-notation-to-find-the-first-character-in-a-string.js)
 
+<a name=""></a> 
 ### Understand String Immutability
 
 En JavaScript, los valores de string son inmutables, lo que significa que no pueden modificarse una vez creados.
@@ -520,6 +563,7 @@ Corrija la asignación anterior a myStr para que contenga el valor de cadena de 
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/understand-string-immutability.js)
 
+<a name=""></a> 
 ### Use Bracket Notation to Find the Nth Character in a String
 
 También puede usar la notación de corchetes para obtener el carácter en otras posiciones dentro de una cadena. 
@@ -530,6 +574,7 @@ Intentemos establecer ``thirdLetterOfLastName`` para que sea igual a la tercera 
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/use-bracket-notation-to-find-the-nth-character-in-a-string.js)
 
+<a name=""></a> 
 ### Use Bracket Notation to Find the Last Character in a String
 
 Para obtener la última letra de una cadena, puede restar uno de la longitud de la cadena.
@@ -540,6 +585,7 @@ Use la notación de corchetes para encontrar el último carácter en la variable
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/use-bracket-notation-to-find-the-last-character-in-a-string.js)
 
+<a name=""></a> 
 ### Use Bracket Notation to Find the Nth-to-Last Character in a String
 
 Puede usar el mismo principio que acabamos de utilizar para recuperar el último carácter de una cadena para recuperar el enésimo carácter. 
@@ -550,6 +596,7 @@ Use la notación de corchetes para encontrar el penúltimo carácter en la caden
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/use-bracket-notation-to-find-the-nth-to-last-character-in-a-string.js)
 
+<a name=""></a> 
 ### Word Blanks
 
 Ahora usaremos nuestro conocimiento de cadenas para construir un juego de palabras de estilo "Mad Libs" que llamamos "Word Blanks". Creará una oración de estilo "Fiil in the Blanks".
@@ -569,6 +616,7 @@ También tendrá que tener en cuenta los espacios en su cadena, de modo que la o
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/word-blanks.js)
 
+<a name=""></a> 
 ### Store Multiple Values in one Variable using JavaScript Arrays
 
 Con las variables de matriz de JavaScript, podemos almacenar varios datos en un solo lugar.
@@ -583,6 +631,7 @@ Modifique la nueva matriz myArray para que contenga tanto una cadena como un nú
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/store-multiple-values-in-one-variable-using-javascript-arrays.js)
 
+<a name=""></a> 
 ### Nest one Array within Another Array
 
 También puede anidar matrices dentro de otras matrices, como esta: `` [["Bulls", 23], ["White Sox", 45]]`` . Esto también se llama una matriz multidimensional.
@@ -591,6 +640,7 @@ Cree una matriz anidada llamada myArray.
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/nest-one-array-within-another-array.js)
 
+<a name=""></a> 
 ### Access Array Data with Indexes 
 
 Podemos acceder a los datos dentro de las matrices usando índices.
@@ -610,6 +660,7 @@ Cree una variable llamada myData y configúrela para que sea igual al primer val
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/access-array-data-with-indexes.js)
 
+<a name=""></a> 
 ### Modify Array Data With Indexes
 
 A diferencia de las cadenas, las entradas de las matrices son mutables y se pueden cambiar libremente. 
@@ -629,6 +680,7 @@ Modifique los datos almacenados en el índice 0 de myArray a un valor de 45.
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/modify-array-data-with-indexes.js).
 
+<a name=""></a> 
 ### Access Multi-Dimensional Arrays With Indexes
 
 Una forma de pensar en una matriz multidimensional es como una matriz de matrices Cuando usa paréntesis para acceder a su matriz, el primer conjunto de paréntesis se refiere a las entradas de la matriz más externa (el primer nivel), y cada par adicional de paréntesis se refiere al siguiente nivel de entradas dentro.
@@ -653,6 +705,7 @@ Usando la notación de paréntesis, seleccione un elemento de myArray de modo qu
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/access-multi-dimensional-arrays-with-indexes.js)
 
+<a name=""></a> 
 ### Manipulate Arrays With push()
 
 Una manera fácil de agregar datos al final de una matriz es a través de la función ``push()``. ``.push() toma uno o más parámetros y los "empuja" al final de la matriz.
@@ -667,6 +720,7 @@ Empuje ["dog", 3] al final de la variable myArray.
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/manipulate-arrays-with-push.js)
 
+<a name=""></a> 
 ### Manipulate Arrays With pop()Passed
 
 Otra forma de cambiar los datos en una matriz es con la función ``.pop()``.
@@ -686,6 +740,7 @@ Use la función .pop() para eliminar el último elemento de myArray, asignando e
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/manipulate-arrays-with-pop.js)
 
+<a name=""></a> 
 ### Manipulate Arrays With shift()
 
 ``pop()`` siempre elimina el último elemento de una matriz. ¿Qué pasa si quieres eliminar el primero?. Ahí es donde entra en juego ``.shift()``. Funciona igual que .pop(), excepto que elimina el primer elemento en lugar del último.
@@ -694,6 +749,7 @@ Use la función ``.shift()`` para eliminar el primer elemento de myArray, asigna
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/manipulate-arrays-with-shift.js)
 
+<a name=""></a> 
 ### Manipulate Arrays With unshift()
 
 No solo puede desplazar elementos fuera del comienzo de una matriz, sino que también puede desplazar elemento al comienzo de una matriz, es decir agregar elementos delante de la matriz.
@@ -704,6 +760,7 @@ Agregue ["Paul",35] al comienzo de la variable myArray usando unshift().
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/manipulate-arrays-with-unshift.js)
 
+<a name=""></a> 
 ### Shopping List
 
 Cree una lista de compras en la variable, myList. La lista debe ser una matriz multidimensional que contenga varias sub-matrices.
@@ -716,6 +773,7 @@ Debe haber al menos 5 sub-matrices en la lista.
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/shopping-list.js)
 
+<a name=""></a> 
 ### Write Reusable JavaScript with Functions
 
 En JavaScript, podemos dividir nuestro código en partes reutilizables llamas funciones. Aquí hay un ejemplo de una función:
@@ -732,6 +790,7 @@ Puede llamar o invocar esta función utilizando su nombre seguido de paréntesis
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/write-reusable-javascript-with-functions.js)
 
+<a name=""></a> 
 ### Passing Values to Functions with Arguments
 
 Los parámetros son variables que actúan como marcadores de posición para los valores que se deben ingresar a una función cuando se llama. Cuando se define una función, generalmente se define junto con uno o más parámetros. Los valores reales que se ingresan o pasan en un función se conocen como __argumentos__.
@@ -750,6 +809,7 @@ Entonces podemos llamar a testFun, testFun("Hello", "World"). Hemos pasado dos a
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/passing-values-to-functions-with-arguments.js)
 
+<a name=""></a> 
 ### Global Scope and Functions
 
 En JavaScript, el alcance se refiere a la visibilidad de las variables. Las variables que se definen fuera de un bloque de funciones tienen alcance global. Esto significa que se pueden ver en todas partes en su código JavaScript.
@@ -761,6 +821,7 @@ Inicialízalo con un valor de 10. Dentro de la función fun1, asigne 5 a oopsGlo
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/global-scope-and-functions.js)
 
+<a name=""></a> 
 ### Local Scope and Functions
 
 Las variables que se declaran dentro de una función, así como los parámetros de la función tienen alcance local. Eso significa que solo son visibles dentro de esa función.
@@ -782,6 +843,7 @@ Declare una variable local myVar dentro de myLocalScope. Ejecute las pruebas y l
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/local-scope-and-functions.js)
 
+<a name=""></a> 
 ### Global vs. Local Scope in Functions
 
 Es posible tener variables locales y globales con el mismo nombre. Cuando hace esto, la variable local tiene prioridad sobre la variable global.
@@ -802,6 +864,7 @@ Agregue una variable local a la función myOutfit para anular el valor de outsid
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/global-vs.-local-scope-in-functions.js)
 
+<a name=""></a> 
 ### Return a Value from a Function with Return
 
 Podemos pasar valores a una función con argumentos. Puede usar una declaración de devolución para devolver un valor de una función.
@@ -820,6 +883,7 @@ Cree una función timesFive que acepte un argumento, lo multiplique por 5 y devu
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/return-a-value-from-a-function-with-return.js)
 
+<a name=""></a> 
 ### Understanding Undefined Value returned from a Function
 
 Una función puede incluir la declaración de devolución, pero no es necesario. En el caso de que la función no tenga una declaración de devolución, cuando la llama, la función procesa el código interno pero el valor devuelto no está definido.
@@ -839,6 +903,7 @@ Cree una función addFive sin ningún argumento. Esta función agrega 5 a la var
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/understanding-undefined-value-returned-from-a-function.js)
 
+<a name=""></a> 
 ### Assignment with a Returned Value
 
 Si recuerda de nuestra discusión sobre Storing Values with the Assignment Operator, todo a la derecha del signo igual se resuelve antes de asignar el valor. Esto significa que podemos tomar el valor de retorno de un función y asignarlo a una variable. 
@@ -853,6 +918,7 @@ Llama a la función processArg con un argumento de 7 y asigne su valor de retorn
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/assignment-with-a-returned-value.js)
 
+<a name=""></a> 
 ### Stand in Line
 
 En informática, una cola es una estructura de datos donde los elementos se mantienen en orden. Se pueden agregar nuevos elementos en la parte posterior de la col y los elementos antiguos se eliminan del frente de la cola. 
@@ -864,6 +930,7 @@ La función nextInLine debería devolver el elemento que se eliminó.
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/stand-in-line.js)
 
+<a name=""></a> 
 ### Understanding Boolean Values 
 
 Otro tipo de datos es el booleano. Los booleanos solo pueden ser uno de dos valores, ``true`` o ``false``. Básicamente son pequeños interruptores de encendido y apagado, donde verdadero está encendido y falso es apagado. Estos dos estados son mutuamente excluyentes.
@@ -874,6 +941,7 @@ Modifique la función welcomeToBooleans para que devuelva verdadero en lugar de 
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/understanding-boolean-values.js)
 
+<a name=""></a> 
 ### Use Conditional Logic with If Statements
 
 Las declaraciones ``if`` se utilizan para tomar decisiones en el código. La palabra clave ``if`` le dice a JavaScript que ejecute el código entre llaves bajo ciertas condiciones, definidas entre paréntesis. Estas condiciones se conocen como condicionales booleanas y solo pueden ser verdaderas o falsas.
@@ -906,6 +974,7 @@ Cree una instrucción if dentro de la función para devolver ``"Yes, that was tr
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/use-conditional-logic-with-if-statements.js)
 
+<a name=""></a> 
 ### Comparison with the Equality Operator
 
  Hay muchos operadores de comparación en JavaScript. Todos estos operadores devuelven un valor booleano true o false.
@@ -934,6 +1003,7 @@ Agregue el operador de igualdad a la línea indicada para que la función devuel
 
 El código con la función se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/comparison-with-the-equality-operator.js)
 
+<a name=""></a> 
 ### Comparison with the Strict Equality Operator
 
 La igualdad estricta (``===``) es la contraparte del operador de igualdad ==. Sin embargo, a diferencia del operador de igualdad, que intenta convertir ambos valores en comparación con un tipo común, el operador de igualdad estricta no realiza una conversión de tipo.
@@ -952,6 +1022,7 @@ Use el operador de igualdad estricta en  la instrucción if para que la función
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/comparison-with-the-strict-equality-operator.js)
 
+<a name=""></a> 
 ### Practice comparing different values
 
 En los últimos dos desafíos aprendimos sobre el operador de igualdad (==) y el operador de igualdad estricta (===). Hagamos una revisión rápida y practiquemos el uso de estos operadores un poco más.
@@ -975,6 +1046,7 @@ La función compareEquality en el editor compara dos valores usando el operador 
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/practice-comparing-different-values.js)
 
+<a name=""></a> 
 ### Comparison with the Inequality Operator
 
 El operador de desigualdad (``!=``) es lo opuesto al operador de igualdad. Significa, no es igual y devuelve falso donde la igual devolvería verdadero y viceversa. Al igual que el operador de igualdad, el operador de desigualdad convertirá tipos de datos de valores al comparar.
@@ -992,6 +1064,7 @@ Agregue el operador de desigualdad != en la instrucción if para que la función
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/comparison-with-the-inequality-operator.js)
 
+<a name=""></a> 
 ### Comparison with the Strict Inequality Operator
 
 El operador de desigualdad estricta ``!==`` es el opuesto lógico del operador de igualdad estricta. Significa , estrictamente no igual, y devuelve falso donde la igualdad estricta devolvería verdadero y viceversa. La desigualdad estricta no convertirá los tipos de datos.
@@ -1005,6 +1078,7 @@ Agregue el operador de desigualdad estricta a la instrucción if para que la fun
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/comparison-with-the-inequality-operator.js)
 
+<a name=""></a> 
 ### Comparison with the Greater Than Operator
 
 El operador mayor que ``>`` compara los valores de dos números. Si el número a la izquierda es mayor que el número a la derecha, devuelve verdadero. De lo contrario, devuelve falso.
@@ -1023,6 +1097,7 @@ Agregue el operador mayor que a las líneas indicadas para que las declaraciones
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/comparison-with-the-greater-than-operator.js)
 
+<a name=""></a> 
 ### Comparison with the Greater Than Or Equal To Operator
 
 El operador mayor o igual que ``>=`` compara los valores de dos números. Si el número a la izquierda es mayor o igual que el número a la derecha, devuelve verdadero. De lo contrario, devuelve falso.
@@ -1041,6 +1116,7 @@ Agregue el operador mayor o igual que a las líneas indicadas para que las decla
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/comparison-with-the-greater-than-or-equal-to-operator.js)
 
+<a name=""></a> 
 ### Comparison with the Less Than Operator
 
 El operador menor que ``<`` compara los valores de dos números. Si el número a la izquierda es menor que el número a la derecha, devuelve verdadero. De lo contrario, devuelve falso. Al igual que el operador de igualdad, menos que el operador convierte los tipos de datos al comparar.
@@ -1058,6 +1134,7 @@ Agregue el operador menor que a las líneas indicadas para que las declaraciones
 
 El código con la solución se encuentra aquí: [Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/comparison-with-the-less-than-operator.js)
 
+<a name=""></a> 
 ### Comparison with the Less Than Or Equal To Operator
 
 El operador menor o igual que ``<=`` compara valores de dos números. Si el número a la izquierda es menor o igual que el número a la derecha, devuelve verdadero. Si el número de la izquierda es mayor que el número de la derecha, devuelve falso. Al igual que el operador de igualdad, menor o igual que convierte los tipos de datos. 
@@ -1075,6 +1152,7 @@ Agregue el operador menor o igual a las líneas indicadas para que las declaraci
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/comparison-with-the-less-than-or-equal-to-operator.js)
 
+<a name=""></a> 
 ### Comparisons with the Logical And Operator
 
 A veces necesitará probar más de una cosa a la vez. El operador lógico ``&&`` devuelve verdadero si y solo si los operandos a la izquierda y derecha son verdaderos.
@@ -1101,6 +1179,7 @@ Reemplace las dos declaraciones if con una declaración, utilizando el operador 
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/comparisons-with-the-logical-and-operator.js)
 
+<a name=""></a> 
 ### Comparisons with the Logical Or Operator
 
 El operador lógico or ``||`` devuelve verdadero si cualquiera de los operandos es verdadero. De lo contrario, devuelve falso.
@@ -1132,6 +1211,7 @@ Combine las dos declaraciones if en una declaración que devuelve "Outside" si v
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/comparisons-with-the-logical-or-operator.js)
 
+<a name=""></a> 
 ### Introducing Else Statements
 
 Cuando una condición para una instrucción if es verdadera, se ejecuta el bloque de código que le sigue. ¿Qué pasa cuando esa condición es falsa? Normalmente else, se puede ejecutar un bloque de código alternativo.
@@ -1147,6 +1227,7 @@ Combine las declaraciones if en una sola declaración if/else.
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/introducing-else-statements.js)
 
+<a name=""></a> 
 ### Introducing Else If Statements
 
 Si tienes varias condiciones que deben abordarse, puede encadenar declaraciones if junto con declaraciones else if.
@@ -1164,6 +1245,7 @@ Convierta la lógica para usar declaraciones else if.
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/introducing-else-if-statements.js) 
 
+<a name=""></a> 
 ### Logical Order in If Else Statements
 
 El orden es importante en las declaraciones if, else if.
@@ -1210,6 +1292,7 @@ Cambie el orden de la lógica en la función para que devuelva las declaraciones
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/logical-order-in-if-else-statements.js)
 
+<a name=""></a> 
 ### Chaining If Else Statements
 
 Las declaraciones if/else se pueden encadenar juntas para una lógica compleja. Aquí hay un pseudocódigo de múltiples if /else if encadenadas:
@@ -1240,6 +1323,7 @@ Escriba declaraciones if / else if encadenadas para cumplir las siguientes condi
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/chaining-if-else-statements.js)
 
+<a name=""></a> 
 ### Golf Code
 
 En el juego golf, cada hoyo tiene un par, lo que significa el número promedio de golpes que se espera que haga un golfista para hundir la pelota en un hoyo para completar el juego. Dependiendo de qué tan arriba o abajo estén los strokes hay un apodo diferente.
@@ -1262,6 +1346,7 @@ par y strokes siempre serán números positivos. Hemos agregado una variedad de 
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/golf-code.js)
 
+<a name=""></a> 
 ### Selecting from Many Options with Switch Statements
 
 Si tiene muchas opciones para elegir, use una declaración de cambio. Una instrucción switch prueba un valor y puede tener muchas instrucciones de caso que definen varios valores posibles. Las declaraciones se ejecutan desde el primer ``case`` coincidente hasta que se encuentra el ``break``.
@@ -1292,6 +1377,7 @@ Escriba una declaración de cambio que pruebe val y establezca la respuesta para
 
 El código con la solución se encuentra aquí: [Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/selecting-from-many-options-with-switch-statements.js)
 
+<a name=""></a> 
 ### Adding a Default Option in Switch Statements
 
 En una declaración ``switch`` es posible que no pueda especificar todos los valores posibles como declaraciones. En su lugar, puede agregar la declaración predeterminada que se ejecutará si no se encuentran declaraciones de casos coincidentes. Piense en ello como la última declaración else en un cadena if / else.
@@ -1325,6 +1411,7 @@ default - "stuff"
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/adding-a-default-option-in-switch-statements.js)
 
+<a name=""></a> 
 ### Multiple Identical Options in Switch Statements
 
 Si la declaración break se omite del caso de una declaración de case, las siguientes declaraciones de case se ejecutan hasta que se encuentra un break. Si tiene varias entradas con la misma salida, puede representarlas en una declaración de case como esta:
@@ -1354,6 +1441,7 @@ Nota: Deberá tener una declaración de caso para cada número en el rango.
 
 El código  con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/multiple-identical-options-in-switch-statements.js)
 
+<a name=""></a> 
 ### Replacing If Else Chains with Switch 
 
 Si tiene muchas opciones para elegir, una declaración switch puede ser más fácil de escribir que muchas declaraciones if /else if encadenadas. El siguiente :
@@ -1386,6 +1474,7 @@ Cambie las declaraciones if/else if encadenadas en una declaración switch.
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/replacing-if-else-chains-with-switch.js)
 
+<a name=""></a> 
 ### Returning Boolean Values from Functions
 
 Puede recordar la comparación con el operador de igualdad que todos los operadores de comparación devuelven un valor booleano verdadero o falso.
@@ -1413,6 +1502,7 @@ Arregle la función isLess para eliminar las declaraciones if/else.
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/returning-boolean-values-from-functions.js)
 
+<a name=""></a> 
 ### Return Early Pattern for Functions
 
 Cuando se alcanza una declaración de return, la ejecución de la función actual se detiene y el control vuelve a la ubicación de la llamada.
@@ -1434,7 +1524,7 @@ Modifique la función abTest para que si a o b sea menor que 0, la función sald
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/return-early-pattern-for-functions.js)
 
-
+<a name=""></a> 
 ### Counting Cards
 
 En el juego de casino BlackJack, un jugador puede obtener una ventaja sobre la casa haciendo un seguimiento del número relativo de cartas altas y bajas que quedan en el mazo. Esto se llama conteo de cartas. 
@@ -1465,6 +1555,7 @@ No incluya comillas simples o dobles en la salida.
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/counting-cards.js)
 
+<a name=""></a> 
 ### Build JavaScript Objects
 
 Es posible que haya escuchado el término ``object`` antes. 
@@ -1503,6 +1594,7 @@ Puede establecer estad propiedades de objeto a los valores que desee, siempre qu
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/build-javascript-objects.js)
 
+<a name=""></a> 
 ### Accessing Object Properties with Dot Notation
 
 Hay dos maneras de acceder a las propiedades de un objeto: notación de punto (``.``) y notación de corchetes ``[]``, similar a una matriz.
@@ -1523,6 +1615,7 @@ Lea los valores de propiedad de testObj usando la notación de punto. Establezca
 
 El código con la solución se encuentra aquí: [Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/accessing-object-properties-with-dot-notation.js)
 
+<a name=""></a> 
 ### Accessing Object Properties with Bracket Notation
 
 La segunda forma de acceder a las propiedades de un objeto es la notación de corchetes []. Si la propiedad del objeto al que intenta acceder tiene un espacio en su nombre, deberá usar la notación de corchetes.
@@ -1547,6 +1640,7 @@ Lea los valores de las propiedades "an entree" y "the drink" de testObj usando l
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/accessing-object-properties-with-bracket-notation.js)
 
+<a name=""></a> 
 ### Accessing Object Properties with Variables
 
 Otro uso de la notación de corchetes en los objetos es acceder a una propiedad que se almacena como el valor de una variable. Esto puede ser muy útil para recorrer las propiedades de un objeto o al acceder a una tabla de búsqueda.
@@ -1594,6 +1688,7 @@ var playerNumber = 16;       // Change this Line
 var player = testObj[playerNumber];   // Change this Line
 ```
 
+<a name=""></a> 
 ### Updating Object Properties
 
 Después de haber creado un objeto JavaScript, puede actualizar sus propiedades en cualquier momento al igual que actualizaría cualquier otra variable. Puede usar la notación de punto o corchete para actualizar.
@@ -1620,6 +1715,7 @@ Actualice la propiedad del nombre de myDog. Cambiemos su nombre de "Coder" a "Ha
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/updating-object-properties.js)
 
+<a name=""></a> 
 ### Add New Properties to a JavaScript Object
 
 Puede agregar nuevas propiedades a los objetos JavaScript existentes de la misma manera que los modificaría. 
@@ -1634,6 +1730,7 @@ Agregue una propiedad "bark" a myDog y configúrelo como un sonido de perro, com
 
 El código con la solución se encuentra aquí: [Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/add-new-properties-to-a-javascript-object.js)
 
+<a name=""></a> 
 ### Delete Properties from a JavaScript Object
 
 También podemos eliminar propiedades de objetos como este:
@@ -1644,6 +1741,7 @@ Elimina la propiedad "tails" de myDog. Puede usar la notación de punto o corche
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/delete-properties-from-a-javascript-object.js)
 
+<a name=""></a> 
 ### Using Objects for Lookups
 
 Los objetos pueden considerarse como un almacenamiento de key/value , como un diccionario. Si tiene datos tabulares, puede usar un objeto para "buscar" valores en lugar de una declaración switch o una cadena if/else. Esto es más útil cuando sabe que sus datos de entrada están limitados a un cierto rango.
@@ -1698,6 +1796,7 @@ phoneticLookup("charlie");
 ``` 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/using-objects-for-lookups.js).
 
+<a name=""></a> 
 ### Testing Objects for Properties
 
 A veces es útil verificar si la propiedad de un objeto dado existe o no. Podemos usar el método ``.hasOwnProperty(propname)`` de los objetos para determinar si ese objeto tiene el nombre de propiedad dado ``.hasOwnProperrty()`` devuelve verdadero o falso si se encuentra la propiedad o no.
@@ -1717,7 +1816,7 @@ Modifique la función checkObj para probar myObj para checkProp. Si se encuentra
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/testing-objects-for-properties.js)
 
-
+<a name=""></a> 
 ### Manipulating Complex Objects
 
 A veces es posible que desee almacenar datos en una estructura de datos flexible. Un objeto JavaScript es una forma de manejar datos flexibles. Permiten combinaciones arbitrarias de string, numbers, booleans, arrays, functions y objects.
@@ -1760,6 +1859,7 @@ Agregue un nuevo álbum a la matriz myMusic. Agregue cadenas de artist y title, 
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/manipulating-complex-objects.js)
 
+<a name=""></a> 
 ### Accessing Nested Objects
 
 Se puede acceder a las subpropiedades de los objetos encadenando la notación de punto o paréntesis. 
@@ -1787,6 +1887,7 @@ Acceda al objeto myStorage y asigne el contenido de la propiedad glove box a la 
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/accessing-nested-objects.js)
 
+<a name=""></a> 
 ### Accessing Nested Arrays
 
 Como hemos visto en ejemplos anteriores, los objetos pueden contener tanto objetos anidados como matrices anidadas. De manera similar al acceso a objetos anidados, la notación de parche de matriz se puede encadenar para acceder a matrices anidadas.
@@ -1820,6 +1921,7 @@ Recupere el segundo árbol de la variable myPlants utilizando la notación de pu
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/accessing-nested-arrays.js)
 
+<a name=""></a> 
 ### Record Collection
 
 Te dan un objeto JSON que representa una parte de tu colección de álbumes musicales y número de identificación único como clave. No todos los álbumes tienen información completa.
@@ -1846,6 +1948,7 @@ Emplee el método push.
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/record-collection.js)
 
+<a name=""></a> 
 ### Iterate with JavaScript While Loops
 
 Puede ejecutar el mismo código varias veces utilizando un bucle.
@@ -1869,6 +1972,7 @@ Agreguemos los números del 5 al 0 inclusive en orden descendente a myArray usan
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/iterate-with-javascript-while-loops.js)
 
+<a name=""></a> 
 ### Iterate with JavaScript For Loops
 
 Puede ejecutar el mismo código varias veces utilizando un bucle. 
@@ -1899,6 +2003,7 @@ Use un bucle for para trabajar para insertar los valores del 1 al 5 en myArray.
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/iterate-with-javascript-for-loops.js)
 
+<a name=""></a> 
 ### Iterate Odd Numbers With a For Loop
 
 Para los bucles no tiene que iterar uno a la vez. Al cambiar nuestra expresión final, podemos contar por números pares.
@@ -1917,6 +2022,7 @@ Empuje los números impares del 1 al 9 a myArray usando un bucle for.
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/iterate-odd-numbers-with-a-for-loop.js)
 
+<a name=""></a> 
 ### Count Backwards With a For Loop
 
 Un bucle for también puede contar hacia atrás, siempre que podamos definir las condiciones correctas.
@@ -1938,6 +2044,7 @@ Empuje los números impares del 9 al 1 en myArray usando un bucle for.
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/count-backwards-with-a-for-loop.js)
 
+<a name=""></a> 
 ### Iterate Through an Array with a For Loop
 
 Una tarea común en JavaScript es iterar a través del contenido de una matriz. Una forma de hacerlo es con un bucle for. Este código generará cada elemento de la matríz arr a la consola:
@@ -1954,6 +2061,7 @@ Declare e inicialice una variable ``total`` a cero. Use un bucle for para agrega
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/iterate-through-an-array-with-a-for-loop.js)
 
+<a name=""></a> 
 ### Nesting For Loops
 
 Si tiene una matriz multidimensional, puede usar la misma lógica que el punto de ruta anterior para recorrer tanto la matriz como cualquier matriz secundaria. Aquí hay un ejemplo:
@@ -1974,6 +2082,7 @@ Modifique la función multiplyAll para que multiplique la variable del producto 
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/nesting-for-loops.js).
 
+<a name=""></a> 
 ### Iterate with JavaScript Do...While Loops
 
 El siguiente tipo de bucle que aprenderá se llama bucle ``do ...while``. Se llama un bucle do..while porque primero hará una pasada del código dentro del bucle sin importar qué, y luego continuará ejecutando el bucle mientras la condición especificada se evalúa como verdadera.
@@ -2013,6 +2122,7 @@ Cambie el ciclo while en el código a un ciclo do...while para que el ciclo empu
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/iterate-with-javascript-do...while-loops.js)
 
+<a name=""></a> 
 ### Replace Loops using Recursion
 
 La recursión es el concepto de que una función puede expresarse en términos de sí misma. Para ayudar a comprender esto, comience por pensar en la siguiente tarea, multiplique los elementos de 0 a n inclusive en una matriz para crear el producto de esos elementos. Usando un bucle for, puedes hacer esto:
@@ -2045,6 +2155,7 @@ Escribe una función recursiva, sum(arr, n), que devuelva la sima de los element
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/replace-loops-using-recursion.js)
 
+<a name=""></a> 
 ### Profile Lookup
 
 Tenemos una variedad de objetos que representan a diferentes personas en nuestras lista de contactos.
@@ -2073,6 +2184,7 @@ Cambie randomFraction para devolver un número aleatorio en lugar de devolver 0.
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/generate-random-fractions-with-javascript.js)
 
+<a name=""></a> 
 ### Generate Random Whole Numbers with JavaScript
 
 Es genial que podamos generar números decimales aleatorios, pero es aún más útil si lo usamos par generar números enteros aleatorios.
@@ -2093,6 +2205,7 @@ Use esta técnica para generar y devolver un número entero aleatorio entre 0 y 
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/generate-random-whole-numbers-with-javascript.js)
 
+<a name=""></a> 
 ### Generate Random Whole Numbers within a Range
 
 En lugar de generar un número aleatorio entre cero y un número dado como lo hicimos antes, podemos generar un número aleatorio que se encuentre dentro de un rango de dos números específicos. 
@@ -2107,6 +2220,7 @@ Cree una función llamada randomRange que tome un rango myMin y myMax y devuelva
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/generate-random-whole-numbers-within-a-range.js)
 
+<a name=""></a> 
 ### Use the parseInt Function
 
 La función ``parseInt()`` analiza un string y devuelve un entero. Aquí hay un ejemplo:
@@ -2119,6 +2233,7 @@ Use parseInt() en la función convertToInteger para que  convierta la cadena de 
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/use-the-parseint-function.js)
 
+<a name=""></a> 
 ### Use the parseInt Function with a Radix
 
 La función ``parseInt()`` analiza una cadena y devuelve un entero. Se necesita un segundo argumento para la raíz, que especifica la base del número en la cadena. La raíz puede ser un número entero entre 2 y 36.
@@ -2137,6 +2252,7 @@ Use parseInt() en la función convertToInteger para que convierta un número bin
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/use-the-parseint-function-with-a-radix.js)
 
+<a name=""></a> 
 ### Use the Conditional (Ternary) Operator
 
 El operador condicional, también llamado operador ternario, se puede usar como una expresión if-else de una línea.
@@ -2168,6 +2284,7 @@ Use el operador condicional en la función checkEqual para verificar si dos núm
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/use-the-conditional-ternary-operator.js)
 
+<a name=""></a> 
 ### Use Multiple Conditional (Ternary) Operators
 
 En el desafío anterior, usaste un único operador condicional. También puede encadenarlos para verificar múltiples condiciones. 
@@ -2208,6 +2325,7 @@ Use múltiples operadores condicionales en la función checkSign para verificar 
 
 El código con la función se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/use-multiple-conditional-ternary-operators.js)
 
+<a name=""></a> 
 ### Use Recursion to Create a Countdown
 
 En un desafío anterior, aprendió a usar la recursividad para reemplazar un bucle for. Ahora, veamos una función más compleja que devuelve una matriz de enteros consecutivos que comienzan con 1 hasta el número pasado a la función.
@@ -2235,6 +2353,7 @@ Hemos definido una función llamada countdown con un parámetro n. La función d
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/use-recursion-to-create-a-countdown.js).
 
+<a name=""></a> 
 ### Use Recursion to Create a Range of Numbers
 
 Continuando con el desafío anterior, le brindamos otra oportunidad para crear una función recursiva para resolver un problema.
