@@ -2129,25 +2129,25 @@ La recursión es el concepto de que una función puede expresarse en términos d
 
 ```
   function multiply(arr, n) {
-    var product = arr[0];
-    for (var i = 1; i <= n; i++) {
+    var product = 1;
+    for (var i = 0; i < n; i++) {
         product *= arr[i];
     }
     return product;
   }
 ```
-Sin embargo, observe que ``multiply(arr, n) == multply(arr, n-1) * arr[n]`` Eso significa que puede reescribir multiply en términos de sí mismo y nunca necesitará usar un bucle.
+Sin embargo, observe que ``multiply(arr, n) == multply(arr, n-1) * arr[n-1]`` Eso significa que puede reescribir multiply en términos de sí mismo y nunca necesitará usar un bucle.
 
 ```
   function multiply(arr, n) {
     if (n <= 0) {
-      return arr[0];
+      return 1;
     } else {
-      return multiply(arr, n - 1) * arr[n];
+      return multiply(arr, n - 1) * arr[n - 1];
     }
   }
 ```
-La versión recursiva de multiply se descompone así. En el caso base, donde n<=0, devuelve el resultado, arr[0]. Para valores mayores de n, se llama a sí mismo, pero con n-1. Esa llamada a la función se evalúa de la misma manera, llamando a multiply hasta n=0. En este punto, todas las funciones pueden regresar y multiply original devuelve la respuesta.
+La versión recursiva de multiply se descompone así. En el caso base, donde n<=0, devuelve 1. Para valores mayores de n, se llama a sí mismo, pero con n-1. Esa llamada a la función se evalúa de la misma manera, llamando a multiply hasta n<=0. En este punto, todas las funciones pueden regresar y multiply original devuelve la respuesta.
 
 Nota. Las funciones recursivas deben tener un caso base cuando regresan sin volver a llamar a la función ( en este ejemplo, cuando n<=0), de lo contrario, nunca podrán finalizar la ejecución.
 
