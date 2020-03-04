@@ -117,7 +117,7 @@ __Upcoming Lessons__
 * [Use Recursion to Create a Countdown](#)
 * [Use Recursion to Create a Range of Numbers](#)
 
-<a name="Comment "></a> 
+<a name="Comment"></a> 
 ### Comment Your JavaScript Code
 
 Los comentarios son líneas de código que JavaScript ignorará intencionalmente. Los comentarios son una excelente manera de dejar notas para usted y para otras personas que luego necesitarán averiguar qué hace ese código.
