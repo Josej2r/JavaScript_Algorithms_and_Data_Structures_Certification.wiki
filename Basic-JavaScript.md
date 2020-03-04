@@ -1,11 +1,10 @@
 # Basic JavaScript
-
-<a name=""></a> 
+ 
 ## Introduction to JavaScript
 
 JavaScript es un lenguaje de programación de alto nivel que admiten todos los navegadores web modernos. También es una de las tecnologías principales de la web, junto con HTML y CSS que pueden haber aprendido anteriormente. Esta sección cubrirá conceptos básicos de JavaScript, que van desde variables y aritmética hasta objetos y bucles.
 
-<a name=""></a> 
+<a name="Comment "></a> 
 ### Comment Your JavaScript Code
 
 Los comentarios son líneas de código que JavaScript ignorará intencionalmente. Los comentarios son una excelente manera de dejar notas para usted y para otras personas que luego necesitarán averiguar qué hace ese código.
@@ -32,7 +31,7 @@ Intente crear un comentario de cada tipo.
 
 El código con la solución se encuentra aquí: [Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/comment-your-javascript-code.js)
 
-<a name=""></a> 
+<a name="Variables"></a> 
 ### Declare JavaScript Variables
 
 En informática, los datos son cualquier cosa que sea significativa para la computadora. JavaScript proporciona siete tipos de datos diferentes que son ``undefined``, ``null``, `` boolean``, ``string``, `` symbol``, ``number`` y ``object``.
@@ -53,7 +52,7 @@ Use la palabra var, para crear una variable llamada myName.
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/declare-javascript-variables.js)
 
-<a name=""></a> 
+<a name="Storing "></a> 
 ### Storing Values with the Assignment Operator
 
 En JavaScript, puede almacenar un valor en una variable con el operador de asignación (=).
@@ -74,6 +73,7 @@ Asigne el valor 7 a la variable a y luego asigne el contenido de a a la variable
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/storing-values-with-the-assignment-operator.js)
 
+<a name="Initializing "></a>
 ### Initializing Variables with the Assignment Operator
 
 Es común inicializar una variable a un valor inicial en la misma línea que se declara.
@@ -86,7 +86,7 @@ Defina una variable a con un var e inicialícela en un valor de 9.
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/initializing-variables-with-the-assignment-operator.js)
 
-<a name=""></a> 
+<a name="Uninitialized "></a> 
 ### Understanding Uninitialized Variables
 
 Cuando se declaran las variables de JavaScript, tienen un valor inicial de ``undefined``. Si realiza una operación matemática en una variable undifined, su resultado será ``Nan``, que significa, Not a Number. Si concatena un string con una variable undefined, obtendrá un string "undefined".
@@ -95,7 +95,7 @@ Inicialice las tres variables a, b y c, con 5, 10 y "I am a" respectivamente par
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/understanding-uninitialized-variables.js)
 
-<a name=""></a> 
+<a name="Sensitivity "></a> 
 ### Understanding Case Sensitivity in Variables
 
 En JavaScript, todas las variables y nombres de funciones distinguen entre mayúsculas y minúsculas. Esto significa que la capitalización importa.
@@ -118,8 +118,8 @@ Modifique las declaraciones y asignaciones existentes para que sus nombres usen 
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/understanding-case-sensitivity-in-variables.js)
 
-<a name=""></a> 
-### Add Two Numbers with JavaScriptPassed
+<a name="JavaScriptPassed"></a> 
+### Add Two Numbers with JavaScript
 
 ``Number`` es un tipo de datos en JavaScript que representa datos numéricos.
 
@@ -136,7 +136,7 @@ Cambie el 0 para que la suma sea igual a 20.
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/add-two-numbers-with-javascript.js)
 
-<a name=""></a> 
+<a name="Subtract "></a> 
 ### Subtract One Number from Another with JavaScript
 
 También podemos restar un número de otro. JavaScript usa el símbolo ``-`` para la resta.
@@ -151,7 +151,7 @@ Cambie el 0 para que la diferencia sea 12.
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/subtract-one-number-from-another-with-javascript.js)
 
 
-<a name=""></a> 
+<a name="Multiply "></a> 
 ### Multiply Two Numbers with JavaScript
 
 También podemos multiplicar un número por otro. JavaScript usa el símbolo ``*`` para la multiplicación de dos números.
@@ -166,7 +166,7 @@ Cambie el 0 para que el producto sea 80.
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/multiply-two-numbers-with-javascript.js)
 
 
-<a name=""></a> 
+<a name="Divide "></a> 
 ### Divide One Number by Another with JavaScriptPassed
 
 También podemos dividir un número por otro. JavaScript usa el símbolo ``/`` para la división.
@@ -181,7 +181,7 @@ Cambie el 0 para que ``quotient`` sea igual a 2.
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/divide-one-number-by-another-with-javascript.js)
 
 
-<a name=""></a> 
+<a name="Increment "></a> 
 ### Increment a Number with JavaScript
 
 Puedes incrementar o agregar fácilmente uno a una variable con el operador ``++``.
@@ -199,7 +199,7 @@ Cambie el código para usar el operador ++ en myVar.
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/increment-a-number-with-javascript.js)
 
 
-<a name=""></a> 
+<a name="Decrement "></a> 
 ### Decrement a Number with JavaScript
 
 Puede decrementar o disminuir fácilmente una variable en uno con el operador ``--``.
@@ -217,8 +217,8 @@ Cambie el código para usar el operador -- en myVar.
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/decrement-a-number-with-javascript.js)
 
 
-<a name=""></a> 
-### Create Decimal Numbers with JavaScriptPassed
+<a name="Create "></a> 
+### Create Decimal Numbers with JavaScript
 
 También podemos almacenar números decimales en variables. Los números decimales a veces se denominan números reales se pueden representar con precisión en como flotante. Esto puede conducir a errores de redondeo.
 
@@ -229,7 +229,7 @@ Cree una variable ``myDecimal`` y asígnele un valor decimal con una parte fracc
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/create-decimal-numbers-with-javascript.js)
 
 
-<a name=""></a> 
+<a name="Multiply "></a> 
 ### Multiply Two Decimals with JavaScript
 
 En JavaScript, también puede realizar cálculos con números decimales, al igual que los números enteros.
@@ -241,8 +241,8 @@ Cambie 0.0 para que el producto sea igual a 5.0.
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/multiply-two-decimals-with-javascript.js)
 
 
-<a name=""></a> 
-### Divide One Decimal by Another with JavaScriptPassed
+<a name="Divide_One"></a> 
+### Divide One Decimal by Another with JavaScript
 
 Ahora dividamos un decimal por otro.
 
@@ -251,7 +251,7 @@ Cambia 0.0 para que el cociente sea igual a 2.2.
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/divide-one-decimal-by-another-with-javascript.js)
 
 
-<a name=""></a> 
+<a name="Finding "></a> 
 ### Finding a Remainder in JavaScript
 
 El operador ``%`` da el resto de la división entre dos números.
@@ -282,7 +282,7 @@ Establezca el ``remainder`` igual al resto de 11 dividido por 3 utilizando el op
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/finding-a-remainder-in-javascript.js)
 
 
-<a name=""></a> 
+<a name="Augmented_Addition"></a> 
 ### Compound Assignment With Augmented Addition
 
 En programación, es común usar asignaciones para modificar el contenido de una variable. Recuerde que todo a la derecha del signo igual se evalúa primero, por lo que podemos decir:
@@ -305,7 +305,7 @@ Convierta las asignaciones para a, b y c para usar el operador +=.
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/compound-assignment-with-augmented-addition.js)
 
 
-<a name=""></a> 
+<a name="Augmented_Subtraction"></a> 
 ### Compound Assignment With Augmented Subtraction
 
 Al igual que el operador ``+=``, ``-=`` resta un número de una variable.
@@ -323,7 +323,7 @@ Convierte las asignaciones para a, b y c para usar el operador -=.
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/compound-assignment-with-augmented-subtraction.js)
 
 
-<a name=""></a> 
+<a name="Augmented_Multiplication"></a> 
 ### Compound Assignment With Augmented Multiplication
 
 El operador ``*=`` multiplica una variable por un número.
@@ -339,7 +339,7 @@ Convierte las asignaciones para a, b y c para usar el operador ``*=``.
 El código con las solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/compound-assignment-with-augmented-multiplication.js)
 
 
-<a name=""></a> 
+<a name="Augmented_Division"></a> 
 ### Compound Assignment With Augmented Division
 
 El operador ``/=`` divide una variable por otro número.
@@ -355,7 +355,7 @@ Convierta las asignaciones para a, b y c para usar el operador /=.
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/compound-assignment-with-augmented-division.js)
 
 
-<a name=""></a> 
+<a name="Declare "></a> 
 ### Declare String Variables
 
 Anteriormente hemos usado el código:
@@ -369,7 +369,7 @@ Cree dos nuevas variables de cadena: myFirstName y myLastName y asígneles los v
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/declare-string-variables.js)
 
 
-<a name=""></a> 
+<a name="Escaping "></a> 
 ### Escaping Literal Quotes in Strings
 
 Cuando define un string, debe comenzar y terminar con una comilla simple o doble. ¿qué sucede cuando necesita una comilla de forma literal `'`o ``"`` dentro de su cadena?
@@ -387,7 +387,7 @@ Use las barras invertidas para asignar una cadena a la variable myStr de modo qu
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/escaping-literal-quotes-in-strings.js)
 
 
-<a name=""></a> 
+<a name="Quoting "></a> 
 ### Quoting Strings with Single Quotes
 
 Los valores de String en JavaScript pueden escribirse con comillas simples o dobles, siempre que comience y termine con el mismo tipo de comillas. A diferencia de otros lenguajes de programación, las comillas simples y dobles funcionan igual en JavaScript.
@@ -418,7 +418,7 @@ En este momento, la etiqueta ``<a>`` en la cadena usa comillas dobles en todas p
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/quoting-strings-with-single-quotes.js)
 
 
-<a name=""></a> 
+<a name="Escape "></a> 
 ### Escape Sequences in Strings
 
 Las citas no son los únicos caracteres que se pueden escapar dentro de una cadena. Hay dos razones para usar caracteres de escape:
@@ -459,7 +459,7 @@ Aquí está el texto con las secuencias de escape escritas.
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/escape-sequences-in-strings.js)
 
 
-<a name=""></a> 
+<a name="Concatenating _Plus "></a> 
 ### Concatenating Strings with Plus Operator
 
 En JavaScript, cuando el operador ``+`` se usa con un valor de cadena, se llama operador de concatenación. Puede construir una nueva cadena a partir de otras cadenas concatenándolas juntas.
@@ -477,7 +477,7 @@ Construya ``myStr`` a partir de las cadenas ``"This is the start. "`` y ``"This 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/concatenating-strings-with-plus-operator.js)
 
 
-<a name=""></a> 
+<a name="Concatenating_Equals "></a> 
 ### Concatenating Strings with the Plus Equals Operator
 
 También podemos usar el operador ``+=`` para concatenar una cadena al final de una variable de cadena existente. Esto puede ser muy útil para romper una cadena larga en varias líneas.
@@ -489,7 +489,7 @@ Construya ``myStr`` sobre varias líneas concatenadas estas dos cadenas: ``"This
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/concatenating-strings-with-the-plus-equals-operator.js)
 
-<a name=""></a> 
+<a name="Constructing "></a> 
 ### Constructing Strings with Variables
 
 A veces necesitarás construir un string, estilo Mad Libs. Al usar el operador de concatenación (+), puede insertar una o más variables en una cadena que está construyendo.
@@ -498,7 +498,7 @@ Establezca ``myName`` en una cadena igual a su nombre y cree ``myStr`` con ``myN
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/constructing-strings-with-variables.js)
 
-<a name=""></a> 
+<a name="Appending "></a> 
 ### Appending Variables to Strings
 
 Así como podemos construir una cadena sobre múltiples líneas a partir de literales de cadena, también podemos agregar variables a una cadena usando el operador más igual a (+=).
@@ -515,7 +515,7 @@ Establezca ``someAdjective`` y añádalo a ``myStr`` usando el operador ``+=``.
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/appending-variables-to-strings.js).
 
-<a name=""></a> 
+<a name="Length "></a> 
 ### Find the Length of a String
 
 Puede encontrar la longitud de un valor de string escribiendo ``.length`` después de la variable de cadena o literal de cadena.
@@ -528,7 +528,7 @@ Use la propiedad .length para contar la cantidad de caracteres en la variable la
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/find-the-length-of-a-string.js)
 
-<a name=""></a> 
+<a name="Bracket_Notation"></a> 
 ### Use Bracket Notation to Find the First Character in a String
 
 La notación de corchetes es una forma e obtener un carácter en un índice específico dentro de una cadena.
@@ -541,7 +541,7 @@ Use la notación de corchetes para encontrar el primer carácter en la variable 
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/use-bracket-notation-to-find-the-first-character-in-a-string.js)
 
-<a name=""></a> 
+<a name="Immutability"></a> 
 ### Understand String Immutability
 
 En JavaScript, los valores de string son inmutables, lo que significa que no pueden modificarse una vez creados.
@@ -563,7 +563,7 @@ Corrija la asignación anterior a myStr para que contenga el valor de cadena de 
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/understand-string-immutability.js)
 
-<a name=""></a> 
+<a name="Find_the_Nth"></a> 
 ### Use Bracket Notation to Find the Nth Character in a String
 
 También puede usar la notación de corchetes para obtener el carácter en otras posiciones dentro de una cadena. 
