@@ -55,7 +55,7 @@ __Upcoming Lessons__
 <a name="Explore_diff"></a>
 ### Explore Differences Between the var and let Keywords
 
-Uno de los mayores problemas al declarar variables con la palabra clave ``var`` es que puede sobrescribir las declaraciones de variables sin un erro.
+Uno de los mayores problemas al declarar variables con la palabra clave ``var`` es que puede sobrescribir las declaraciones de variables sin un error.
 
 ```
 var camper = 'James';
