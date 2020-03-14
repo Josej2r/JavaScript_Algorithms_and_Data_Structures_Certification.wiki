@@ -90,28 +90,28 @@ Compruebe si una cadena (primer argumento,str) termina con la cadena de destino 
 
 Este desafío se puede resolver con el método ``.endWith()`` , que se introdujo en ES2015. Pero para el propósito de este desafío, nos gustaría que utilice uno de los métodos de subcadena de JavaScript.
 
-El código con la solución se encuentra aquí:[Download]()
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_Algorithm_Scripting/confirm-the-ending.js)
 
 <a name="repeat_strr"></a>
 ### Repeat a String Repeat a String
 
 Repita una cadena dada str (primer argumento) para num veces (segundo argumento). Devuelve una cadena vacía sin num no es un número positivo.
 
-El código con la solución se encuentra aquí:[Download]()
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_Algorithm_Scripting/repeat-a-string-repeat-a-string.js)
 
 <a name="truncate_str"></a>
 ### Truncate a String
 
 Truncar una cadena (primer argumento) si es más larga que la longitud máxima de cadena dada (segundo argumento). Devuelve la cadena truncada con un ``...`` final.
 
-El código con la solución se encuentra aquí:[Download]()
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_Algorithm_Scripting/truncate-a-string.js)
 
 <a name="finder_keep"></a>
 ### Finders Keepers
 
 Crear una función que mire a través de una matriz (primer argumento) y devuelva el primer elemento de la matriz que pasa una prueba de verdad (segundo argumento). Si ningún elemento pasa la prueba, regrese undefined.
 
-El código con la solución se encuentra aquí:[Download]()
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_Algorithm_Scripting/finders-keepers.js)
 
 <a name="Boo_who"></a>
 ### Boo who
@@ -120,7 +120,7 @@ Comprueba si un valor se clasifica como una primitiva booleana. Devuelve true o 
 
 Las primitivas booleanas son true o false.
 
-El código con la solución se encuentra aquí:[Download]()
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_Algorithm_Scripting/boo-who.js)
 
 <a name="title_case"></a>
 ### Title Case a Sentence
