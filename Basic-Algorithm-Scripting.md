@@ -129,7 +129,7 @@ Devuelve la cadena provista con la primera letra de cada palabra en mayúscula. 
 
 A los efectos de este ejercicio, también debe capitalizar palabras de conexión como "the" y "of".
 
-El código con la solución se encuentra aquí:[Dowloand]()
+El código con la solución se encuentra aquí:[Dowloand](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_Algorithm_Scripting/title-case-a-sentence.js)
 
 <a name="slice_splice"></a>
 ### Slice and Splice
@@ -140,7 +140,7 @@ Comience insertando elementos en el índice n de la segunda matriz.
 
 Devuelva la matriz resultante. Las matrices de entrada deben permanecer iguales después de que se ejecute la función.
 
-El código con la solución se encuentra aquí:[Download]()
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_Algorithm_Scripting/slice-and-splice.js)
 
 <a name="falsy"></a>
 ### Falsy Bouncer
@@ -151,7 +151,7 @@ Los valores falsy en JavaScript son ``false``, ``null``, ``0``, ``" "``,, ``unde
 
 Sugerencia: intente convertir cada valor a un valor booleeano.
 
-El código con la solución se encuentra aquí:[Download]()
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_Algorithm_Scripting/falsy-bouncer.js)
 
 <a name="where_belong"></a>
 ### Where do I Belong
@@ -162,7 +162,7 @@ Por ejemplo, ``getIndexToIns([1,2,3,4], 1.5)`` debería devolver 1, porque es ma
 
 Del mismo modo, getIndexToIns ([20,3,5], 19) debería devolver 2 porque una vez que se hay ordenado la matriz, se verá como  [3,5,20] y 19 es menor que 20 (índice 2) y mayor que 5 (índice 1).
 
-El código con la solución se encuentra aquí:[Download]()
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_Algorithm_Scripting/where-do-i-belong.js)
 
 <a name="mutations"></a>
 ### Mutations
