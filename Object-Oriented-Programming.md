@@ -466,7 +466,7 @@ let duck = new Bird("Donald");
 Bird.prototype.isPrototypeOf(duck);
 // returns true
 
-``
+```
 Use ``isPrototypeOf`` para verificar el prototipo de beagle.
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_OO_Programming/understand-where-an-objects-prototype-comes-from.js)
