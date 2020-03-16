@@ -495,8 +495,8 @@ Object.prototype.isPrototypeOf(Bird.prototype);
 
 ```
 let duck = new Bird("Donald");
-duck.hasOwnProperty("name"); // => truev
-``
+duck.hasOwnProperty("name"); // => true
+```
 
 El método ``hasOwnProperty`` se define en Object.prototype, al que se puede acceder mediante Bird.prototype, al que luego se puede acceder por duck. Este es un ejemplo del prototype  chain. En esta prototype chain, Bird es el supertype para duck, mientras que el duck es el subtype. Object es un supertype para Bird y duck. Object es un supertype para todos los objetos en JavaScript. Por lo tanto, cualquier objeto puede usar el método ``hasOwnProperty``.
 
