@@ -175,12 +175,12 @@ Los argumentos  ["hello", "hey"] deberían devolver falso porque la cadena "hell
 
 Por último, ["Alien", "line"], debería devolver true porque todas las letras en "line" están presentes en "Alien".
 
-El código con la solución se encuentra aquí:[Download]()
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_Algorithm_Scripting/mutations.js)
 
 <a name="chunky_monkey"></a>
 ### Chunky Monkey
 
 Escriba una función que divida una matriz (primer argumento) en grupos de la longitud del size(segundo argumento) y los devuelva como una matriz bidimensional.
 
-El código con la solución se encuentra aquí:[Download]()
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_Algorithm_Scripting/chunky-monkey.js)
 
