@@ -128,7 +128,7 @@ Modifique el método dog.sayLegs para eliminar cualquier referencia a dog. Use e
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_OO_Programming/make-code-more-reusable-with-the-this-keyword.js)
 
-<a name"Constr_funct"></a>
+<a name="Constr_funct"></a>
 ### Define a Constructor Function
 
 Los constructores son funciones que crean nuevos objetos. Definen propiedades y comportamientos que pertenecerán al nuevo objeto. Piense en ellos como una plantilla para la creación de nuevos objetos.
