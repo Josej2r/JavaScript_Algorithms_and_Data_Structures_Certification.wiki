@@ -186,7 +186,7 @@ Asigne el valor 7 a la variable a y luego asigne el contenido de a a la variable
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/storing-values-with-the-assignment-operator.js)
 
-<a name="Initializing "></a>
+<a name="Initializing"></a>
 ### Initializing Variables with the Assignment Operator
 
 Es común inicializar una variable a un valor inicial en la misma línea que se declara.
