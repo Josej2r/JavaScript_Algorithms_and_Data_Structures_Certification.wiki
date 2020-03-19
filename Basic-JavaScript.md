@@ -886,7 +886,7 @@ Debe haber al menos 5 sub-matrices en la lista.
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/shopping-list.js)
 
-<a name="Reusable "></a> 
+<a name="Reusable"></a> 
 ### Write Reusable JavaScript with Functions
 
 En JavaScript, podemos dividir nuestro código en partes reutilizables llamas funciones. Aquí hay un ejemplo de una función:
