@@ -199,7 +199,7 @@ Defina una variable a con un var e inicialícela en un valor de 9.
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/initializing-variables-with-the-assignment-operator.js)
 
-<a name="Uninitialized "></a> 
+<a name="Uninitialized"></a> 
 ### Understanding Uninitialized Variables
 
 Cuando se declaran las variables de JavaScript, tienen un valor inicial de ``undefined``. Si realiza una operación matemática en una variable undifined, su resultado será ``Nan``, que significa, Not a Number. Si concatena un string con una variable undefined, obtendrá un string "undefined".
@@ -208,7 +208,7 @@ Inicialice las tres variables a, b y c, con 5, 10 y "I am a" respectivamente par
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/understanding-uninitialized-variables.js)
 
-<a name="Sensitivity "></a> 
+<a name="Sensitivity"></a> 
 ### Understanding Case Sensitivity in Variables
 
 En JavaScript, todas las variables y nombres de funciones distinguen entre mayúsculas y minúsculas. Esto significa que la capitalización importa.
@@ -249,7 +249,7 @@ Cambie el 0 para que la suma sea igual a 20.
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/add-two-numbers-with-javascript.js)
 
-<a name="Subtract "></a> 
+<a name="Subtract"></a> 
 ### Subtract One Number from Another with JavaScript
 
 También podemos restar un número de otro. JavaScript usa el símbolo ``-`` para la resta.
@@ -264,7 +264,7 @@ Cambie el 0 para que la diferencia sea 12.
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/subtract-one-number-from-another-with-javascript.js)
 
 
-<a name="Multiply "></a> 
+<a name="Multiply"></a> 
 ### Multiply Two Numbers with JavaScript
 
 También podemos multiplicar un número por otro. JavaScript usa el símbolo ``*`` para la multiplicación de dos números.
@@ -279,7 +279,7 @@ Cambie el 0 para que el producto sea 80.
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/multiply-two-numbers-with-javascript.js)
 
 
-<a name="Divide "></a> 
+<a name="Divide"></a> 
 ### Divide One Number by Another with JavaScriptPassed
 
 También podemos dividir un número por otro. JavaScript usa el símbolo ``/`` para la división.
@@ -294,7 +294,7 @@ Cambie el 0 para que ``quotient`` sea igual a 2.
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/divide-one-number-by-another-with-javascript.js)
 
 
-<a name="Increment "></a> 
+<a name="Increment"></a> 
 ### Increment a Number with JavaScript
 
 Puedes incrementar o agregar fácilmente uno a una variable con el operador ``++``.
@@ -312,7 +312,7 @@ Cambie el código para usar el operador ++ en myVar.
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/increment-a-number-with-javascript.js)
 
 
-<a name="Decrement "></a> 
+<a name="Decrement"></a> 
 ### Decrement a Number with JavaScript
 
 Puede decrementar o disminuir fácilmente una variable en uno con el operador ``--``.
@@ -330,7 +330,7 @@ Cambie el código para usar el operador -- en myVar.
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/decrement-a-number-with-javascript.js)
 
 
-<a name="Create "></a> 
+<a name="Create"></a> 
 ### Create Decimal Numbers with JavaScript
 
 También podemos almacenar números decimales en variables. Los números decimales a veces se denominan números reales se pueden representar con precisión en como flotante. Esto puede conducir a errores de redondeo.
@@ -342,7 +342,7 @@ Cree una variable ``myDecimal`` y asígnele un valor decimal con una parte fracc
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/create-decimal-numbers-with-javascript.js)
 
 
-<a name="Multiply "></a> 
+<a name="Multiply"></a> 
 ### Multiply Two Decimals with JavaScript
 
 En JavaScript, también puede realizar cálculos con números decimales, al igual que los números enteros.
@@ -364,7 +364,7 @@ Cambia 0.0 para que el cociente sea igual a 2.2.
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/divide-one-decimal-by-another-with-javascript.js)
 
 
-<a name="Finding "></a> 
+<a name="Finding"></a> 
 ### Finding a Remainder in JavaScript
 
 El operador ``%`` da el resto de la división entre dos números.
@@ -468,7 +468,7 @@ Convierta las asignaciones para a, b y c para usar el operador /=.
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/compound-assignment-with-augmented-division.js)
 
 
-<a name="Declare "></a> 
+<a name="Declare"></a> 
 ### Declare String Variables
 
 Anteriormente hemos usado el código:
@@ -482,7 +482,7 @@ Cree dos nuevas variables de cadena: myFirstName y myLastName y asígneles los v
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/declare-string-variables.js)
 
 
-<a name="Escaping "></a> 
+<a name="Escaping"></a> 
 ### Escaping Literal Quotes in Strings
 
 Cuando define un string, debe comenzar y terminar con una comilla simple o doble. ¿qué sucede cuando necesita una comilla de forma literal `'`o ``"`` dentro de su cadena?
@@ -500,7 +500,7 @@ Use las barras invertidas para asignar una cadena a la variable myStr de modo qu
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/escaping-literal-quotes-in-strings.js)
 
 
-<a name="Quoting "></a> 
+<a name="Quoting"></a> 
 ### Quoting Strings with Single Quotes
 
 Los valores de String en JavaScript pueden escribirse con comillas simples o dobles, siempre que comience y termine con el mismo tipo de comillas. A diferencia de otros lenguajes de programación, las comillas simples y dobles funcionan igual en JavaScript.
@@ -531,7 +531,7 @@ En este momento, la etiqueta ``<a>`` en la cadena usa comillas dobles en todas p
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/quoting-strings-with-single-quotes.js)
 
 
-<a name="Escape "></a> 
+<a name="Escape"></a> 
 ### Escape Sequences in Strings
 
 Las citas no son los únicos caracteres que se pueden escapar dentro de una cadena. Hay dos razones para usar caracteres de escape:
@@ -572,7 +572,7 @@ Aquí está el texto con las secuencias de escape escritas.
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/escape-sequences-in-strings.js)
 
 
-<a name="Concatenating _Plus "></a> 
+<a name="Concatenating _Plus"></a> 
 ### Concatenating Strings with Plus Operator
 
 En JavaScript, cuando el operador ``+`` se usa con un valor de cadena, se llama operador de concatenación. Puede construir una nueva cadena a partir de otras cadenas concatenándolas juntas.
@@ -590,7 +590,7 @@ Construya ``myStr`` a partir de las cadenas ``"This is the start. "`` y ``"This 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/concatenating-strings-with-plus-operator.js)
 
 
-<a name="Concatenating_Equals "></a> 
+<a name="Concatenating_Equals"></a> 
 ### Concatenating Strings with the Plus Equals Operator
 
 También podemos usar el operador ``+=`` para concatenar una cadena al final de una variable de cadena existente. Esto puede ser muy útil para romper una cadena larga en varias líneas.
@@ -602,7 +602,7 @@ Construya ``myStr`` sobre varias líneas concatenadas estas dos cadenas: ``"This
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/concatenating-strings-with-the-plus-equals-operator.js)
 
-<a name="Constructing "></a> 
+<a name="Constructing"></a> 
 ### Constructing Strings with Variables
 
 A veces necesitarás construir un string, estilo Mad Libs. Al usar el operador de concatenación (+), puede insertar una o más variables en una cadena que está construyendo.
@@ -611,7 +611,7 @@ Establezca ``myName`` en una cadena igual a su nombre y cree ``myStr`` con ``myN
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/constructing-strings-with-variables.js)
 
-<a name="Appending "></a> 
+<a name="Appending"></a> 
 ### Appending Variables to Strings
 
 Así como podemos construir una cadena sobre múltiples líneas a partir de literales de cadena, también podemos agregar variables a una cadena usando el operador más igual a (+=).
@@ -628,7 +628,7 @@ Establezca ``someAdjective`` y añádalo a ``myStr`` usando el operador ``+=``.
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/appending-variables-to-strings.js).
 
-<a name="Length "></a> 
+<a name="Length"></a> 
 ### Find the Length of a String
 
 Puede encontrar la longitud de un valor de string escribiendo ``.length`` después de la variable de cadena o literal de cadena.
@@ -903,7 +903,7 @@ Puede llamar o invocar esta función utilizando su nombre seguido de paréntesis
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/write-reusable-javascript-with-functions.js)
 
-<a name="Passing_Values "></a> 
+<a name="Passing_Values"></a> 
 ### Passing Values to Functions with Arguments
 
 Los parámetros son variables que actúan como marcadores de posición para los valores que se deben ingresar a una función cuando se llama. Cuando se define una función, generalmente se define junto con uno o más parámetros. Los valores reales que se ingresan o pasan en un función se conocen como __argumentos__.
@@ -1087,7 +1087,7 @@ Cree una instrucción if dentro de la función para devolver ``"Yes, that was tr
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/use-conditional-logic-with-if-statements.js)
 
-<a name="Comparison__Equality "></a> 
+<a name="Comparison__Equality"></a> 
 ### Comparison with the Equality Operator
 
  Hay muchos operadores de comparación en JavaScript. Todos estos operadores devuelven un valor booleano true o false.
@@ -1159,7 +1159,7 @@ La función compareEquality en el editor compara dos valores usando el operador 
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/practice-comparing-different-values.js)
 
-<a name="Comparison_Inequality "></a> 
+<a name="Comparison_Inequality"></a> 
 ### Comparison with the Inequality Operator
 
 El operador de desigualdad (``!=``) es lo opuesto al operador de igualdad. Significa, no es igual y devuelve falso donde la igual devolvería verdadero y viceversa. Al igual que el operador de igualdad, el operador de desigualdad convertirá tipos de datos de valores al comparar.
@@ -1177,7 +1177,7 @@ Agregue el operador de desigualdad != en la instrucción if para que la función
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/comparison-with-the-inequality-operator.js)
 
-<a name="Comparison_Strict_Inequality "></a> 
+<a name="Comparison_Strict_Inequality"></a> 
 ### Comparison with the Strict Inequality Operator
 
 El operador de desigualdad estricta ``!==`` es el opuesto lógico del operador de igualdad estricta. Significa , estrictamente no igual, y devuelve falso donde la igualdad estricta devolvería verdadero y viceversa. La desigualdad estricta no convertirá los tipos de datos.
@@ -1191,7 +1191,7 @@ Agregue el operador de desigualdad estricta a la instrucción if para que la fun
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/comparison-with-the-inequality-operator.js)
 
-<a name="Comparison_Greater_Than "></a> 
+<a name="Comparison_Greater_Than"></a> 
 ### Comparison with the Greater Than Operator
 
 El operador mayor que ``>`` compara los valores de dos números. Si el número a la izquierda es mayor que el número a la derecha, devuelve verdadero. De lo contrario, devuelve falso.
@@ -1229,7 +1229,7 @@ Agregue el operador mayor o igual que a las líneas indicadas para que las decla
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/comparison-with-the-greater-than-or-equal-to-operator.js)
 
-<a name="Comparison_Less_Than "></a> 
+<a name="Comparison_Less_Than"></a> 
 ### Comparison with the Less Than Operator
 
 El operador menor que ``<`` compara los valores de dos números. Si el número a la izquierda es menor que el número a la derecha, devuelve verdadero. De lo contrario, devuelve falso. Al igual que el operador de igualdad, menos que el operador convierte los tipos de datos al comparar.
