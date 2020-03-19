@@ -24,7 +24,7 @@ __Upcoming Lessons__
 * [Escaping Literal Quotes in Strings](#Escaping)
 * [Quoting Strings with Single Quotes](#Quoting)
 * [Escape Sequences in Strings](#Escape)
-* [Concatenating Strings with Plus Operator](#Concatenating)
+* [Concatenating Strings with Plus Operator](#Concatenating_Plus)
 * [Concatenating Strings with the Plus Equals Operator](#Concatenating_Equals)
 * [Constructing Strings with Variables](#Constructing)
 * [Appending Variables to Strings](#Appending)
