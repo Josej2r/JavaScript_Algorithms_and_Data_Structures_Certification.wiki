@@ -30,7 +30,7 @@ __Upcoming Lessons__
 * [Escaping Literal Quotes in Strings](#Escaping)
 * [Quoting Strings with Single Quotes](#Quoting)
 * [Escape Sequences in Strings](#Escape)
-* [Concatenating Strings with Plus Operator](#Concatenating _Plus)
+* [Concatenating Strings with Plus Operator](#Concatenating_Plus)
 * [Concatenating Strings with the Plus Equals Operator](#Concatenating_Equals)
 * [Constructing Strings with Variables](#Constructing)
 * [Appending Variables to Strings](#Appending)
@@ -572,7 +572,7 @@ Aquí está el texto con las secuencias de escape escritas.
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/escape-sequences-in-strings.js)
 
 
-<a name="Concatenating _Plus"></a> 
+<a name="Concatenating_Plus"></a> 
 ### Concatenating Strings with Plus Operator
 
 En JavaScript, cuando el operador ``+`` se usa con un valor de cadena, se llama operador de concatenación. Puede construir una nueva cadena a partir de otras cadenas concatenándolas juntas.
