@@ -1265,7 +1265,7 @@ Agregue el operador menor o igual a las líneas indicadas para que las declaraci
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/comparison-with-the-less-than-or-equal-to-operator.js)
 
-<a name=""></a> 
+<a name="Com_logical__and_operator"></a> 
 ### Comparisons with the Logical And Operator
 
 A veces necesitará probar más de una cosa a la vez. El operador lógico ``&&`` devuelve verdadero si y solo si los operandos a la izquierda y derecha son verdaderos.
@@ -1292,7 +1292,7 @@ Reemplace las dos declaraciones if con una declaración, utilizando el operador 
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/comparisons-with-the-logical-and-operator.js)
 
-<a name=""></a> 
+<a name="Com_logical__or_operator"></a> 
 ### Comparisons with the Logical Or Operator
 
 El operador lógico or ``||`` devuelve verdadero si cualquiera de los operandos es verdadero. De lo contrario, devuelve falso.
@@ -1324,7 +1324,7 @@ Combine las dos declaraciones if en una declaración que devuelve "Outside" si v
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/comparisons-with-the-logical-or-operator.js)
 
-<a name=""></a> 
+<a name="Introducing_Else_Statements"></a> 
 ### Introducing Else Statements
 
 Cuando una condición para una instrucción if es verdadera, se ejecuta el bloque de código que le sigue. ¿Qué pasa cuando esa condición es falsa? Normalmente else, se puede ejecutar un bloque de código alternativo.
@@ -1340,7 +1340,7 @@ Combine las declaraciones if en una sola declaración if/else.
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/introducing-else-statements.js)
 
-<a name=""></a> 
+<a name="Introducing_Else_if_Statements"></a> 
 ### Introducing Else If Statements
 
 Si tienes varias condiciones que deben abordarse, puede encadenar declaraciones if junto con declaraciones else if.
@@ -1358,7 +1358,7 @@ Convierta la lógica para usar declaraciones else if.
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/introducing-else-if-statements.js) 
 
-<a name=""></a> 
+<a name="Logical_Order_If_Else_Statements"></a> 
 ### Logical Order in If Else Statements
 
 El orden es importante en las declaraciones if, else if.
@@ -1405,7 +1405,7 @@ Cambie el orden de la lógica en la función para que devuelva las declaraciones
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/logical-order-in-if-else-statements.js)
 
-<a name=""></a> 
+<a name="Chaining_If_Else_Statements"></a> 
 ### Chaining If Else Statements
 
 Las declaraciones if/else se pueden encadenar juntas para una lógica compleja. Aquí hay un pseudocódigo de múltiples if /else if encadenadas:
@@ -1436,7 +1436,7 @@ Escriba declaraciones if / else if encadenadas para cumplir las siguientes condi
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/chaining-if-else-statements.js)
 
-<a name=""></a> 
+<a name="Golf_Code"></a> 
 ### Golf Code
 
 En el juego golf, cada hoyo tiene un par, lo que significa el número promedio de golpes que se espera que haga un golfista para hundir la pelota en un hoyo para completar el juego. Dependiendo de qué tan arriba o abajo estén los strokes hay un apodo diferente.
@@ -1459,7 +1459,7 @@ par y strokes siempre serán números positivos. Hemos agregado una variedad de 
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/golf-code.js)
 
-<a name=""></a> 
+<a name="Switch_Statements"></a> 
 ### Selecting from Many Options with Switch Statements
 
 Si tiene muchas opciones para elegir, use una declaración de cambio. Una instrucción switch prueba un valor y puede tener muchas instrucciones de caso que definen varios valores posibles. Las declaraciones se ejecutan desde el primer ``case`` coincidente hasta que se encuentra el ``break``.
@@ -1490,7 +1490,7 @@ Escriba una declaración de cambio que pruebe val y establezca la respuesta para
 
 El código con la solución se encuentra aquí: [Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/selecting-from-many-options-with-switch-statements.js)
 
-<a name=""></a> 
+<a name="Default_Switch_Statements"></a> 
 ### Adding a Default Option in Switch Statements
 
 En una declaración ``switch`` es posible que no pueda especificar todos los valores posibles como declaraciones. En su lugar, puede agregar la declaración predeterminada que se ejecutará si no se encuentran declaraciones de casos coincidentes. Piense en ello como la última declaración else en un cadena if / else.
@@ -1524,7 +1524,7 @@ default - "stuff"
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/adding-a-default-option-in-switch-statements.js)
 
-<a name=""></a> 
+<a name="Multiple_Switch_Statements"></a> 
 ### Multiple Identical Options in Switch Statements
 
 Si la declaración break se omite del caso de una declaración de case, las siguientes declaraciones de case se ejecutan hasta que se encuentra un break. Si tiene varias entradas con la misma salida, puede representarlas en una declaración de case como esta:
@@ -1554,7 +1554,7 @@ Nota: Deberá tener una declaración de caso para cada número en el rango.
 
 El código  con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/multiple-identical-options-in-switch-statements.js)
 
-<a name=""></a> 
+<a name="If_Else_with_Switch"></a> 
 ### Replacing If Else Chains with Switch 
 
 Si tiene muchas opciones para elegir, una declaración switch puede ser más fácil de escribir que muchas declaraciones if /else if encadenadas. El siguiente :
@@ -1587,7 +1587,7 @@ Cambie las declaraciones if/else if encadenadas en una declaración switch.
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/replacing-if-else-chains-with-switch.js)
 
-<a name=""></a> 
+<a name="Returning_Boolean_Functions"></a> 
 ### Returning Boolean Values from Functions
 
 Puede recordar la comparación con el operador de igualdad que todos los operadores de comparación devuelven un valor booleano verdadero o falso.
@@ -1615,7 +1615,7 @@ Arregle la función isLess para eliminar las declaraciones if/else.
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/returning-boolean-values-from-functions.js)
 
-<a name=""></a> 
+<a name="Return_Early_Pattern"></a> 
 ### Return Early Pattern for Functions
 
 Cuando se alcanza una declaración de return, la ejecución de la función actual se detiene y el control vuelve a la ubicación de la llamada.
@@ -1637,7 +1637,7 @@ Modifique la función abTest para que si a o b sea menor que 0, la función sald
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/return-early-pattern-for-functions.js)
 
-<a name=""></a> 
+<a name="Counting_Cards"></a> 
 ### Counting Cards
 
 En el juego de casino BlackJack, un jugador puede obtener una ventaja sobre la casa haciendo un seguimiento del número relativo de cartas altas y bajas que quedan en el mazo. Esto se llama conteo de cartas. 
@@ -1668,7 +1668,7 @@ No incluya comillas simples o dobles en la salida.
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/counting-cards.js)
 
-<a name=""></a> 
+<a name="Build_JavaScript_Objects"></a> 
 ### Build JavaScript Objects
 
 Es posible que haya escuchado el término ``object`` antes. 
@@ -1707,7 +1707,7 @@ Puede establecer estad propiedades de objeto a los valores que desee, siempre qu
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/build-javascript-objects.js)
 
-<a name=""></a> 
+<a name="Accessing_with_Dot_Notation"></a> 
 ### Accessing Object Properties with Dot Notation
 
 Hay dos maneras de acceder a las propiedades de un objeto: notación de punto (``.``) y notación de corchetes ``[]``, similar a una matriz.
@@ -1728,7 +1728,7 @@ Lea los valores de propiedad de testObj usando la notación de punto. Establezca
 
 El código con la solución se encuentra aquí: [Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/accessing-object-properties-with-dot-notation.js)
 
-<a name=""></a> 
+<a name="Accessing_with_Bracket_Notation"></a> 
 ### Accessing Object Properties with Bracket Notation
 
 La segunda forma de acceder a las propiedades de un objeto es la notación de corchetes []. Si la propiedad del objeto al que intenta acceder tiene un espacio en su nombre, deberá usar la notación de corchetes.
@@ -1753,7 +1753,7 @@ Lea los valores de las propiedades "an entree" y "the drink" de testObj usando l
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/accessing-object-properties-with-bracket-notation.js)
 
-<a name=""></a> 
+<a name="Accessing_with_Properties_Notation"></a> 
 ### Accessing Object Properties with Variables
 
 Otro uso de la notación de corchetes en los objetos es acceder a una propiedad que se almacena como el valor de una variable. Esto puede ser muy útil para recorrer las propiedades de un objeto o al acceder a una tabla de búsqueda.
@@ -1801,7 +1801,7 @@ var playerNumber = 16;       // Change this Line
 var player = testObj[playerNumber];   // Change this Line
 ```
 
-<a name=""></a> 
+<a name="Updating_Object_Properties"></a> 
 ### Updating Object Properties
 
 Después de haber creado un objeto JavaScript, puede actualizar sus propiedades en cualquier momento al igual que actualizaría cualquier otra variable. Puede usar la notación de punto o corchete para actualizar.
@@ -1828,7 +1828,7 @@ Actualice la propiedad del nombre de myDog. Cambiemos su nombre de "Coder" a "Ha
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/updating-object-properties.js)
 
-<a name=""></a> 
+<a name="Add_New_Properties"></a> 
 ### Add New Properties to a JavaScript Object
 
 Puede agregar nuevas propiedades a los objetos JavaScript existentes de la misma manera que los modificaría. 
@@ -1843,7 +1843,7 @@ Agregue una propiedad "bark" a myDog y configúrelo como un sonido de perro, com
 
 El código con la solución se encuentra aquí: [Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/add-new-properties-to-a-javascript-object.js)
 
-<a name=""></a> 
+<a name="Delete_Properties"></a> 
 ### Delete Properties from a JavaScript Object
 
 También podemos eliminar propiedades de objetos como este:
@@ -1854,7 +1854,7 @@ Elimina la propiedad "tails" de myDog. Puede usar la notación de punto o corche
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/delete-properties-from-a-javascript-object.js)
 
-<a name=""></a> 
+<a name="Using_Lookups"></a> 
 ### Using Objects for Lookups
 
 Los objetos pueden considerarse como un almacenamiento de key/value , como un diccionario. Si tiene datos tabulares, puede usar un objeto para "buscar" valores en lugar de una declaración switch o una cadena if/else. Esto es más útil cuando sabe que sus datos de entrada están limitados a un cierto rango.
@@ -1909,7 +1909,7 @@ phoneticLookup("charlie");
 ``` 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/using-objects-for-lookups.js).
 
-<a name=""></a> 
+<a name="Testing_Objects_for_Properties"></a> 
 ### Testing Objects for Properties
 
 A veces es útil verificar si la propiedad de un objeto dado existe o no. Podemos usar el método ``.hasOwnProperty(propname)`` de los objetos para determinar si ese objeto tiene el nombre de propiedad dado ``.hasOwnProperrty()`` devuelve verdadero o falso si se encuentra la propiedad o no.
@@ -1929,7 +1929,7 @@ Modifique la función checkObj para probar myObj para checkProp. Si se encuentra
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/testing-objects-for-properties.js)
 
-<a name=""></a> 
+<a name="Manipulating_Complex_Objects"></a> 
 ### Manipulating Complex Objects
 
 A veces es posible que desee almacenar datos en una estructura de datos flexible. Un objeto JavaScript es una forma de manejar datos flexibles. Permiten combinaciones arbitrarias de string, numbers, booleans, arrays, functions y objects.
@@ -1972,7 +1972,7 @@ Agregue un nuevo álbum a la matriz myMusic. Agregue cadenas de artist y title, 
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/manipulating-complex-objects.js)
 
-<a name=""></a> 
+<a name="Accessing_Nested_Objects"></a> 
 ### Accessing Nested Objects
 
 Se puede acceder a las subpropiedades de los objetos encadenando la notación de punto o paréntesis. 
@@ -2000,7 +2000,7 @@ Acceda al objeto myStorage y asigne el contenido de la propiedad glove box a la 
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/accessing-nested-objects.js)
 
-<a name=""></a> 
+<a name="Accessing_Nested_Arrays"></a> 
 ### Accessing Nested Arrays
 
 Como hemos visto en ejemplos anteriores, los objetos pueden contener tanto objetos anidados como matrices anidadas. De manera similar al acceso a objetos anidados, la notación de parche de matriz se puede encadenar para acceder a matrices anidadas.
@@ -2034,7 +2034,7 @@ Recupere el segundo árbol de la variable myPlants utilizando la notación de pu
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/accessing-nested-arrays.js)
 
-<a name=""></a> 
+<a name="Record_Collection"></a> 
 ### Record Collection
 
 Te dan un objeto JSON que representa una parte de tu colección de álbumes musicales y número de identificación único como clave. No todos los álbumes tienen información completa.
@@ -2061,7 +2061,7 @@ Emplee el método push.
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/record-collection.js)
 
-<a name=""></a> 
+<a name="JavaScript_While_Loops"></a> 
 ### Iterate with JavaScript While Loops
 
 Puede ejecutar el mismo código varias veces utilizando un bucle.
@@ -2085,7 +2085,7 @@ Agreguemos los números del 5 al 0 inclusive en orden descendente a myArray usan
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/iterate-with-javascript-while-loops.js)
 
-<a name=""></a> 
+<a name="JavaScript_For_Loops"></a> 
 ### Iterate with JavaScript For Loops
 
 Puede ejecutar el mismo código varias veces utilizando un bucle. 
@@ -2116,7 +2116,7 @@ Use un bucle for para trabajar para insertar los valores del 1 al 5 en myArray.
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/iterate-with-javascript-for-loops.js)
 
-<a name=""></a> 
+<a name="Odd_Numbers_With_For_Loop"></a> 
 ### Iterate Odd Numbers With a For Loop
 
 Para los bucles no tiene que iterar uno a la vez. Al cambiar nuestra expresión final, podemos contar por números pares.
@@ -2135,7 +2135,7 @@ Empuje los números impares del 1 al 9 a myArray usando un bucle for.
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/iterate-odd-numbers-with-a-for-loop.js)
 
-<a name=""></a> 
+<a name="Backwards_With_For_Loop"></a> 
 ### Count Backwards With a For Loop
 
 Un bucle for también puede contar hacia atrás, siempre que podamos definir las condiciones correctas.
@@ -2157,7 +2157,7 @@ Empuje los números impares del 9 al 1 en myArray usando un bucle for.
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/count-backwards-with-a-for-loop.js)
 
-<a name=""></a> 
+<a name="Through_Array_with_For_Loop"></a> 
 ### Iterate Through an Array with a For Loop
 
 Una tarea común en JavaScript es iterar a través del contenido de una matriz. Una forma de hacerlo es con un bucle for. Este código generará cada elemento de la matríz arr a la consola:
@@ -2174,7 +2174,7 @@ Declare e inicialice una variable ``total`` a cero. Use un bucle for para agrega
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/iterate-through-an-array-with-a-for-loop.js)
 
-<a name=""></a> 
+<a name="Nesting_For_Loops"></a> 
 ### Nesting For Loops
 
 Si tiene una matriz multidimensional, puede usar la misma lógica que el punto de ruta anterior para recorrer tanto la matriz como cualquier matriz secundaria. Aquí hay un ejemplo:
@@ -2195,7 +2195,7 @@ Modifique la función multiplyAll para que multiplique la variable del producto 
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/nesting-for-loops.js).
 
-<a name=""></a> 
+<a name="JavaScript_Do_While_Loops"></a> 
 ### Iterate with JavaScript Do...While Loops
 
 El siguiente tipo de bucle que aprenderá se llama bucle ``do ...while``. Se llama un bucle do..while porque primero hará una pasada del código dentro del bucle sin importar qué, y luego continuará ejecutando el bucle mientras la condición especificada se evalúa como verdadera.
@@ -2235,7 +2235,7 @@ Cambie el ciclo while en el código a un ciclo do...while para que el ciclo empu
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/iterate-with-javascript-do...while-loops.js)
 
-<a name=""></a> 
+<a name="Replace_Loops_using_Recursion"></a> 
 ### Replace Loops using Recursion
 
 La recursión es el concepto de que una función puede expresarse en términos de sí misma. Para ayudar a comprender esto, comience por pensar en la siguiente tarea, multiplique los elementos de 0 a n inclusive en una matriz para crear el producto de esos elementos. Usando un bucle for, puedes hacer esto:
@@ -2268,7 +2268,7 @@ Escribe una función recursiva, sum(arr, n), que devuelva la sima de los element
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/replace-loops-using-recursion.js)
 
-<a name=""></a> 
+<a name="Profile_Lookup"></a> 
 ### Profile Lookup
 
 Tenemos una variedad de objetos que representan a diferentes personas en nuestras lista de contactos.
@@ -2285,6 +2285,7 @@ Si ``prop`` no corresponde a ninguna propiedad valida de un contacto que coincid
 
 El código con la solución se encuentra aquÍ:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/profile-lookup.js)
 
+<a name="Generate_Random_Fractions"></a>
 ### Generate Random Fractions with JavaScript
 
 Los números aleatorios son útiles para crear comportamientos aleatorios. 
@@ -2297,7 +2298,7 @@ Cambie randomFraction para devolver un número aleatorio en lugar de devolver 0.
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/generate-random-fractions-with-javascript.js)
 
-<a name=""></a> 
+<a name="Generate_Random_Whole"></a> 
 ### Generate Random Whole Numbers with JavaScript
 
 Es genial que podamos generar números decimales aleatorios, pero es aún más útil si lo usamos par generar números enteros aleatorios.
@@ -2318,7 +2319,7 @@ Use esta técnica para generar y devolver un número entero aleatorio entre 0 y 
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/generate-random-whole-numbers-with-javascript.js)
 
-<a name=""></a> 
+<a name="Generate_Random_Whole"></a> 
 ### Generate Random Whole Numbers within a Range
 
 En lugar de generar un número aleatorio entre cero y un número dado como lo hicimos antes, podemos generar un número aleatorio que se encuentre dentro de un rango de dos números específicos. 
@@ -2333,7 +2334,7 @@ Cree una función llamada randomRange que tome un rango myMin y myMax y devuelva
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/generate-random-whole-numbers-within-a-range.js)
 
-<a name=""></a> 
+<a name="parseInt_Function"></a> 
 ### Use the parseInt Function
 
 La función ``parseInt()`` analiza un string y devuelve un entero. Aquí hay un ejemplo:
@@ -2346,7 +2347,7 @@ Use parseInt() en la función convertToInteger para que  convierta la cadena de 
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/use-the-parseint-function.js)
 
-<a name=""></a> 
+<a name="parseInt_Function_Radix"></a> 
 ### Use the parseInt Function with a Radix
 
 La función ``parseInt()`` analiza una cadena y devuelve un entero. Se necesita un segundo argumento para la raíz, que especifica la base del número en la cadena. La raíz puede ser un número entero entre 2 y 36.
@@ -2365,7 +2366,7 @@ Use parseInt() en la función convertToInteger para que convierta un número bin
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/use-the-parseint-function-with-a-radix.js)
 
-<a name=""></a> 
+<a name="Ternary_Operator"></a> 
 ### Use the Conditional (Ternary) Operator
 
 El operador condicional, también llamado operador ternario, se puede usar como una expresión if-else de una línea.
@@ -2397,7 +2398,7 @@ Use el operador condicional en la función checkEqual para verificar si dos núm
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/use-the-conditional-ternary-operator.js)
 
-<a name=""></a> 
+<a name="Multiple_Ternary_Operator"></a> 
 ### Use Multiple Conditional (Ternary) Operators
 
 En el desafío anterior, usaste un único operador condicional. También puede encadenarlos para verificar múltiples condiciones. 
@@ -2438,7 +2439,7 @@ Use múltiples operadores condicionales en la función checkSign para verificar 
 
 El código con la función se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/use-multiple-conditional-ternary-operators.js)
 
-<a name=""></a> 
+<a name="Recursion_Countdown"></a> 
 ### Use Recursion to Create a Countdown
 
 En un desafío anterior, aprendió a usar la recursividad para reemplazar un bucle for. Ahora, veamos una función más compleja que devuelve una matriz de enteros consecutivos que comienzan con 1 hasta el número pasado a la función.
@@ -2466,7 +2467,7 @@ Hemos definido una función llamada countdown con un parámetro n. La función d
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/use-recursion-to-create-a-countdown.js).
 
-<a name=""></a> 
+<a name="Recursion_Range_Numbers"></a> 
 ### Use Recursion to Create a Range of Numbers
 
 Continuando con el desafío anterior, le brindamos otra oportunidad para crear una función recursiva para resolver un problema.
