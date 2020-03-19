@@ -165,7 +165,7 @@ Use la palabra var, para crear una variable llamada myName.
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Basic_JavaScript/declare-javascript-variables.js)
 
-<a name="Storing "></a> 
+<a name="Storing"></a> 
 ### Storing Values with the Assignment Operator
 
 En JavaScript, puede almacenar un valor en una variable con el operador de asignación (=).
