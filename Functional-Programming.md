@@ -88,7 +88,7 @@ Examina el código en el editor. Está utilizando un método que tiene efectos s
 
 Cambie ``Window.prototype.tabClose `` para que elimine la pestaña correcta.
 
-El código con la solución se encuentra aquí:[Download]()
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Functional_Programming/understand-the-hazards-of-using-imperative-code.js)
 
 
 ### Avoid Mutations and Side Effects Using Functional Programming
