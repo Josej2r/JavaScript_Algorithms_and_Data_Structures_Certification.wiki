@@ -89,3 +89,68 @@ Examina el código en el editor. Está utilizando un método que tiene efectos s
 Cambie ``Window.prototype.tabClose `` para que elimine la pestaña correcta.
 
 El código con la solución se encuentra aquí:[Download]()
+
+
+### Avoid Mutations and Side Effects Using Functional Programming
+
+Si aún no lo ha resuelto, el problema en el desafío anterior fue con la llamada splice en tabClose(). Desafortunadamente, splice cambia la matriz original a la que se llama, por lo que la segunda llamada a ella utilizo una matriz modificada y dio resultados inesperados.
+
+Este es un pequeño ejemplo de un patrón mucho más grande, llama a una función en una variable, matriz o un objeto y la función cambia la variable o algo en el objeto.
+
+Uno de los principios centrales de la programación funcional es no cambiar las cosas. Los cambios conducen a errores sabiendo que sus funciones no cambian nada, incluidos los argumentos de la función o cualquier variable global.
+
+El ejemplo anterior, no tenía operaciones complicadas, pero el método de splice cambió la matriz original y resultó en un error.
+
+Recuerde que en la programación funcional, cambiar o alterar las cosas se llama mutación, y el resultado se llama efecto secundario. Una función, idealmente, debería ser una función pura, lo que significa que no causa ningún efecto secundario.
+
+Intentemos dominar esta disciplina y no alterar ninguna variable u objeto en nuestro código.
+
+Complete el código para la función incrementer que devuelva el valor de la variable global `` fixedValue `` incrementada en 1.
+
+El código con la solución se encuentra aquí:  [Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Functional_Programming/avoid-mutations-and-side-effects-using-functional-programming.js)
+
+### Pass Arguments to Avoid External Dependence in a Function
+
+El último desafío fue un paso más cerca de los principios de programación funcional, pero todavía falta algo.
+
+No modificamos el valor de la variable global pero el incrementer de funciones no funcionaría sin que la variable global ``fixedValue `` estuviera allí.
+
+Otro principio de las programación funcional es declarar siempre sus dependencias explícitamente. Esto significa que si una función depende de una variable u objeto presente, entonces pase esa variable u objeto directamente a la función como argumento.
+
+Otro principio de la programación funcional es declarar siempre sus dependencias explícitamente. Esto significa que si una función depende de una variable u objeto presente, entonces pase a esa variable u objeto directamente a la función como argumento.
+
+Hay varias buenas consecuencias de este principio. La función es más fácil de probar, usted sabe exactamente qué entrada necesita y no dependerá de nada más en su programa.
+
+Esto puede darle más confianza cuando altera, elimina o agrega código nuevo. Sabría lo que puedes o no puedes cambiar y puedes ver dónde están las trampas potenciales.
+
+Finalmente, la función siempre produciría la misma salida para el mismo conjunto de entradas, sin importar qué parte del código la ejecute.
+
+Actualicemos la función de increment para  declarar claramente sus dependencias.
+
+Escriba la función de increment para que tome un argumento y luego lo aumente el valor en uno.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Functional_Programming/pass-arguments-to-avoid-external-dependence-in-a-function.js)
+
+### Refactor Global Variables Out of Functions
+
+Hasta ahora, hemos visto dos principios distintos para la programación funcional:
+
+1. No modifique una variable u objeto: cree nuevas  variables y objetos y devuélvalos si es necesario.
+
+2. Declarar argumentos de función: cualquier cálculo dentro de una función depende solo de los argumentos y no de ningún objeto o variable global.
+
+Agregue uno a un número no es muy emocionante, pero podemos aplicar estos principios al trabajar con matrices y objetos más complejos.
+
+Vulva a escribir el código para que la matriz bookList no cambie dentro de ninguna de las funciones. La función de add debe agregar el bookName al final de la matriz que se le pasó y devolver una nueva matriz. La función remove debería eliminar el bookName del libro dado de la matriz que se le paso.
+
+Nota: ambas funciones deber devolver una matriz y cualquier parámetro nuevo debe agregarse antes del parámetro bookName .
+
+El código con la solución se encuentra aquí:[Download]()
+
+###
+
+
+
+
+
+
