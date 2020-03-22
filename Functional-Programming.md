@@ -145,7 +145,7 @@ Vulva a escribir el código para que la matriz bookList no cambie dentro de ning
 
 Nota: ambas funciones deber devolver una matriz y cualquier parámetro nuevo debe agregarse antes del parámetro bookName .
 
-El código con la solución se encuentra aquí:[Download]()
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Functional_Programming/refactor-global-variables-out-of-functions.js)
 
 ###
 
