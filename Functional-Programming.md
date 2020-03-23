@@ -147,7 +147,108 @@ Nota: ambas funciones deber devolver una matriz y cualquier parámetro nuevo deb
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Functional_Programming/refactor-global-variables-out-of-functions.js)
 
-###
+### Use the map Method to Extract Data from an Array
+
+Hasta ahora hemos aprendido a usar funciones puras para evitar efectos secundarios en un programa. Además, hemos visto que el valor de una función solo depende de sus argumentos de entrada.
+
+Este es sólo el comienzo. Como su nombre lo indica, la programación funcional se centra en una teoría de funciones.
+
+Tendría sentido poder pasarlos como argumentos a otras funciones y devolver una función desde otra función. Las funciones se consideran objetos de primera clase en JavaScript, lo que significa que se pueden usar como cualquier otro objeto. Pueden guardarse en variables, almacenarse en un objeto o pasarse como argumentos de función.
+
+Comencemos con algunas funciones de matriz simples, que son métodos en el prototype de un objeto matriz. En este ejercicio estamos viendo Array.prototype.map (), o más simplemente map.
+
+El método de map itera sobre cada elemento en una matriz y devuelve una nueva matriz que contiene los resultados de llamar a la función de devolución de llamada en cada elemento. Hace esto sin mutar la matriz original.
+
+Cuando se utiliza la devolución de llamada, se le pasan tres argumentos. El primer argumento es el elemento actual que se está procesando. El segundo es el índice de ese elemento y el tercero es la matriz sobre la que se llamó al método de map.
+
+Vea a continuación un ejemplo del uso del método de map en la matriz de users para devolver una nueva matriz que contenga solo los nombre de los usuarios como elementos. Por simplicidad, el ejemplo solo usa el primer argumento de la devolución de llamada.
+
+```
+const users = [
+  { name: 'John', age: 34 },
+  { name: 'Amy', age: 20 },
+  { name: 'camperCat', age: 10 }
+];
+
+const names = users.map(user => user.name);
+console.log(names); // [ 'John', 'Amy', 'camperCat' ]
+```
+
+La matriz ``watchList `` contiene objetos con información sobre varias películas. Use map en ``watchList `` para asignar una nueva matriz de objetos solo con los title y rating de la variable ratings. El código en el editor actualmente usa un bucle for para hacer esto, por lo que debe reemplazar la funcionalidad del bucle con su expresión de map.
+
+El código con la solución se encuentra aquí:[Download]()
+
+### Implement map on a Prototype
+
+Como ha visto al aplicar Array.prototype.map() o simplemente map(), el método de map devuelve una matriz de la misma longitud que la que se le solicitó. Tampoco altera la matriz original, siempre que su función de devolución de llamada no lo haga.
+
+En otras, palabras, map es una función pura, y su salida depende únicamente de sus entradas. Además, toma otra función como argumento.
+
+Nos enseñaría mucho sobre map para tratar de implementar una versión que se comporte exactamente como Array.prototype.map() con un bucle for o Array.prototype.forEach ()..
+
+Nota: se permite que una función pura altere las variables locales definidas dentro de su alcance también es preferible evitar eso.
+
+Escriba su propio Array.prototype.myMap() que debería comportarse exactamente como Array.prototype.map(). Puede usar un bucle for o el método forEach.
+
+El código con la solución se encuentra aquí:[Download]().
+
+### Use the filter Method to Extract Data from an Array
+
+Otra función de matriz útil es Array.prototype.filter(), o simplemente filter().
+
+``filter`` llama a una función en cada elemento de una matriz y devuelve una nueva matriz que contiene solo los elementos para los que esa función devuelve verdadero. En otra palabras, filtra la matriz, en función de la función que se le pasa. Al igual que map, lo hace sin necesidad de modificar la matriz original.
+
+La función de devolución de llamada acepta tres argumentos. El primer argumento es el elemento actual que se está procesando. El segundo es el índice de ese elemento y el tercero es la matriz sobre la cual se llamó al método de filter.
+
+Vea a continuación un ejemplo usando el método de filter en la matriz de usuarios para devolver una nueva matriz que contenfa solo los usuarios menores de 30 años. Para simplificar, el ejemplo solo usa el primer argumento de la devolución de llamada.
+
+```
+const users = [
+  { name: 'John', age: 34 },
+  { name: 'Amy', age: 20 },
+  { name: 'camperCat', age: 10 }
+];
+
+const usersUnder30 = users.filter(user => user.age < 30);
+console.log(usersUnder30); // [ { name: 'Amy', age: 20 }, { name: 'camperCat', age: 10 } ]
+```
+
+La variable watchList contiene una variedad de objetos con información sobre varias películas. Use una combinación de filter y map en watchList  para asignar una nueva matriz de objetos solo con title y rating. La nueva matriz solo debe incluir objetos donde imdbRating  sea mayor o igual que 8.0. Tenga en cuenta que los valores de clasificación se guardan como cadenas en el objeto y es posible que deba convertirlos en números para realizar operaciones matemáticas en ellos.
+
+El código con la solución se encuentra aquí:[Download]()
+
+### Implement the filter Method on a Prototype
+
+Nos enseñaría mucho sobre el método filter si intentamos implementar una versión del mismo que se comporte exactamente como Array.prototype.filter (). Puede usar un bucle for o Array.prototype.forEach().
+
+Nota: se permite que una función pura altere las variables locales definidas dentro de su alcance, aunque también es preferible evitar eso.
+
+Escriba su propio Array.prototype.myFilter (), que debería comportarse exactamente como Array.prototype.filter (). Puede usar un bucle for o el método Array.prototype.forEach ().
+
+El código con la solución se encuentra aquí:[Download]().
+
+### Return Part of an Array Using the slice Method
+
+El método de ``slice`` devuelve una copia de ciertos elementos de una matriz. Puede tomar dos argumentos, el primero da el índice de dónde comenzar el segmento, el segundo es el índice de dónde terminar el segmento, sin incluirlo. Si no se proporcionan los argumentos, el valor predeterminado es comenzar desde el principio de la matriz hasta el final, que es una manera fácil de hacer una copia de toda la matriz. El método de slice no muta la matriz original, pero devuelve una nueva.
+
+Aquí hay un ejemplo:
+
+```
+var arr = ["Cat", "Dog", "Tiger", "Zebra"];
+var newArray = arr.slice(1, 3);
+// Sets newArray to ["Dog", "Tiger"]
+```
+
+Utilice el método de slice en la función sliceArray para devolver parte de la matriz de anim dados los índices beginSlice  y endSlice  proporcionados. La función debe devolver una matriz.
+
+El código con la solución se encuentra aquí:[Dowload]()
+
+### 
+
+
+
+
+
 
 
 
