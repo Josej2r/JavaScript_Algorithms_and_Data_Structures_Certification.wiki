@@ -241,13 +241,23 @@ var newArray = arr.slice(1, 3);
 
 Utilice el método de slice en la función sliceArray para devolver parte de la matriz de anim dados los índices beginSlice  y endSlice  proporcionados. La función debe devolver una matriz.
 
-El código con la solución se encuentra aquí:[Dowload]()
+El código con la solución se encuentra aquí:[Dowload](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Functional_Programming/return-part-of-an-array-using-the-slice-method.js)
 
-### 
+### Remove Elements from an Array Using slice Instead of splice
 
+Un patrón común al trabajar con matrices es cuando desea eliminar elementos y conservar el resto de la matriz. JavaScript ofrece el método de ``splice`` para esto, que toma argumentos para el índice de dónde comenzar a eliminar elementos, luego la cantidad de elementos a eliminar. Si no se proporciona el segundo argumento, el valor predeterminado es eliminar elementos hasta el final. Sin embargo, el método de splice muta la matriz original a la que se llama. Aquí hay un ejemplo:
 
+```
+var cities = ["Chicago", "Delhi", "Islamabad", "London", "Berlin"];
+cities.splice(3, 1); // Returns "London" and deletes it from the cities array
+// cities is now ["Chicago", "Delhi", "Islamabad", "Berlin"]
+```
 
+Como vimos en el último desafío, el método de slice no muta la matriz original, sino que devuelve una nueva que se puede guardar en una variable. Recuerde que el método de slice toma dos argumentos para que los índices comiencen y finalicen la división (el final no es inclusivo), y devuelve esos elementos en una nueva matriz. El uso del método de slice en lugar de splice ayuda a evitar cualquier efecto secundario que mute la matriz.
 
+Reescriba la función nonMutatingSplice  utilizando slice en lugar de splice. Debe limitar la matriz de cities proporcionadas a una longitud de 3 y devolver una nueva martiz con solo los primeros tres elementos.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Functional_Programming/remove-elements-from-an-array-using-slice-instead-of-splice.js)
 
 
 
