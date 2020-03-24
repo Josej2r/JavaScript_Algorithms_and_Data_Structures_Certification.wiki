@@ -190,7 +190,7 @@ Nota: se permite que una función pura altere las variables locales definidas de
 
 Escriba su propio Array.prototype.myMap() que debería comportarse exactamente como Array.prototype.map(). Puede usar un bucle for o el método forEach.
 
-El código con la solución se encuentra aquí:[Download]().
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Functional_Programming/implement-map-on-a-prototype.js).
 
 ### Use the filter Method to Extract Data from an Array
 
@@ -215,7 +215,7 @@ console.log(usersUnder30); // [ { name: 'Amy', age: 20 }, { name: 'camperCat', a
 
 La variable watchList contiene una variedad de objetos con información sobre varias películas. Use una combinación de filter y map en watchList  para asignar una nueva matriz de objetos solo con title y rating. La nueva matriz solo debe incluir objetos donde imdbRating  sea mayor o igual que 8.0. Tenga en cuenta que los valores de clasificación se guardan como cadenas en el objeto y es posible que deba convertirlos en números para realizar operaciones matemáticas en ellos.
 
-El código con la solución se encuentra aquí:[Download]()
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Functional_Programming/use-the-filter-method-to-extract-data-from-an-array.js)
 
 ### Implement the filter Method on a Prototype
 
