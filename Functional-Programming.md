@@ -260,6 +260,175 @@ Reescriba la función nonMutatingSplice  utilizando slice en lugar de splice. De
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Functional_Programming/remove-elements-from-an-array-using-slice-instead-of-splice.js)
 
 
+### Combine Two Arrays Using the concat Method
+
+Concatenación significa unir elementos de punta a punta. JavaScript ofrece el método ``concat`` para cadenas y matrices que funcionan de la misma manera. Para las matrices, el método se llama en uno, luego se proporciona otra matriz como argumento para ``concat``, que se agrega al final de la primera matriz. Devuelve una nueva matriz y no muta ninguna de las matrices originales. Aquí hay un ejemplo:
+
+```
+[1, 2, 3].concat([4, 5, 6]);
+// Returns a new array [1, 2, 3, 4, 5, 6]
+```
+
+Use el método concat en la función nonMutatingConcat  para concatenar el adjunto al final del originl. La función debe devolver la matriz concatenada.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Functional_Programming/combine-two-arrays-using-the-concat-method.js)
+
+### Add Elements to the End of an Array Using concat Instead of push
+
+La programación funcional se trata de crear y usar funciones no mutantes.
+
+En el último desafío introdujo el método concat como una forma de combinar matrices en una nueva sin mutar las matrices originales.Compare concat con el método push. Push agrega un elemento al final de la misma matriz en la que se llama, que muta esa matriz. Aquí hay un ejemplo:
+
+```
+var arr = [1, 2, 3];
+arr.push([4, 5, 6]);
+// arr is changed to [1, 2, 3, [4, 5, 6]]
+// Not the functional programming way
+```
+
+Concat ofrece una manera de agregar nuevos elementos al final de una matriz sin efectos secundarios mutantes.
+
+Cambie la función nonMutatingPush  para que use concat para agregar newItem  al final del original en lugar de push. La función debe devolver una matriz.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Functional_Programming/add-elements-to-the-end-of-an-array-using-concat-instead-of-push.js)
+
+### Use the reduce Method to Analyze Data
+
+Array.prototype.reduce () o simplemente ``reduce()``, es la más general de todas las operaciones de matriz en JavaScript. Puede resolver casi cualquier problema de procesamiento de matriz utilizando el método ``reduce``.
+
+El método reduce permite formas más generales de procesamiento de matriz, y es posible mostrar que tanto filter como map pueden derivarse como aplicaciones especiales de reduce. EL método reduce itera sobre cada elemento en una matriz y devuelve un solo valor ( es decir, cadena, número, objeto, matriz). Esto se logra mediante una función de devolución de llamada que se llama en cada iteración.
+
+La función de devolución de llamada acepta cuatro argumentos. El primer argumento se conoce como el acumulador, al que se le asigna el valor de retorno de la función de devolución de llamada de la iteración anterior, el segundo es el elemento actual que se está procesando, el tercero es el índice de ese elemento y el cuarto es la matriz sobre la que se llama ``reduce``.
+
+Además de la función de devolución de llamada, reduce tiene un parámetro adicional que toma un valor inicial para el acumulador.Si no se utiliza este segundo parámetro, se omita la primera iteración y la segunda iteración para al primer elemento de la matriz como acumulador.
+
+Vea a continuación un ejemplo de reduce en la matriz de users para devolver la suma de todas las edades de los usarios. Por simplicidad, el ejemplo solo usa el primer y el segundo argumento.
+
+```
+const users = [
+  { name: 'John', age: 34 },
+  { name: 'Amy', age: 20 },
+  { name: 'camperCat', age: 10 }
+];
+
+const sumOfAges = users.reduce((sum, user) => sum + user.age, 0);
+console.log(sumOfAges); // 64
+```
+
+En otro ejemplo, vea cómo se puede devolver un objeto que contiene los nombres de los usuarios como propiedades con sus edades como valores.
+
+```
+const users = [
+  { name: 'John', age: 34 },
+  { name: 'Amy', age: 20 },
+  { name: 'camperCat', age: 10 }
+];
+
+const usersObj = users.reduce((obj, user) => {
+  obj[user.name] = user.age;
+  return obj;
+}, {});
+console.log(usersObj); // { John: 34, Amy: 20, camperCat: 10 }
+```
+
+La variable watchList contiene una variedad de objetos con información sobre varias películas. Use reduce para encontrar las clasificación promedio de IMDB de las películas dirigidas por Christopher Nolan. Recuerde de desafíos anteriores cómo filter datos y map para obtener lo que necesita. Es posible que deba crear otras variables y devolver la calificación promedio de la función getRating. Tenga en cuenta que los valores de clasificación se guardan como cadenas en el objeto y deben convertirse en números antes de usarse en cualquier operación matemática.
+
+El código con la solución se encuentra aquí:[Download]()
+
+### Use Higher-Order Functions map, filter, or reduce to Solve a Complex Problem
+
+Ahora que ha superado algunos desafíos utilizando funciones de orden superior como map(), filter() y reduce(), ahora puede aplicarlos para resolver un desafío más complejo.
+
+Hemos definido una función llamada squareList. Debe completar el código para la función squareList usando cualquier combinación de map(), filter() y reduce() para que devuelva una nueva matriz que contiene solo el cuadrado de solo los enteros positivos (los números decimales no son enteros) cuando se le pasa una matriz de números reales. Un ejemplo de una matriz que contiene solo números reales es [-3, 4.8, 5, 3, -3.2].
+
+Nota: Su función no debe usar ningún tipo de bucles for, while o la función forEach().
+
+El código con la solución se encuentra aquí:[Download]()
+
+### Sort an Array Alphabetically using the sort Method
+
+El método de clasificación clasifica los elementos de una matriz de acuerdo con la función de devolución de llamada.
+
+Por ejemplo:
+
+```
+function ascendingOrder(arr) {
+  return arr.sort(function(a, b) {
+    return a - b;
+  });
+}
+ascendingOrder([1, 5, 2, 3, 4]);
+// Returns [1, 2, 3, 4, 5]
+
+function reverseAlpha(arr) {
+  return arr.sort(function(a, b) {
+    return a === b ? 0 : a < b ? 1 : -1;
+  });
+}
+reverseAlpha(['l', 'h', 'z', 'b', 's']);
+// Returns ['z', 's', 'l', 'h', 'b']
+```
+
+El método de clasificación predeterminado de JavaScript es por valor de punto Unicode de cadena, que puede devolver resultados inesperados. Por lo tanto, se recomienda proporcionar una función de devolución de llamada para especificar cómo ordenar los elementos de la matriz. Cuando se proporciona una función de devolución de llamada, normalmente llamada compareFunction, los elementos de la matriz se ordenan de acuerdo con el valor de retorno de compareFunction: Si compareFunction (a,b) devuelve un valor menor que 0 para dos elementos a y b , entonces a vendrá antes que b. Si compareFunction(a,b) devuelve un valor mayor que 0 es para dos elementos a y b , entonces b vendrá antes que a. Si compareFunction(a,b) devuelve un valor igual a 0 para dos elementos a y b, entonces a y b permanecerán sin cambios.
+
+Utilice el método de sort en la función alphabeticalOrder  para ordenar los elementos de arr en orden alfabético.
+
+El código con la solución se encuentra aquí:[Download]()
+
+### Return a Sorted Array Without Changing the Original Array
+
+Un efecto secundarios del método sort es que cambia el orden de los elementos en la matriz original. En otras palabras, muta la matriz en su lugar. Una forma de evitar esto es concatener primero una matriz vacía a la que se está ordenando ( recuerde que slice y concat devuelven una nueva matriz), luego ejecute el método de sort.
+
+Utilice el método sort en la función nonMutatingSort  para ordenar los elementos de una matriz en orden ascendente. La función debería devolver una nueva matriz y no mutar la variable globalArray.
+
+El código con la solución se encuentra aquí:[Download]()
+
+### Split a String into an Array Using the split Method.
+
+El método de ``split`` divide una cadena en una matriz de strings. Se necesita un argumento para el delimitador, que puede ser un carácter para dividir la cadena o una expresión regular. Por ejemplo, si el delimitador es un espacio, obtienes una matriz de palabras, y si el delimitador es una cadena vacía, obtienes una matriz de cada carácter en la cadena.
+
+Aquí hay dos ejemplos que dividen una cadena por espacios, luego otra por dígitos usando una expresión regular:
+
+```
+var str = "Hello World";
+var bySpace = str.split(" ");
+// Sets bySpace to ["Hello", "World"]
+
+var otherString = "How9are7you2today";
+var byDigits = otherString.split(/\d/);
+// Sets byDigits to ["How", "are", "you", "today"]
+```
+Como las cadenas son inmutables, el método de split facilita el trabajo con ellas.
+
+Use el método de split dentro de la función splitify  para dividir str en una matriz de palabras. La función debería devolver la matriz. Tenga en cuenta que las palabras no siempre están separados por espacios, y la matriz no debe contener signos de puntuación.
+
+El código con la solución se encuentra aquí:[Download]()
+
+### Combine an Array into a String Using the join Method
+
+El método ``join`` se usa para unir los elementos de una matriz para crear una cadena. Se necesita un argumento para el delimitador que se utiliza para separa los elementos de la matriz en la cadena.
+
+Aquí hay un ejemplo:
+
+```
+var arr = ["Hello", "World"];
+var str = arr.join(" ");
+// Sets str to "Hello World"
+```
+
+Use el método join (entre otros) dentro de la función sentensify para hacer una oración a partir de las palabras en la cadena str. La función debería devolver una cadena. Por ejemplo, "I-like-Star-Wars" se convertiría en "I like Star Wars". Para este desafío, no use el método de replace.
+
+El código con la solución se encuentra aquí:[Download]()
+
+### Apply Functional Programming to Convert Strings to URL Slugs
+
+
+
+
+
+
+
+
 
 
 
