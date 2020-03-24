@@ -176,7 +176,7 @@ console.log(names); // [ 'John', 'Amy', 'camperCat' ]
 
 La matriz ``watchList `` contiene objetos con información sobre varias películas. Use map en ``watchList `` para asignar una nueva matriz de objetos solo con los title y rating de la variable ratings. El código en el editor actualmente usa un bucle for para hacer esto, por lo que debe reemplazar la funcionalidad del bucle con su expresión de map.
 
-El código con la solución se encuentra aquí:[Download]()
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Functional_Programming/use-the-map-method-to-extract-data-from-an-array.js)
 
 ### Implement map on a Prototype
 
