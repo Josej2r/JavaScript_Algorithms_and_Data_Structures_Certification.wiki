@@ -225,7 +225,7 @@ Nota: se permite que una función pura altere las variables locales definidas de
 
 Escriba su propio Array.prototype.myFilter (), que debería comportarse exactamente como Array.prototype.filter (). Puede usar un bucle for o el método Array.prototype.forEach ().
 
-El código con la solución se encuentra aquí:[Download]().
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Functional_Programming/implement-the-filter-method-on-a-prototype.js).
 
 ### Return Part of an Array Using the slice Method
 
