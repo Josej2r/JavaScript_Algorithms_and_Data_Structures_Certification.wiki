@@ -1,43 +1,28 @@
 __Upcoming Lessons__
 
-* [Learn About Functional Programming](#)
-* [
-Understand Functional Programming Terminology]()
-* [
-Understand the Hazards of Using Imperative Code]()
-* [Avoid Mutations and Side Effects Using Functional Programming]()
-* [
-Pass Arguments to Avoid External Dependence in a Function]()
-* [
-Refactor Global Variables Out of Functions]()
-* [Use the map Method to Extract Data from an Array]()
-* [Implement map on a Prototype]()
-* [Use the filter Method to Extract Data from an Array]()
-* [
-Implement the filter Method on a Prototype]()
-* [
-Return Part of an Array Using the slice Method]()
-* [
-Remove Elements from an Array Using slice Instead of splice]()
-* [Combine Two Arrays Using the concat Method]()
-* [Add Elements to the End of an Array Using concat Instead of push]()
-* [Use the reduce Method to Analyze Data]()
-* [
-Use Higher-Order Functions map, filter, or reduce to Solve a Complex Problem]()
-* [
-Sort an Array Alphabetically using the sort Method]()
-* [
-Return a Sorted Array Without Changing the Original Array]()
-* [
-Split a String into an Array Using the split Method]()
-* [Combine an Array into a String Using the join Method]()
-* [
-Apply Functional Programming to Convert Strings to URL Slugs]()
-* [
-Use the every Method to Check that Every Element in an Array Meets a Criteria]()
-* [
-Use the some Method to Check that Any Elements in an Array Meet a Criteria]()
-* [
-Introduction to Currying and Partial Application]()
+* [Learn About Functional Programming](#learn_FP)
+* [Understand Functional Programming Terminology](#under_fp)
+* [Understand the Hazards of Using Imperative Code](#underst_hazards)
+* [Avoid Mutations and Side Effects Using Functional Programming](#Avoid_Mutations)
+* [Pass Arguments to Avoid External Dependence in a Function](#Pass_Arguments)
+* [Refactor Global Variables Out of Functions](#Refactor_Global)
+* [Use the map Method to Extract Data from an Array](#map_Method)
+* [Implement map on a Prototype](#Implement_map)
+* [Use the filter Method to Extract Data from an Array](#filter_Method)
+* [Implement the filter Method on a Prototype](#Implement_filter)
+* [Return Part of an Array Using the slice Method](#slice_Method)
+* [Remove Elements from an Array Using slice Instead of splice](#Remove_Elements_slice )
+* [Combine Two Arrays Using the concat Method](#Combine_concat_Method)
+* [Add Elements to the End of an Array Using concat Instead of push](#Add_Elements_concat )
+* [Use the reduce Method to Analyze Data](#reduce_Method)
+* [Use Higher-Order Functions map, filter, or reduce to Solve a Complex Problem](#Order_Functions)
+* [Sort an Array Alphabetically using the sort Method](#sort_Method)
+* [Return a Sorted Array Without Changing the Original Array](#Sorted_Array)
+* [Split a String into an Array Using the split Method](#split_Method)
+* [Combine an Array into a String Using the join Method](#join_Method)
+* [Apply Functional Programming to Convert Strings to URL Slugs](#Convert_Strings_Slugs)
+* [Use the every Method to Check that Every Element in an Array Meets a Criteria](#every_Method)
+* [Use the some Method to Check that Any Elements in an Array Meet a Criteria](#)
+* [Introduction to Currying and Partial Application](#Currying_Partial)
 
 
