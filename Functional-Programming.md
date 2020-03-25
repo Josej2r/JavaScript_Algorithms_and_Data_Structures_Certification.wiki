@@ -271,7 +271,7 @@ Utilice el método de slice en la función sliceArray para devolver parte de la 
 
 El código con la solución se encuentra aquí:[Dowload](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Functional_Programming/return-part-of-an-array-using-the-slice-method.js)
 
-<a name="Remove_Elements_slice "></a>
+<a name="Remove_Elements_slice"></a>
 ### Remove Elements from an Array Using slice Instead of splice
 
 Un patrón común al trabajar con matrices es cuando desea eliminar elementos y conservar el resto de la matriz. JavaScript ofrece el método de ``splice`` para esto, que toma argumentos para el índice de dónde comenzar a eliminar elementos, luego la cantidad de elementos a eliminar. Si no se proporciona el segundo argumento, el valor predeterminado es eliminar elementos hasta el final. Sin embargo, el método de splice muta la matriz original a la que se llama. Aquí hay un ejemplo:
