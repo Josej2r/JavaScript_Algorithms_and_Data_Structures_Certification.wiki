@@ -31,7 +31,7 @@ __Upcoming Lessons__
 * [Combine Two Arrays Using the concat Method](#Combine_concat_Method)
 * [Add Elements to the End of an Array Using concat Instead of push](#Add_Elements_concat)
 * [Use the reduce Method to Analyze Data](#reduce_Method)
-* [Use Higher-Order Functions map, filter, or reduce to Solve a Complex Problem](#Order_Functions)
+* [Use Higher-Order Functions map, filter, or reduce to Solve a Complex Problem](#Higher-Order_Functions)
 * [Sort an Array Alphabetically using the sort Method](#sort_Method)
 * [Return a Sorted Array Without Changing the Original Array](#Sorted_Array)
 * [Split a String into an Array Using the split Method](#split_Method)
