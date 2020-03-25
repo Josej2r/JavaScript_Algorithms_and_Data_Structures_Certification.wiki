@@ -38,7 +38,7 @@ __Upcoming Lessons__
 * [Combine an Array into a String Using the join Method](#join_Method)
 * [Apply Functional Programming to Convert Strings to URL Slugs](#Convert_Strings_Slugs)
 * [Use the every Method to Check that Every Element in an Array Meets a Criteria](#every_Method)
-* [Use the some Method to Check that Any Elements in an Array Meet a Criteria](#)
+* [Use the some Method to Check that Any Elements in an Array Meet a Criteria](#some_Method)
 * [Introduction to Currying and Partial Application](#Currying_Partial)
 
 <a name="learn_FP"></a>
