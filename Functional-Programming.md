@@ -302,7 +302,7 @@ Use el método concat en la función nonMutatingConcat  para concatenar el adjun
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Functional_Programming/combine-two-arrays-using-the-concat-method.js)
 
-<a name="Add_Elements_concat "></a>
+<a name="Add_Elements_concat"></a>
 ### Add Elements to the End of an Array Using concat Instead of push
 
 La programación funcional se trata de crear y usar funciones no mutantes.
