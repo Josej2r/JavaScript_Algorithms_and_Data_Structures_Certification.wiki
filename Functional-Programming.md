@@ -19,6 +19,27 @@ __Upcoming Lessons__
 * [Learn About Functional Programming](#learn_FP)
 * [Understand Functional Programming Terminology](#under_fp)
 * [Understand the Hazards of Using Imperative Code](#underst_hazards)
+* [Avoid Mutations and Side Effects Using Functional Programming](#Avoid_Mutations)
+* [Pass Arguments to Avoid External Dependence in a Function](#Pass_Arguments)
+* [Refactor Global Variables Out of Functions](#Refactor_Global)
+* [Use the map Method to Extract Data from an Array](#map_Method)
+* [Implement map on a Prototype](#Implement_map)
+* [Use the filter Method to Extract Data from an Array](#filter_Method)
+* [Implement the filter Method on a Prototype](#Implement_filter)
+* [Return Part of an Array Using the slice Method](#slice_Method)
+* [Remove Elements from an Array Using slice Instead of splice](#Remove_Elements_slice )
+* [Combine Two Arrays Using the concat Method](#Combine_concat_Method)
+* [Add Elements to the End of an Array Using concat Instead of push](#Add_Elements_concat )
+* [Use the reduce Method to Analyze Data](#reduce_Method)
+* [Use Higher-Order Functions map, filter, or reduce to Solve a Complex Problem](#Order_Functions)
+* [Sort an Array Alphabetically using the sort Method](#sort_Method)
+* [Return a Sorted Array Without Changing the Original Array](#Sorted_Array)
+* [Split a String into an Array Using the split Method](#split_Method)
+* [Combine an Array into a String Using the join Method](#join_Method)
+* [Apply Functional Programming to Convert Strings to URL Slugs](#Convert_Strings_Slugs)
+* [Use the every Method to Check that Every Element in an Array Meets a Criteria](#every_Method)
+* [Use the some Method to Check that Any Elements in an Array Meet a Criteria](#)
+* [Introduction to Currying and Partial Application](#Currying_Partial)
 
 <a name="learn_FP"></a>
 ### Learn About Functional Programming
@@ -90,7 +111,7 @@ Cambie ``Window.prototype.tabClose `` para que elimine la pestaña correcta.
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Functional_Programming/understand-the-hazards-of-using-imperative-code.js)
 
-
+<a name="Avoid_Mutations"></a>
 ### Avoid Mutations and Side Effects Using Functional Programming
 
 Si aún no lo ha resuelto, el problema en el desafío anterior fue con la llamada splice en tabClose(). Desafortunadamente, splice cambia la matriz original a la que se llama, por lo que la segunda llamada a ella utilizo una matriz modificada y dio resultados inesperados.
@@ -109,6 +130,7 @@ Complete el código para la función incrementer que devuelva el valor de la var
 
 El código con la solución se encuentra aquí:  [Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Functional_Programming/avoid-mutations-and-side-effects-using-functional-programming.js)
 
+<a name="Pass_Arguments"></a>
 ### Pass Arguments to Avoid External Dependence in a Function
 
 El último desafío fue un paso más cerca de los principios de programación funcional, pero todavía falta algo.
@@ -131,6 +153,7 @@ Escriba la función de increment para que tome un argumento y luego lo aumente e
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Functional_Programming/pass-arguments-to-avoid-external-dependence-in-a-function.js)
 
+<a name="Refactor_Global"></a>
 ### Refactor Global Variables Out of Functions
 
 Hasta ahora, hemos visto dos principios distintos para la programación funcional:
@@ -147,6 +170,7 @@ Nota: ambas funciones deber devolver una matriz y cualquier parámetro nuevo deb
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Functional_Programming/refactor-global-variables-out-of-functions.js)
 
+<a name="map_Method"></a>
 ### Use the map Method to Extract Data from an Array
 
 Hasta ahora hemos aprendido a usar funciones puras para evitar efectos secundarios en un programa. Además, hemos visto que el valor de una función solo depende de sus argumentos de entrada.
@@ -178,6 +202,7 @@ La matriz ``watchList `` contiene objetos con información sobre varias películ
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Functional_Programming/use-the-map-method-to-extract-data-from-an-array.js)
 
+<a name="Implement_map"></a>
 ### Implement map on a Prototype
 
 Como ha visto al aplicar Array.prototype.map() o simplemente map(), el método de map devuelve una matriz de la misma longitud que la que se le solicitó. Tampoco altera la matriz original, siempre que su función de devolución de llamada no lo haga.
@@ -192,6 +217,7 @@ Escriba su propio Array.prototype.myMap() que debería comportarse exactamente c
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Functional_Programming/implement-map-on-a-prototype.js).
 
+<a name="filter_Method"></a>
 ### Use the filter Method to Extract Data from an Array
 
 Otra función de matriz útil es Array.prototype.filter(), o simplemente filter().
@@ -217,6 +243,7 @@ La variable watchList contiene una variedad de objetos con información sobre va
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Functional_Programming/use-the-filter-method-to-extract-data-from-an-array.js)
 
+<a name="Implement_filter"></a>
 ### Implement the filter Method on a Prototype
 
 Nos enseñaría mucho sobre el método filter si intentamos implementar una versión del mismo que se comporte exactamente como Array.prototype.filter (). Puede usar un bucle for o Array.prototype.forEach().
@@ -227,6 +254,7 @@ Escriba su propio Array.prototype.myFilter (), que debería comportarse exactame
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Functional_Programming/implement-the-filter-method-on-a-prototype.js).
 
+<a name="slice_Method"></a>
 ### Return Part of an Array Using the slice Method
 
 El método de ``slice`` devuelve una copia de ciertos elementos de una matriz. Puede tomar dos argumentos, el primero da el índice de dónde comenzar el segmento, el segundo es el índice de dónde terminar el segmento, sin incluirlo. Si no se proporcionan los argumentos, el valor predeterminado es comenzar desde el principio de la matriz hasta el final, que es una manera fácil de hacer una copia de toda la matriz. El método de slice no muta la matriz original, pero devuelve una nueva.
@@ -243,6 +271,7 @@ Utilice el método de slice en la función sliceArray para devolver parte de la 
 
 El código con la solución se encuentra aquí:[Dowload](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Functional_Programming/return-part-of-an-array-using-the-slice-method.js)
 
+<a name="Remove_Elements_slice "></a>
 ### Remove Elements from an Array Using slice Instead of splice
 
 Un patrón común al trabajar con matrices es cuando desea eliminar elementos y conservar el resto de la matriz. JavaScript ofrece el método de ``splice`` para esto, que toma argumentos para el índice de dónde comenzar a eliminar elementos, luego la cantidad de elementos a eliminar. Si no se proporciona el segundo argumento, el valor predeterminado es eliminar elementos hasta el final. Sin embargo, el método de splice muta la matriz original a la que se llama. Aquí hay un ejemplo:
@@ -259,7 +288,7 @@ Reescriba la función nonMutatingSplice  utilizando slice en lugar de splice. De
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Functional_Programming/remove-elements-from-an-array-using-slice-instead-of-splice.js)
 
-
+<a name="Combine_concat_Method"></a>
 ### Combine Two Arrays Using the concat Method
 
 Concatenación significa unir elementos de punta a punta. JavaScript ofrece el método ``concat`` para cadenas y matrices que funcionan de la misma manera. Para las matrices, el método se llama en uno, luego se proporciona otra matriz como argumento para ``concat``, que se agrega al final de la primera matriz. Devuelve una nueva matriz y no muta ninguna de las matrices originales. Aquí hay un ejemplo:
@@ -273,6 +302,7 @@ Use el método concat en la función nonMutatingConcat  para concatenar el adjun
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Functional_Programming/combine-two-arrays-using-the-concat-method.js)
 
+<a name="Add_Elements_concat "></a>
 ### Add Elements to the End of an Array Using concat Instead of push
 
 La programación funcional se trata de crear y usar funciones no mutantes.
@@ -292,6 +322,7 @@ Cambie la función nonMutatingPush  para que use concat para agregar newItem  al
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Functional_Programming/add-elements-to-the-end-of-an-array-using-concat-instead-of-push.js)
 
+<a name="reduce_Method"></a>
 ### Use the reduce Method to Analyze Data
 
 Array.prototype.reduce () o simplemente ``reduce()``, es la más general de todas las operaciones de matriz en JavaScript. Puede resolver casi cualquier problema de procesamiento de matriz utilizando el método ``reduce``.
@@ -335,6 +366,7 @@ La variable watchList contiene una variedad de objetos con información sobre va
 
 El código con la solución se encuentra aquí:[Download]()
 
+<a name="Higher-Order_Functions"></a>
 ### Use Higher-Order Functions map, filter, or reduce to Solve a Complex Problem
 
 Ahora que ha superado algunos desafíos utilizando funciones de orden superior como map(), filter() y reduce(), ahora puede aplicarlos para resolver un desafío más complejo.
@@ -345,6 +377,7 @@ Nota: Su función no debe usar ningún tipo de bucles for, while o la función f
 
 El código con la solución se encuentra aquí:[Download]()
 
+<a name="sort_Method"></a>
 ### Sort an Array Alphabetically using the sort Method
 
 El método de clasificación clasifica los elementos de una matriz de acuerdo con la función de devolución de llamada.
@@ -375,6 +408,7 @@ Utilice el método de sort en la función alphabeticalOrder  para ordenar los el
 
 El código con la solución se encuentra aquí:[Download]()
 
+<a name="Sorted_Array"></a>
 ### Return a Sorted Array Without Changing the Original Array
 
 Un efecto secundarios del método sort es que cambia el orden de los elementos en la matriz original. En otras palabras, muta la matriz en su lugar. Una forma de evitar esto es concatener primero una matriz vacía a la que se está ordenando ( recuerde que slice y concat devuelven una nueva matriz), luego ejecute el método de sort.
@@ -383,6 +417,7 @@ Utilice el método sort en la función nonMutatingSort  para ordenar los element
 
 El código con la solución se encuentra aquí:[Download]()
 
+<a name="split_Method"></a>
 ### Split a String into an Array Using the split Method.
 
 El método de ``split`` divide una cadena en una matriz de strings. Se necesita un argumento para el delimitador, que puede ser un carácter para dividir la cadena o una expresión regular. Por ejemplo, si el delimitador es un espacio, obtienes una matriz de palabras, y si el delimitador es una cadena vacía, obtienes una matriz de cada carácter en la cadena.
@@ -404,6 +439,7 @@ Use el método de split dentro de la función splitify  para dividir str en una 
 
 El código con la solución se encuentra aquí:[Download]()
 
+<a name="join_Method"></a>
 ### Combine an Array into a String Using the join Method
 
 El método ``join`` se usa para unir los elementos de una matriz para crear una cadena. Se necesita un argumento para el delimitador que se utiliza para separa los elementos de la matriz en la cadena.
@@ -420,8 +456,19 @@ Use el método join (entre otros) dentro de la función sentensify para hacer un
 
 El código con la solución se encuentra aquí:[Download]()
 
+<a name="Convert_Strings_Slugs"></a>
 ### Apply Functional Programming to Convert Strings to URL Slugs
 
+
+<a name="every_Method"></a>
+### Use the every Method to Check that Every Element in an Array Meets a Criteria
+
+
+<a name="some_Method"></a>
+### Use the some Method to Check that Any Elements in an Array Meet a Criteria
+
+<a name="Currying_Partial"></a>
+### Introduction to Currying and Partial Application
 
 
 
