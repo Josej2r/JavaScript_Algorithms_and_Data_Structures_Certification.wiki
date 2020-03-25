@@ -459,25 +459,111 @@ El código con la solución se encuentra aquí:[Download]()
 <a name="Convert_Strings_Slugs"></a>
 ### Apply Functional Programming to Convert Strings to URL Slugs
 
+Los últimos desafíos cubrieron una serie de métodos útiles de matriz y cadena que siguen los principios de programación funcional. También hemos aprendido acerca de reduce, que es un método poderos utilizado para reducir problemas a formas más simples. Desde los promedios informáticos hasta la clasificación, cualquier operación de matriz se puede lograr aplicándola. Recuerde que map y filter son casos especiales de reduce.
+
+Combinemos lo que hemos aprendido para resolver un problema práctico.
+
+Muchos sitios de administración de contenido (CMS) tienen los títulos de una publicación agregados a aprte de la URL para fines de marcadores simples. Por ejemplo, si escribe una publicación de Medium titulada "Stop Using Reduce", es probable que la URL tenga alguna forma de la cadena de título ("... / stop-using-reduce"). Es posible que ya haya notado esto en el sitio freeCodeCamp.
+
+Complete la función urlSlug para que convierta un title de cadena y devuelva la versión con guión para la URL. Puede usar cualquier de los métodos cubiertos en esta sección, y no usar replace. Aquí están los requisitos:
+
+La entrada es una cadena con espacios y palabras en mayúsculas.
+
+La salida es una cadena con los espacios entre palabras remplazados por un guión (-).
+
+La salida debe ser todas letras minúsculas.
+
+La salida no debe tener espacios.
+
+El código con la solución se encuentra aquí:[Download]()
 
 <a name="every_Method"></a>
 ### Use the every Method to Check that Every Element in an Array Meets a Criteria
 
+El método ``every`` funciona con matrices para verificar si cada elemento pasa una prueba en particular. Devuelve un valor boolenano -true si todos los valores cumplen los criterios, -false si no.
+
+Por ejemplo, el siguiente código verificará si cada elemento en la matriz de números es menor que 10:
+
+```
+var numbers = [1, 5, 8, 0, 10, 11];
+numbers.every(function(currentValue) {
+  return currentValue < 10;
+});
+// Returns false
+```
+Utilice el método every dentro de la función checkPositive para verificar si cada elemento en arr es positivo. La función debe devolver un valor boolenano.
+
+El código con la solución se encuentra aquí:[Download]()
 
 <a name="some_Method"></a>
 ### Use the some Method to Check that Any Elements in an Array Meet a Criteria
 
+El método ``some`` funciona con matrices para verificar si algún elementos pasa una prueba en particular. Devuelve un valor booleano: -true si alguno de los valores cumple los criterios, -false si no.
+
+Por ejemplo, el siguiente código verificará si algún elemento en la matriz de números es menos que 10:
+
+```
+var numbers = [10, 50, 8, 220, 110, 11];
+numbers.some(function(currentValue) {
+  return currentValue < 10;
+});
+// Returns true
+```
+
+Use el método some en lugar de la función checkPositive para verificar si algún elemento en arr es positivo. La función debe devolver un valor booleano.
+
+El código con la solución se encuentra aquí:[Download]()
+
+
 <a name="Currying_Partial"></a>
 ### Introduction to Currying and Partial Application
 
+La arity de una función es la cantidad de argumentos que requiere. Hacer Currying  de un función significa convertir una función de N arity en N funciones de arity 1.
 
+En otras palabras, reestructura una función para que tome 
+ un argumento, luego devuelve otra función que toma el siguiente argumento, y así sucesivamente.
 
+Aquí hay un ejemplo:
 
+```
+//Un-curried function
+function unCurried(x, y) {
+  return x + y;
+}
 
+//Curried function
+function curried(x) {
+  return function(y) {
+    return x + y;
+  }
+}
+//Alternative using ES6
+const curried = x => y => x + y
 
+curried(1)(2) // Returns 3
+```
 
+Esto es útil en su programa si no puede proporcionar todos los argumentos de una función a la vez. Puede guardar cada llamada de la función en un variable, que contendrá la referencia de función devuelta que toma el siguiente argumento cuando esté disponible.
 
+Aquí hay un ejemplo usando la función curry en el ejemplo anterior:
 
+```
+// Call a curried function in parts:
+var funcForY = curried(1);
+console.log(funcForY(2)); // Prints 3
+```
+Del mismo modo, la aplicación parcial se puede describir como la aplicación de algunos argumentos a una función a la vez y la devolución de otra función que se aplica a más argumentos. 
+Aquí hay un ejemplo:
 
+```
+//Impartial function
+function impartial(x, y, z) {
+  return x + y + z;
+}
+var partialFn = impartial.bind(this, 1, 2);
+partialFn(10); // Returns 13
+```
 
+Rellene el cuerpo de la función de add para que use currying para agregar los parámetros x, y , z.
 
+El código con la solución se encuentra aquí:[Download]()
