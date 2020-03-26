@@ -406,7 +406,7 @@ El método de clasificación predeterminado de JavaScript es por valor de punto 
 
 Utilice el método de sort en la función alphabeticalOrder  para ordenar los elementos de arr en orden alfabético.
 
-El código con la solución se encuentra aquí:[Download]()
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Functional_Programming/sort-an-array-alphabetically-using-the-sort-method.js)
 
 <a name="Sorted_Array"></a>
 ### Return a Sorted Array Without Changing the Original Array
@@ -415,7 +415,7 @@ Un efecto secundarios del método sort es que cambia el orden de los elementos e
 
 Utilice el método sort en la función nonMutatingSort  para ordenar los elementos de una matriz en orden ascendente. La función debería devolver una nueva matriz y no mutar la variable globalArray.
 
-El código con la solución se encuentra aquí:[Download]()
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Functional_Programming/return-a-sorted-array-without-changing-the-original-array.js)
 
 <a name="split_Method"></a>
 ### Split a String into an Array Using the split Method.
@@ -454,7 +454,7 @@ var str = arr.join(" ");
 
 Use el método join (entre otros) dentro de la función sentensify para hacer una oración a partir de las palabras en la cadena str. La función debería devolver una cadena. Por ejemplo, "I-like-Star-Wars" se convertiría en "I like Star Wars". Para este desafío, no use el método de replace.
 
-El código con la solución se encuentra aquí:[Download]()
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Functional_Programming/split-a-string-into-an-array-using-the-split-method.js)
 
 <a name="Convert_Strings_Slugs"></a>
 ### Apply Functional Programming to Convert Strings to URL Slugs
@@ -493,7 +493,7 @@ numbers.every(function(currentValue) {
 ```
 Utilice el método every dentro de la función checkPositive para verificar si cada elemento en arr es positivo. La función debe devolver un valor boolenano.
 
-El código con la solución se encuentra aquí:[Download]()
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Functional_Programming/apply-functional-programming-to-convert-strings-to-url-slugs.js)
 
 <a name="some_Method"></a>
 ### Use the some Method to Check that Any Elements in an Array Meet a Criteria
@@ -512,7 +512,7 @@ numbers.some(function(currentValue) {
 
 Use el método some en lugar de la función checkPositive para verificar si algún elemento en arr es positivo. La función debe devolver un valor booleano.
 
-El código con la solución se encuentra aquí:[Download]()
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Functional_Programming/use-the-some-method-to-check-that-any-elements-in-an-array-meet-a-criteria.js)
 
 
 <a name="Currying_Partial"></a>
