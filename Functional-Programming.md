@@ -364,7 +364,7 @@ console.log(usersObj); // { John: 34, Amy: 20, camperCat: 10 }
 
 La variable watchList contiene una variedad de objetos con información sobre varias películas. Use reduce para encontrar las clasificación promedio de IMDB de las películas dirigidas por Christopher Nolan. Recuerde de desafíos anteriores cómo filter datos y map para obtener lo que necesita. Es posible que deba crear otras variables y devolver la calificación promedio de la función getRating. Tenga en cuenta que los valores de clasificación se guardan como cadenas en el objeto y deben convertirse en números antes de usarse en cualquier operación matemática.
 
-El código con la solución se encuentra aquí:[Download]()
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Functional_Programming/use-the-reduce-method-to-analyze-data.js)
 
 <a name="Higher-Order_Functions"></a>
 ### Use Higher-Order Functions map, filter, or reduce to Solve a Complex Problem
@@ -375,7 +375,7 @@ Hemos definido una función llamada squareList. Debe completar el código para l
 
 Nota: Su función no debe usar ningún tipo de bucles for, while o la función forEach().
 
-El código con la solución se encuentra aquí:[Download]()
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Functional_Programming/use-higher-order-functions-map-filter-or-reduce-to-solve-a-complex-problem.js)
 
 <a name="sort_Method"></a>
 ### Sort an Array Alphabetically using the sort Method
@@ -566,4 +566,4 @@ partialFn(10); // Returns 13
 
 Rellene el cuerpo de la función de add para que use currying para agregar los parámetros x, y , z.
 
-El código con la solución se encuentra aquí:[Download]()
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Functional_Programming/introduction-to-currying-and-partial-application.js)
