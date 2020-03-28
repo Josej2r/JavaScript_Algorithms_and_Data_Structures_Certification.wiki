@@ -437,7 +437,7 @@ Como las cadenas son inmutables, el método de split facilita el trabajo con ell
 
 Use el método de split dentro de la función splitify  para dividir str en una matriz de palabras. La función debería devolver la matriz. Tenga en cuenta que las palabras no siempre están separados por espacios, y la matriz no debe contener signos de puntuación.
 
-El código con la solución se encuentra aquí:[Download]()
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Functional_Programming/split-a-string-into-an-array-using-the-split-method.js)
 
 <a name="join_Method"></a>
 ### Combine an Array into a String Using the join Method
