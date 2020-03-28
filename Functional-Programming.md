@@ -454,7 +454,7 @@ var str = arr.join(" ");
 
 Use el método join (entre otros) dentro de la función sentensify para hacer una oración a partir de las palabras en la cadena str. La función debería devolver una cadena. Por ejemplo, "I-like-Star-Wars" se convertiría en "I like Star Wars". Para este desafío, no use el método de replace.
 
-El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Functional_Programming/split-a-string-into-an-array-using-the-split-method.js)
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Functional_Programming/combine-an-array-into-a-string-using-the-join-method.js)
 
 <a name="Convert_Strings_Slugs"></a>
 ### Apply Functional Programming to Convert Strings to URL Slugs
@@ -475,7 +475,7 @@ La salida debe ser todas letras minúsculas.
 
 La salida no debe tener espacios.
 
-El código con la solución se encuentra aquí:[Download]()
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Functional_Programming/apply-functional-programming-to-convert-strings-to-url-slugs.js)
 
 <a name="every_Method"></a>
 ### Use the every Method to Check that Every Element in an Array Meets a Criteria
