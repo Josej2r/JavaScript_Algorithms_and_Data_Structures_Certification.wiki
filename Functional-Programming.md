@@ -493,7 +493,7 @@ numbers.every(function(currentValue) {
 ```
 Utilice el método every dentro de la función checkPositive para verificar si cada elemento en arr es positivo. La función debe devolver un valor boolenano.
 
-El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Functional_Programming/apply-functional-programming-to-convert-strings-to-url-slugs.js)
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Functional_Programming/use-the-every-method-to-check-that-every-element-in-an-array-meets-a-criteria.js)
 
 <a name="some_Method"></a>
 ### Use the some Method to Check that Any Elements in an Array Meet a Criteria
