@@ -43,7 +43,7 @@ Le pasaremos una serie de dos números. Devuelve la suma de esos dos números m�
 
 Por ejemplo, sumAll([4,1]) debería devolver 10 porque la suma de todos los números entre 1 y 4 ambos inclusive es 10.
 
-El código con la solución se encuentra aquí:[Download]()
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Intermediate_Algorithm_Scripting/sum-all-numbers-in-a-range.js)
 
 <a name="diff_arr"></a>
 ### Diff Two Arrays
