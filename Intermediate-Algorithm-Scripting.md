@@ -77,7 +77,7 @@ El código con la solución se encuentra aquí:[Download]()
 
 Convierta una cadena a columna vertebral. El caso de la columna vertebral es todo-minúsculas-palabras-unidas-por-guiones.
 
-El código con la solución se encuentra aquí:[Download]()
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Intermediate_Algorithm_Scripting/spinal-tap-case.js)
 
 <a name="pig"></a>
 ### Pig Latin
