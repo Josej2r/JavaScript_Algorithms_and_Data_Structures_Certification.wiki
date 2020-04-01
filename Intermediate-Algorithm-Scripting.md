@@ -52,7 +52,7 @@ Compare dos matrices y devuelva una nueva matriz con cualquier elemento que solo
 
 Nota: Puede devolver la matriz con sus elementos en cualquier orden.
 
-El código con la solución se encuentra aquí:[Download]()
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Intermediate_Algorithm_Scripting/diff-two-arrays.js)
 
 <a name="seek_dest"></a>
 ### Seek and Destroy
@@ -61,7 +61,7 @@ Se le proporcionará una matriz inicial ( el primer argumento en la función des
 
 Nota: Tienes que usar el objeto arguments.
 
-El código con la solución encuentra aquí:[Download]()
+El código con la solución encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Intermediate_Algorithm_Scripting/seek-and-destroy.js)
 
 <a name="wherefore"></a>
 ### Wherefore art thou
