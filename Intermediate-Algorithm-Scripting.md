@@ -107,7 +107,7 @@ El tercer argumento es lo que reemplazará el segundo argumento con (después).
 
 Nota: Preserve el caso del primer carácter en la palabra original cuando lo reemplace. Por ejemplo , si quiere reemplazar la palabra "Book" con la palabra "dog", debe reemplazarse como "Perro".
 
-El código con la solución se encuentra aquí:[Download]()
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Intermediate_Algorithm_Scripting/search-and-replace.js)
 
 <a name="DNA"></a>
 ### DNA Pairing
@@ -122,7 +122,7 @@ Por ejemplo, para la entra de GCG, devuelva ``[["G", "C"], ["C", "G"], ["G", "C"
 
 El personaje y su par se emparejan en una matriz, y todas las matrices se agrupan en una matriz encapsuladora.
 
-El código con la solución se encuentra aquí:[Download]()
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Intermediate_Algorithm_Scripting/dna-pairing.js)
 
 <a name="miss_letter"></a>
 ### Missing letters
