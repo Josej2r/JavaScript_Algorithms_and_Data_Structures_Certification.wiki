@@ -182,7 +182,7 @@ El rango será una matriz de dos números que no necesariamente estarán en orde
 
 Por ejemplo, si se le da 1 y 3, encuentre el mínimo común múltiplo de 1 y 3 que también sea divisible por todos los números entre 1 y 3. La respuesta aquí sería 6.
 
-El código con la solución se encuentra aquí:[Download]()
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Intermediate_Algorithm_Scripting/smallest-common-multiple.js)
 
 <a name="drop"></a>
 ### Drop it
@@ -191,7 +191,7 @@ Dado el array ``arr``, repita y elimine cada elemento comenzando desde el primer
 
 Luego, devuelva el resto de la matriz una vez que se cumpla la condición; de lo contrario, ``arr`` debería devolverse como una matriz vacía.
 
-El código con la solución se encuentra aquí:[Download]()
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Intermediate_Algorithm_Scripting/drop-it.js)
 
 <a name="Steamroller"></a>
 ### Steamroller
