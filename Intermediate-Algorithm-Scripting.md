@@ -131,7 +131,7 @@ Encuentra la letra que falta en el rango de letras pasado y devuélvela.
 
 Si todas las letras están presentes en el rango, regrese undefined.
 
-El código con la solución se encuentra aquí:[Download]().
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Intermediate_Algorithm_Scripting/missing-letters.js).
 
 <a name="sorted"></a>
 ### Sorted Union
@@ -144,14 +144,14 @@ Los números únicos deben clasificarse por su orden original, pero la matriz fi
 
 Verifique las pruebas de afirmación para ver ejemplos.
 
-El código con la solución se encuentra aquí:[Download]()
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Intermediate_Algorithm_Scripting/sorted-union.js)
 
 <a name="conver_HTML"></a>
 ### Convert HTML Entities
 
 Convierta los caracteres ``&``, ``<``, ``>``,``"`` y ``'``, en una cadena a sus correspondientes entidades HTML.
 
-El código con la solución se encuentra aquí:[Download]()
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Intermediate_Algorithm_Scripting/convert-html-entities.js)
 
 <a name="sum_fibo"></a>
 ### Sum All Odd Fibonacci Numbers
@@ -162,7 +162,7 @@ Los primeros dos números en la secuencia de Fibonacci son 1 y 1. Cada número a
 
 Por ejemplo, ``sumFibs(10) debería devolver 10 porque todos los números impares de Fibonacci menos o iguales a 10 son 1, 1, 3 y 5.
 
-El código con la solución se encuentra aquí:[Download]()
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Intermediate_Algorithm_Scripting/sum-all-odd-fibonacci-numbers.js)
 
 <a name="sum_primes"></a>
 ### Sum All Primes
@@ -171,7 +171,7 @@ Un número primo es un número entero mayor que 1 con exactamente dos divisores:
 
 Reescribe sumPrimes para que devuelva la suma de todos los números primos que sean menores o iguales que num.
 
-El código con la solución se encuentra aquí:[Download]()
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Intermediate_Algorithm_Scripting/sum-all-primes.js)
 
 <a name="small_CM"></a>
 ### Smallest Common Multiple
