@@ -198,7 +198,7 @@ El código con la solución se encuentra aquí:[Download](https://github.com/Jos
 
 Acoplar una matriz anidad. Debe tener en cuenta los distintos niveles de anidamiento.
 
-El código con la solución se encuentra aquí:[Download]()
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Intermediate_Algorithm_Scripting/steamroller.js)
 
 <a name="b_agent"></a>
 ### Binary Agents
@@ -207,7 +207,7 @@ Devuelve una oración traducida al inglés de la cadena binaria aprobada.
 
 La cadena binaria estará separada por espacios.
 
-El código con la solución se encuentra aquí:[Download]()
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Intermediate_Algorithm_Scripting/binary-agents.js)
 
 <a name="every_true"></a>
 ### Everything Be True
@@ -220,7 +220,7 @@ En JavaScript, los valores de ``truthy `` son valores que se traducen en true cu
 
 Recuerde, puede acceder a las propiedades del objeto mediante notación de puntos o notación de [].
 
-El código con la solución se encuentra aquí:[Download]()
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Intermediate_Algorithm_Scripting/everything-be-true.js)
 
 <a name="arg_opt"></a>
 ### Arguments Optional
