@@ -253,7 +253,7 @@ setFullName(firstAndLast)
 ```
 Ejecute las pruebas para ver el resultado esperado para cada método. Los métodos que toman un argumento deben aceptar solo un argumento y tiene que ser una cadena. Estos métodos deben ser el único medio disponible para interactuar con el objeto.
 
-El código con la solución se encuentra aquí:[Download]()
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Intermediate_Algorithm_Scripting/make-a-person.js)
 
 <a name="map_debris"></a>
 ### Map the Debris
@@ -268,7 +268,7 @@ Los valores deben redondearse al número entero más cercano. El cuerpo en órbi
 
 El radio de la Tierra es 6367.4447  km, y el valor de GM de la Tierra es 398600.4418 km3s-2.
 
-El código con la solución se encuentra aquí:[Download]()
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Intermediate_Algorithm_Scripting/map-the-debris.js)
 
 
 
