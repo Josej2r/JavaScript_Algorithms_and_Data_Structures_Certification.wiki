@@ -236,7 +236,7 @@ Llamar a esta función devuelta son un solo argumento devolverá la suma:
 
 Si alguno de los argumentos no es necesario válido, devuelve undefined.
 
-El código con la solución se encuentra aquí:[Download]()
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/Codes_Intermediate_Algorithm_Scripting/arguments-optional.js)
 
 <a name="make_person"></a>
 ### Make a Person
