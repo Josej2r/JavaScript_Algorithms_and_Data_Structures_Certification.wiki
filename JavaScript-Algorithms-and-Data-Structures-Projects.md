@@ -59,5 +59,64 @@ El código con la solución se encuentra aquí:[Download]()
 <a name="Telephone"></a>
 ### Telephone Number Validator
 
+Devuelve true si la cadena pasada parece un número de teléfono válido en EE.UU.
+
+El usuario puede completar el campo del formulario de cualquier forma que elija, siempre que tenga el formato de un número válido de EE.UU. Los siguientes son ejemplos de formatos válidos para números de EE.UU.(Consulte las pruebas a continuación para conocer otras variantes):
+
+```
+555-555-5555
+(555)555-5555
+(555) 555-5555
+555 555 5555
+5555555555
+1 555 555 5555
+```
+Para este desafío, se le presentará una cadena como ``800-692-7753`` o ``8oo-six427676;laskdjf``. Su trabajo es validar o rechazar el número de teléfono de EE.UU. En función de cualquier combinación de los formatos proporcionados anteriormente. El código de área es obligatorio. Si se proporciona el código del país es 1. Devuelva true si la cadena es un número de teléfono válido de EE.UU de lo contrario, devuelva false.
+
+El código con la solución se encuentra aquí:[Download]()
+
 <a name="Cash"></a>
 ### Cash Register
+
+Diseñe una función de caja registradora ``checkCashRegister()`` que acepte el precio de compra como primer argumento ``price``, el pago como segundo argumento ``cash`` y cash-in-drawer ``cid``, como tercer argumento.
+
+``cid`` es una matriz 2D que enumera la moneda disponible.
+
+La función checkCashRegister() siempre debe devolver un objeto con clave de status y una clave de change.
+
+Devuelve ``{status: "INSUFFICIENT_FUNDS", change: []}`` si el efectivo en la caja registradora es menor que el cambio adeudado, o sino puede devolver el cambio exacto.
+
+Devuelve ``{status: "CLOSED", change: [...]}`` con la caja registradora de efectivo como valor para el cambio de clave si es igual al cambio adeudado.
+
+De lo contrario, devuelva ``{status: "OPEN", change: [...]}``,  con el cambio pendiente en monedas y billetes, ordenados de mayor a menor, como el valor de la clave de change.
+
+
+| __Currency Unit__ | __Amount__ |
+| -- | -- | 
+| Penny | $0.01 (PENNY) |
+| Nickel| 	$0.05 (NICKEL) | 
+| Dime | $0.1 (DIME) | 
+|Quarter|$0.25 (QUARTER)|
+|Dollar|$1 (DOLLAR)|
+|Five Dollars|$5 (FIVE)|
+|Ten Dollars	|$10 (TEN)|
+|Twenty Dollars|$20 (TWENTY)|
+|One-hundred Dollars|$100 (ONE HUNDRED)|
+
+
+Vea a continuación un ejemplo de una matriz de cash-in-drawer:
+
+```
+[
+  ["PENNY", 1.01],
+  ["NICKEL", 2.05],
+  ["DIME", 3.1],
+  ["QUARTER", 4.25],
+  ["ONE", 90],
+  ["FIVE", 55],
+  ["TEN", 20],
+  ["TWENTY", 60],
+  ["ONE HUNDRED", 100]
+]
+```
+El código con la solución se encuentra aquí:[Download]()
