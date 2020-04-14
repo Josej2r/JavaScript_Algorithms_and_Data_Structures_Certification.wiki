@@ -32,7 +32,7 @@ Nota: Deberá eliminar todos los carácteres no alfanuméricos (signos de puntua
 Pasaremos cadenas con diferentes formatos "racecar", "RaceCar" y "race CAR", entre otros.
 También pasaremos cadenas con símbolos especiales, como ``"2A3 * 3a2"``, ``"2A3 3a2"`` y ``"2_A3 * 3 # A2"``.
 
-El código con la solución se encuentra aquí:[Download]()
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/JS_Algorithms_and_Data_Structures_Projects/palindrome-checker.js)
 
 <a name="roman"></a>
 ### Roman Numeral Converter
@@ -40,7 +40,7 @@ El código con la solución se encuentra aquí:[Download]()
 Convierte el número dado en un número romano.
 Todas las respuestas de números romanos deben proporcionarse en mayúsculas.
 
-El código con la solución se encuentra aquí:[Download]().
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/JS_Algorithms_and_Data_Structures_Projects/roman-numeral-converter.js).
 
 <a name="Caesars"></a>
 ### Caesars Cipher
