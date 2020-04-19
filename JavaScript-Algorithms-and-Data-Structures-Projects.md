@@ -119,4 +119,4 @@ Vea a continuación un ejemplo de una matriz de cash-in-drawer:
   ["ONE HUNDRED", 100]
 ]
 ```
-El código con la solución se encuentra aquí:[Download]()
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/JS_Algorithms_and_Data_Structures_Projects/cash-register.js)
