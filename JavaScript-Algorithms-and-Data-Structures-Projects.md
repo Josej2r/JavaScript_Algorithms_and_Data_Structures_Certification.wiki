@@ -73,7 +73,7 @@ El usuario puede completar el campo del formulario de cualquier forma que elija,
 ```
 Para este desafío, se le presentará una cadena como ``800-692-7753`` o ``8oo-six427676;laskdjf``. Su trabajo es validar o rechazar el número de teléfono de EE.UU. En función de cualquier combinación de los formatos proporcionados anteriormente. El código de área es obligatorio. Si se proporciona el código del país es 1. Devuelva true si la cadena es un número de teléfono válido de EE.UU de lo contrario, devuelva false.
 
-El código con la solución se encuentra aquí:[Download]()
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/JavaScript_Algorithms_and_Data_Structures_Certification/blob/master/JS_Algorithms_and_Data_Structures_Projects/telephone-number-validator.js)
 
 <a name="Cash"></a>
 ### Cash Register
